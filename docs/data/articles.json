@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-11-28T13:23:28.803580+09:00",
-    "total_articles": 158,
-    "new_articles_last_run": 15,
+    "updated_at": "2026-11-29T12:22:24.121438+09:00",
+    "total_articles": 168,
+    "new_articles_last_run": 10,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 0,
       "okinawa": 6,
-      "dx": 43
+      "dx": 46
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-11-28T13:23:28.803580+09:00"
+        "checked_at": "2026-11-29T12:22:24.121438+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-11-28T13:23:28.803580+09:00"
+        "checked_at": "2026-11-29T12:22:24.121438+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,261 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-11-28T13:23:28.803580+09:00"
+        "checked_at": "2026-11-29T12:22:24.121438+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "fd94aa1b4b636bbd",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "長野駅ホテル客室数は1km圏3,062室、9年で+13.1%｜新築100室の必要ADRは1.56万〜1.71万円",
+      "url": "https://hotelbank.jp/investment/nagano-station-1km-hotel-room-stock-investment-required-adr-2026",
+      "published_at": "2026-11-29T12:09:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "長野駅1km圏のホテル客室は2017年末2,707室から2026年3,062室へ+13.1%。就業3.1万人に対し居住1.3万人の業務地型商圏で、長野市の推定成約ADRは冬に高く2026年1月1万2,200円。新築100室の必要ADRを1万5,600〜1万7,100円と試算し、地価・浸水想定も確認した。",
+      "summary": "長野駅1km圏のホテル客室は2017年末2,707室から2026年3,062室へ+13.1%。就業3.1万人に対し居住1.3万人の業務地型商圏で、長野市の推定成約ADRは冬に高く2026年1月1万2,200円。新築100室の必要ADRを1万5,600〜1万7,100円と試算し、地価・浸水想定も確認した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "長野駅",
+        "長野市",
+        "善光寺御開帳",
+        "必要ADR",
+        "客室ストック"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195320-auto.png"
+    },
+    {
+      "id": "d6ada0facd8e93bc",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "はこだてクリスマスファンタジー2026と函館の宿｜12月単価は2月の1.2倍、平日の旅館は54.5%",
+      "url": "https://hotelbank.jp/seasonal-events/hakodate-christmas-fantasy-2026-december-adr-weekday-ryokan-yunokawa",
+      "published_at": "2026-11-29T11:32:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "はこだてクリスマスファンタジーは2026年12月1日〜25日。函館市の12月の推定成約ADRは8,054円で2月の1.22倍と、道内主要都市で最も高い比率。会場2km圏は稼働中5,512室、平日の旅館は15日前54.5%で、土曜との差を埋める余地を試算する。",
+      "summary": "はこだてクリスマスファンタジーは2026年12月1日〜25日。函館市の12月の推定成約ADRは8,054円で2月の1.22倍と、道内主要都市で最も高い比率。会場2km圏は稼働中5,512室、平日の旅館は15日前54.5%で、土曜との差を埋める余地を試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "季節・イベント",
+        "はこだてクリスマスファンタジー",
+        "湯の川温泉",
+        "冬季需要",
+        "推定成約ADR",
+        "イベント需要"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196313-auto.png"
+    },
+    {
+      "id": "b872ff25286bc151",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "佐賀駅のホテル客室数は1km圏14軒1,570室 — 9年で+0.9%、駅前地価1.7倍と浸水想定から読む開発余地",
+      "url": "https://hotelbank.jp/investment/saga-station-1km-hotel-rooms-1570-land-price-flood-2026",
+      "published_at": "2026-11-29T11:18:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "佐賀駅1km圏の稼働中ホテルは14軒1,570室。2017年比+0.9%と大型供給がない一方、駅前の地価公示は約1.7倍に。佐賀市の推定OCCは2026年10月91.8%。単価の伸びは区分で差があり、浸水想定と合わせて県都駅前の開発余地を評価する。",
+      "summary": "佐賀駅1km圏の稼働中ホテルは14軒1,570室。2017年比+0.9%と大型供給がない一方、駅前の地価公示は約1.7倍に。佐賀市の推定OCCは2026年10月91.8%。単価の伸びは区分で差があり、浸水想定と合わせて県都駅前の開発余地を評価する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "SAGAアリーナ",
+        "佐賀駅",
+        "浸水想定",
+        "地価公示",
+        "客室ストック"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195325-auto.png"
+    },
+    {
+      "id": "4d26db0b902b1fdd",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "札幌ホワイトイルミネーション会期の需要反応 — 中央区ビジネスホテルの12月土曜は同じ残り日数で11月を6〜15pt上回る",
+      "url": "https://hotelbank.jp/revenue-management/sapporo-chuo-white-illumination-booking-curve-2026-12",
+      "published_at": "2026-11-29T11:14:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "札幌市中央区のビジネスホテル74施設の推定OCC（OTA掲載在庫ベース）を、さっぽろホワイトイルミネーション会期の宿泊日ごとに45日前・30日前・直前で比較。12月後半と延長点灯の23〜25日に需要が早く積み上がる一方、12月2日の平日は11月を下回る。",
+      "summary": "札幌市中央区のビジネスホテル74施設の推定OCC（OTA掲載在庫ベース）を、さっぽろホワイトイルミネーション会期の宿泊日ごとに45日前・30日前・直前で比較。12月後半と延長点灯の23〜25日に需要が早く積み上がる一方、12月2日の平日は11月を下回る。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management",
+        "OTA"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "季節・イベント",
+        "さっぽろホワイトイルミネーション",
+        "ミュンヘン・クリスマス市",
+        "札幌市中央区",
+        "イベント需要"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196306-auto.png"
+    },
+    {
+      "id": "a642ecc02fa01e55",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "神奈川の確定10月、ビジネス+7.3%・シティ+5.4% — 8月の前年割れから2か月続けて上回った推定成約ADR",
+      "url": "https://hotelbank.jp/revenue-management/kanagawa-settled-adr-october-2026-yoy",
+      "published_at": "2026-11-29T10:42:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "神奈川県の推定成約ADRは確定した2026年10月にビジネス9,670円（+7.3%）、シティ15,575円（+5.4%）と、8月の前年割れから2か月続けて前年を上回った。シティの伸び幅縮小は前年側の土台差による。近隣4都県との比較と、11〜12月を確定値で読む目盛りを示す。",
+      "summary": "神奈川県の推定成約ADRは確定した2026年10月にビジネス9,670円（+7.3%）、シティ15,575円（+5.4%）と、8月の前年割れから2か月続けて前年を上回った。シティの伸び幅縮小は前年側の土台差による。近隣4都県との比較と、11〜12月を確定値で読む目盛りを示す。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "首都圏",
+        "推定成約ADR",
+        "ADR前年比",
+        "シティホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196300-auto.png"
+    },
+    {
+      "id": "99b169ef2214b6f9",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "2027年1月3連休のホテル料金、1/10日曜は通常日曜より15〜35%高い掲載｜8エリアの日別比較",
+      "url": "https://hotelbank.jp/seasonal-events/january-2027-three-day-weekend-hotel-listed-price-jan9-jan10-8-areas",
+      "published_at": "2026-11-29T10:03:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "2027年1月の3連休を8エリア5,415施設の掲載価格で日別比較。1/10日曜泊は通常日曜より15〜35%高く、1/9土曜泊は都市部で通常土曜並み、箱根・草津は土曜から上乗せしていた。前年1月の推定成約ADRと二十歳のつどいの日程も整理する。",
+      "summary": "2027年1月の3連休を8エリア5,415施設の掲載価格で日別比較。1/10日曜泊は通常日曜より15〜35%高く、1/9土曜泊は都市部で通常土曜並み、箱根・草津は土曜から上乗せしていた。前年1月の推定成約ADRと二十歳のつどいの日程も整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "季節・イベント",
+        "2027年1月",
+        "二十歳のつどい",
+        "成人の日",
+        "草津町",
+        "大学入学共通テスト"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195486-auto.png"
+    },
+    {
+      "id": "6e580eb030ca74f9",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "バス・トイレ別の口コミ上位100軒は言及率7.8% — 分離改修1室80万〜150万円、10年回収は1泊391円〜",
+      "url": "https://hotelbank.jp/investment/hotel-bath-toilet-separate-review-top100-renovation-cost-payback-2026",
+      "published_at": "2026-11-29T10:02:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "バス・トイレ別を口コミで評価された宿上位100軒は言及12,776件・言及率中央値7.8%。率上位は20㎡前後のコンパクト客室が中心で、ADR比中央値1.23。3点ユニットの分離改修は1室80万〜150万円、10年回収に要するADR上昇は1泊391〜1,223円と試算。",
+      "summary": "バス・トイレ別を口コミで評価された宿上位100軒は言及12,776件・言及率中央値7.8%。率上位は20㎡前後のコンパクト客室が中心で、ADR比中央値1.23。3点ユニットの分離改修は1室80万〜150万円、10年回収に要するADR上昇は1泊391〜1,223円と試算。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "客室改修",
+        "浴室リフォーム",
+        "バス・トイレ別",
+        "推定成約ADR",
+        "回収期間"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195642-auto.png"
+    },
+    {
+      "id": "b3fa7d6f8e172c5c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "トラベロッジ大阪心斎橋、開業後の推定ADRは8月6,400円→10月1.03万円｜302室の料金ポジションと1km圏",
+      "url": "https://hotelbank.jp/area-analysis/travelodge-osaka-shinsaibashi-post-opening-adr-302-rooms-1km-2026",
+      "published_at": "2026-11-29T10:01:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "トラベロッジ大阪心斎橋（2026年8月開業・302室）の推定ADRは8月約6,400円から10月約1万300円へ上昇し、中央区比は63%→79%。土曜の掲載価格は日〜木曜の1.57倍（10月）に拡大。1km圏157軒・2万2,273室の客室数×ADR分布で位置を読む。",
+      "summary": "トラベロッジ大阪心斎橋（2026年8月開業・302室）の推定ADRは8月約6,400円から10月約1万300円へ上昇し、中央区比は63%→79%。土曜の掲載価格は日〜木曜の1.57倍（10月）に拡大。1km圏157軒・2万2,273室の客室数×ADR分布で位置を読む。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "トラベロッジ",
+        "トラベロッジ大阪心斎橋",
+        "長堀橋",
+        "心斎橋",
+        "大阪市中央区"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195301-auto.png"
+    },
+    {
+      "id": "ccdfa93037db6c5b",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "小樽市の宿、12/26土曜は29日前で推定OCC 89.2% — 12/19は78.8%、年末年始をT-30・T-14で逆算する",
+      "url": "https://hotelbank.jp/revenue-management/otaru-yearend-booking-curve-reverse-calendar-20261127",
+      "published_at": "2026-11-29T10:00:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "小樽市の宿泊施設（全業態）のブッキングカーブを2026年11月27日時点で集計。12月26日（土）は29日前で推定OCC 89.2%、12月19日は22日前78.8%で通常の土曜と同じ軌道だった。年末7泊と年始連休をT-30・T-14・T-7の逆算カレンダーで整理する。",
+      "summary": "小樽市の宿泊施設（全業態）のブッキングカーブを2026年11月27日時点で集計。12月26日（土）は29日前で推定OCC 89.2%、12月19日は22日前78.8%で通常の土曜と同じ軌道だった。年末7泊と年始連休をT-30・T-14・T-7の逆算カレンダーで整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "季節・イベント",
+        "冬休み",
+        "小樽市",
+        "推定成約ADR",
+        "年末年始"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196206-auto.png"
+    },
+    {
+      "id": "2a146ce1584d031c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "高知駅のホテル新築、必要ADRは1.39万〜1.85万円 — 1km圏3,649室は2025年から純増ゼロ",
+      "url": "https://hotelbank.jp/investment/kochi-station-1km-hotel-stock-new-build-required-adr-2026",
+      "published_at": "2026-11-29T10:00:00+09:00",
+      "collected_at": "2026-11-29T12:22:24.121438+09:00",
+      "excerpt": "高知駅でホテルを新築する場合の必要ADRは、100室・GOP利回り7%の試算で1万3,900〜1万8,500円。駅1km圏の客室は2017年末3,257室から3,649室へ増え、2025年以降は純増ゼロ。高知市の推定成約ADRは2026年10月9,007円（前年同月比+12.8%）。地価・浸水想定も踏まえ成立条件を示す。",
+      "summary": "高知駅でホテルを新築する場合の必要ADRは、100室・GOP利回り7%の試算で1万3,900〜1万8,500円。駅1km圏の客室は2017年末3,257室から3,649室へ増え、2025年以降は純増ゼロ。高知市の推定成約ADRは2026年10月9,007円（前年同月比+12.8%）。地価・浸水想定も踏まえ成立条件を示す。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "新築ホテル",
+        "高知駅",
+        "浸水想定",
+        "必要ADR",
+        "高知市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195763-auto.png"
+    },
     {
       "id": "ea5c8997213bbf22",
       "source_id": "hotelbank",
