@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-11-29T12:22:24.121438+09:00",
-    "total_articles": 168,
-    "new_articles_last_run": 10,
+    "updated_at": "2026-11-30T12:49:17.555374+09:00",
+    "total_articles": 188,
+    "new_articles_last_run": 20,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 0,
       "okinawa": 6,
-      "dx": 46
+      "dx": 51
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-11-29T12:22:24.121438+09:00"
+        "checked_at": "2026-11-30T12:49:17.555374+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-11-29T12:22:24.121438+09:00"
+        "checked_at": "2026-11-30T12:49:17.555374+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,454 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-11-29T12:22:24.121438+09:00"
+        "checked_at": "2026-11-30T12:49:17.555374+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "2c013bf2f80ff4f3",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "山口県のホテル新規開業2026は16軒764室｜新設13軒394室・既存建物の再生3軒370室、宇部新川駅前+339室",
+      "url": "https://hotelbank.jp/investment/yamaguchi-hotel-new-openings-2026-16-properties-764-rooms-net-new-394-ube-shinkawa-room-stock",
+      "published_at": "2026-11-30T12:27:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "山口県で2026年に開業が確認できたホテルは16軒764室。新設は13軒394室、既存建物の再生が3軒370室だった。東横INN207室と再生132室が重なった宇部新川駅1km圏は564室から903室へ増え、宇部市の10月推定成約ADRは前年同月比−1.3%とほぼ横ばい。岩国・徳山・下関も客室数と地価で整理する。",
+      "summary": "山口県で2026年に開業が確認できたホテルは16軒764室。新設は13軒394室、既存建物の再生が3軒370室だった。東横INN207室と再生132室が重なった宇部新川駅1km圏は564室から903室へ増え、宇部市の10月推定成約ADRは前年同月比−1.3%とほぼ横ばい。岩国・徳山・下関も客室数と地価で整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "宇部新川",
+        "徳山",
+        "客室ストック",
+        "山口県",
+        "下関"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195453-auto.png"
+    },
+    {
+      "id": "f42a0011e5ad091a",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "和歌山県ホテル完売、GW5/3は65軒中16軒・お盆8/13は113軒中109軒 — ADR×早期完売LTで読む投資余地",
+      "url": "https://hotelbank.jp/investment/wakayama-hotel-sellout-gw-obon-2026-adr-early-sellout-lt-shirahama-katsuura-tanabe",
+      "published_at": "2026-11-30T11:09:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "和歌山県のホテル・旅館の完売観測はGWの5月3日が65軒中16軒、お盆の8月13日が113軒中109軒。15日以上前に埋まった35軒は中価格帯の小規模旅館と高単価リゾートに集中した。白浜町・那智勝浦町・田辺市のADRと重ね、投資余地と新築の必要ADRを試算する。",
+      "summary": "和歌山県のホテル・旅館の完売観測はGWの5月3日が65軒中16軒、お盆の8月13日が113軒中109軒。15日以上前に埋まった35軒は中価格帯の小規模旅館と高単価リゾートに集中した。白浜町・那智勝浦町・田辺市のADRと重ね、投資余地と新築の必要ADRを試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "完売",
+        "田辺市",
+        "白浜町",
+        "那智勝浦町",
+        "和歌山県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195465-auto.png"
+    },
+    {
+      "id": "8b4493cc4a433a53",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "福岡の朝食プレミアムはシティ+15.3%・ビジネス+7.5% — 2食付きではビジネス+29.4%が上回る、冬の食事プラン設計を読む",
+      "url": "https://hotelbank.jp/revenue-management/fukuoka-meal-plan-premium-2026-10",
+      "published_at": "2026-11-30T10:44:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "福岡県のホテルで同一ホテル内の食事条件別プランを比べると、2026年10月の朝食付きは素泊まり比でシティ+15.3%（N=30）・ビジネス+7.5%（N=144）。2食付きへの上乗せはビジネス+29.4%が上回った。室料の季節変動と重ね、冬の食事プラン設計の物差しを整理する。",
+      "summary": "福岡県のホテルで同一ホテル内の食事条件別プランを比べると、2026年10月の朝食付きは素泊まり比でシティ+15.3%（N=30）・ビジネス+7.5%（N=144）。2食付きへの上乗せはビジネス+29.4%が上回った。室料の季節変動と重ね、冬の食事プラン設計の物差しを整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "食事プラン",
+        "博多区",
+        "推定成約ADR",
+        "朝食プレミアム",
+        "シティホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196515-auto.png"
+    },
+    {
+      "id": "322a62b31e88c25c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "下関駅ホテル客室数は1km圏で稼働1,330室 — 2019年以降の新設1軒、新築の必要ADRは1.53万〜1.68万円",
+      "url": "https://hotelbank.jp/investment/shimonoseki-station-1km-hotel-room-stock-storm-surge-required-adr-2026",
+      "published_at": "2026-11-30T10:03:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "下関駅1km圏のホテルは稼働11軒・1,330室で、2019年に116室が開業して以降は1,345室で横ばい。全稼働客室が高潮浸水想定区域に入り、下関市の推定成約ADRは12か月平均9,600円。新築100室の必要ADRは1万5,300〜1万6,800円と試算した。",
+      "summary": "下関駅1km圏のホテルは稼働11軒・1,330室で、2019年に116室が開業して以降は1,345室で横ばい。全稼働客室が高潮浸水想定区域に入り、下関市の推定成約ADRは12か月平均9,600円。新築100室の必要ADRは1万5,300〜1万6,800円と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "下関駅",
+        "駅前ホテル",
+        "高潮浸水想定",
+        "必要ADR",
+        "客室ストック"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195591-auto.png"
+    },
+    {
+      "id": "51c7751eb51a6448",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "群馬の旅館お盆8/13完売は178軒中34軒が45日以上前｜8月ADR1.94万円と完売時期で読む取得・再生",
+      "url": "https://hotelbank.jp/investment/gunma-ryokan-obon-peak-adr-early-sellout-lt-4-quadrants-acquisition-2026",
+      "published_at": "2026-11-30T10:02:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "群馬県の旅館178軒・4,664室のうち、2026年8月13日泊で宿泊日の45日以上前に完売したのは34軒（19.1%）。8月の推定成約ADR中央値は1.94万円で、単価と完売時期の順位相関は0.04とほぼ無相関だった。低単価×早期完売の41軒・563室を軸に、温泉旅館の取得・再生の着眼点を4象限で整理する。",
+      "summary": "群馬県の旅館178軒・4,664室のうち、2026年8月13日泊で宿泊日の45日以上前に完売したのは34軒（19.1%）。8月の推定成約ADR中央値は1.94万円で、単価と完売時期の順位相関は0.04とほぼ無相関だった。低単価×早期完売の41軒・563室を軸に、温泉旅館の取得・再生の着眼点を4象限で整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "旅館再生",
+        "群馬県",
+        "四万温泉",
+        "推定成約ADR",
+        "草津温泉"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195434-auto.png"
+    },
+    {
+      "id": "1056e000bf262ba8",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "国際観光旅客税3,000円と宿泊税を比較｜7.1泊で京都市2,840円・熊本市1,420円、財源1,300億円の使途",
+      "url": "https://hotelbank.jp/industry-trends/international-tourist-tax-3000yen-vs-lodging-tax-2026",
+      "published_at": "2026-11-30T10:01:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "国際観光旅客税は2026年7月から1人1回3,000円に。7.1泊分の宿泊税は京都市2,840円・熊本市1,420円と出国税を下回るが、1人1泊2万円の宿では逆転する。旅客税財源1,300億円の使途と、宿泊施設が活用できる補助事業を整理する。",
+      "summary": "国際観光旅客税は2026年7月から1人1回3,000円に。7.1泊分の宿泊税は京都市2,840円・熊本市1,420円と出国税を下回るが、1人1泊2万円の宿では逆転する。旅客税財源1,300億円の使途と、宿泊施設が活用できる補助事業を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "国際観光旅客税",
+        "熊本市",
+        "出国税",
+        "観光庁予算",
+        "訪日外客数"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195797-auto.png"
+    },
+    {
+      "id": "1e45ac96fd44fd65",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "愛知の朝食はビジネス+8.1%がシティ+4.1%を上回る — 2食付で逆転する10月の段差をどう値付けするか",
+      "url": "https://hotelbank.jp/revenue-management/aichi-meal-premium-city-business-2026-10",
+      "published_at": "2026-11-30T10:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "愛知県の朝食の上乗せ率は2026年10月にビジネス+8.1%、シティ+4.1%。2食付きではシティ+32.5%、ビジネス+16.4%と逆転する。47都道府県での位置、8月からの縮小の内訳、室料上昇率との感度から食事プランの値付けを分析する。",
+      "summary": "愛知県の朝食の上乗せ率は2026年10月にビジネス+8.1%、シティ+4.1%。2食付きではシティ+32.5%、ビジネス+16.4%と逆転する。47都道府県での位置、8月からの縮小の内訳、室料上昇率との感度から食事プランの値付けを分析する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "食事付きプラン",
+        "2食付きプラン",
+        "推定成約ADR",
+        "朝食プレミアム"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196367-auto.png"
+    },
+    {
+      "id": "709171cdc6957e84",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "AIがおすすめする渋谷の焼肉店は？ほか：インバウンド対策に役立つマーケティング資料まとめ（11月後半公開分）",
+      "url": "https://honichi.com/news/2026/11/30/whitepapermatome_20261130",
+      "published_at": "2026-11-30T10:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "訪日ラボでは、インバウンドマーケティングに役立つ資料を公開しています。この記事では、【2026年11月後半】に公開したおすすめ資料をご紹介します。ぜひ、日々の業務にお役立てください。 ※訪日ラボ会員にご登録いただくと、レポートの全容を無料にてご覧いただけます。",
+      "summary": "訪日ラボでは、インバウンドマーケティングに役立つ資料を公開しています。この記事では、【2026年11月後半】に公開したおすすめ資料をご紹介します。ぜひ、日々の業務にお役立てください。 ※訪日ラボ会員にご登録いただくと、レポートの全容を無料にてご覧いただけます。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "c1b69859863ebc00",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "訪日英国人2025年は53.5万人・+22.4%で過去最高 — 4月が山、泊まる県とニセコ・白馬の1月単価",
+      "url": "https://hotelbank.jp/inbound/uk-inbound-2025-535k-record-april-peak-prefectures-niseko-hakuba-january-adr",
+      "published_at": "2026-11-30T10:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "2025年の訪日英国人はJNTO確定値で53万5,004人（+22.4%）と過去最高。1人当たり支出39万1,320円・平均14.4泊で、半分が宿泊費だ。泊まる都道府県と、倶知安町・白馬村など4町村の1月の推定成約ADR、年末年始の予約状況を分析する。",
+      "summary": "2025年の訪日英国人はJNTO確定値で53万5,004人（+22.4%）と過去最高。1人当たり支出39万1,320円・平均14.4泊で、半分が宿泊費だ。泊まる都道府県と、倶知安町・白馬村など4町村の1月の推定成約ADR、年末年始の予約状況を分析する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "インバウンド",
+        "訪日英国人",
+        "倶知安",
+        "訪日外客数",
+        "宿泊旅行統計",
+        "野沢温泉"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195660-auto.png"
+    },
+    {
+      "id": "db84212bb54475f0",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "海外レジャー旅行に手が届く世帯、2030年までに世界で1億5000万近く増加へ、旅行者の43%が混雑の激しい観光地を避ける意向 ―TOURISEがレポート発表",
+      "url": "https://www.travelvoice.jp/20261130-160909",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "サウジアラビアの国際観光プラットフォーム「TOURISE（トゥーライズ）」は、「The Future Traveller」レポートを発表。観光のあり方を変えつつある3つの動きとしてAI、価値重視の旅、混雑回避を指摘。",
+      "summary": "サウジアラビアの国際観光プラットフォーム「TOURISE（トゥーライズ）」は、「The Future Traveller」レポートを発表。観光のあり方を変えつつある3つの動きとしてAI、価値重視の旅、混雑回避を指摘。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI",
+        "オーバーツーリズム",
+        "レポート"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "398f4e71c77f7458",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "日本旅行グループの「出張なび」、経費精算システム「楽楽精算」と連携へ、利用明細の自動取り込みで二重入力を削減",
+      "url": "https://www.travelvoice.jp/20261130-160935",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "日本旅行コーポレートソリューションズ（NCS）が提供する出張管理システム「出張なび」は、ラクスのクラウド型経費精算システム「楽楽精算」とのデータ連携オプションの提供を開始。",
+      "summary": "日本旅行コーポレートソリューションズ（NCS）が提供する出張管理システム「出張なび」は、ラクスのクラウド型経費精算システム「楽楽精算」とのデータ連携オプションの提供を開始。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "クラウド",
+        "デジタル",
+        "テクノロジー"
+      ],
+      "tags": [
+        "デジタル・テクノロジー",
+        "日本旅行",
+        "業務渡航手配、BTM",
+        "経営戦略、事業計画"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "4cf8858ed0b85d11",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "防災庁の緊急要請を観光関連団体へ周知地方誘客に向け官民連携へ【観光庁長官会見】 / 10月の訪日外客数は391万人前年比0.4％増で単月過去最高にほか：インバウンド情報まとめ【2026年11月後編】",
+      "url": "https://honichi.com/news/2026/11/30/202611_inbound-2",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "訪日ラボを運営する株式会社movでは、観光業界やインバウンドの動向をまとめたレポート【インバウンド情報まとめ】を毎月発行しています。この記事では、主に11月後半のインバウンド最新ニュースを厳選してお届けします。最新情報の把握やマーケティングのヒントに、本レポートをぜひご活用ください。レポートをくわしく見る（無料） ※本レポートの内容は、原則当時の情報です。最新情報とは異なる場合もございますので、ご了承ください。",
+      "summary": "訪日ラボを運営する株式会社movでは、観光業界やインバウンドの動向をまとめたレポート【インバウンド情報まとめ】を毎月発行しています。この記事では、主に11月後半のインバウンド最新ニュースを厳選してお届けします。最新情報の把握やマーケティングのヒントに、本レポートをぜひご活用ください。レポートをくわしく見る（無料） ※本レポートの内容は、原則当時の情報です。最新情報とは異なる場合もございますので、ご了承ください。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "4b0c794238a78918",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "宿泊施設のフロント業務負荷を大幅軽減、JTBの手荷物当日配送「LUGGAGE EXPRESS」とは？簡単ウェブ予約で「手ぶら観光」を支援（PR）",
+      "url": "https://www.travelvoice.jp/20261130-160919",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "（PR）JTBが、東海道新幹線を活用した長距離手荷物配送サービスを開始。旅行者の手ぶら観光を実現し、宿泊施設のフロント業務負荷も軽減する同サービスの内容と今後の展望を聞いてきた。",
+      "summary": "（PR）JTBが、東海道新幹線を活用した長距離手荷物配送サービスを開始。旅行者の手ぶら観光を実現し、宿泊施設のフロント業務負荷も軽減する同サービスの内容と今後の展望を聞いてきた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "JTB",
+        "PR",
+        "訪日インバウンド"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "87e4b581355d7905",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "日本の大学生をタイ東北部へ、バンコクに集中する訪問先を広げる教育旅行、タイ国政府観光庁らが提案",
+      "url": "https://www.travelvoice.jp/20261130-160706",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "定番のバンコクとは一味違う、タイ東北部イサーン地方の教育旅行の可能性とは？大学教員らを招いて実施した視察旅行の成果を軸に、タイ国政府観光庁と日本アセアンセンターがセミナーで紹介。",
+      "summary": "定番のバンコクとは一味違う、タイ東北部イサーン地方の教育旅行の可能性とは？大学教員らを招いて実施した視察旅行の成果を軸に、タイ国政府観光庁と日本アセアンセンターがセミナーで紹介。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "タイ国政府観光庁",
+        "教育旅行",
+        "海外旅行"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "6c17f1bc1e0f5144",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "在留外国人のクチコミを企業のインバウンド販促に活用、movとグローバル・デイリーが業務提携",
+      "url": "https://www.travelvoice.jp/20261130-160917",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "movとグローバル・デイリーが業務提携。両社の強みとネットワークを生かし、インバウンドや在留外国人に向けた企業のマーケティングや情報発信の支援を強化。",
+      "summary": "movとグローバル・デイリーが業務提携。両社の強みとネットワークを生かし、インバウンドや在留外国人に向けた企業のマーケティングや情報発信の支援を強化。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "BtoB",
+        "SNS",
+        "mov",
+        "クチコミ",
+        "マーケティング",
+        "業務提携"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "5a0418976858d01e",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "アゼルバイジャンで日本人旅行者と現地の日本語学習者をつなぐ体験サービス、教育支援企業が開始、7つの体験プランを紹介",
+      "url": "https://www.travelvoice.jp/20261130-160837",
+      "published_at": "2026-11-30T09:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "教育支援事業をおこなうTryTree社は、アゼルバイジャンを訪れる日本人旅行者と、日本語を話す現地パートナーをつなぐ体験予約プラットフォーム「Try! Azerbaijan Connect」を開始。",
+      "summary": "教育支援事業をおこなうTryTree社は、アゼルバイジャンを訪れる日本人旅行者と、日本語を話す現地パートナーをつなぐ体験予約プラットフォーム「Try! Azerbaijan Connect」を開始。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "教育旅行",
+        "海外旅行"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "e78071ced05882e6",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "10月の百貨店免税売上、前年比22.0％増の約667億円で過去2番目の高水準購買客数は過去最多を更新",
+      "url": "https://honichi.com/news/2026/11/30/department_202610",
+      "published_at": "2026-11-30T08:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "日本百貨店協会は11月25日、10月の全国百貨店売上高概況と免税売上高・来店動向（速報）を公表しました。同協会によると、2026年10月の免税売上高は約667億4,000万円（前年同月比22.0％増）で、8か月連続でプラスとなりました。10月として過去最高を記録したほか、2014年10月の調査開始以降でも、2024年5月の718億円に次ぐ過去2番目の高水準となっています。",
+      "summary": "日本百貨店協会は11月25日、10月の全国百貨店売上高概況と免税売上高・来店動向（速報）を公表しました。同協会によると、2026年10月の免税売上高は約667億4,000万円（前年同月比22.0％増）で、8か月連続でプラスとなりました。10月として過去最高を記録したほか、2014年10月の調査開始以降でも、2024年5月の718億円に次ぐ過去2番目の高水準となっています。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "6da38743af57ffcc",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "山梨県、富士トラムの基本計画素案を公表往復運賃は1万円以内の見込み",
+      "url": "https://honichi.com/news/2026/11/30/fuji-tram-plan-yamanashi",
+      "published_at": "2026-11-30T07:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "山梨県は11月18日、新たな交通システム「富士トラム」の導入に向けた「富士トラムネットワーク構想」（素案）および「富士トラム基本計画」（素案）を公表しました。県内各地へ広げる交通網の全体像と、先行して整備する「富士山麓～五合目」区間の具体的な計画をまとめたものです。",
+      "summary": "山梨県は11月18日、新たな交通システム「富士トラム」の導入に向けた「富士トラムネットワーク構想」（素案）および「富士トラム基本計画」（素案）を公表しました。県内各地へ広げる交通網の全体像と、先行して整備する「富士山麓～五合目」区間の具体的な計画をまとめたものです。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "da2c52502499a6d3",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ワークマンハウスとは｜北海道31店・1,030室、工事関係者の宿の立地と料金",
+      "url": "https://hotelbank.jp/industry-trends/workman-house-hokkaido-31-stores-1030-rooms-worker-lodging-2026",
+      "published_at": "2026-11-29T21:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "ワークマンハウスは工事関係者や長期出張者向けの宿泊施設で、運営はレッドホーストラスト。2026年9月の発表時点で北海道31店舗・1,030室。店舗の立地、5km圏の客室ストック、1名利用の料金が市内中央値のどこにあるかを公開データで読み解く。",
+      "summary": "ワークマンハウスは工事関係者や長期出張者向けの宿泊施設で、運営はレッドホーストラスト。2026年9月の発表時点で北海道31店舗・1,030室。店舗の立地、5km圏の客室ストック、1名利用の料金が市内中央値のどこにあるかを公開データで読み解く。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "工事関係者向け宿泊",
+        "ワークマンハウス",
+        "レッドホーストラスト",
+        "苫小牧",
+        "倶知安"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195307-auto.png"
+    },
+    {
+      "id": "f6abe613342d3618",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ホテル相場2026年10月、44都道府県で前年超え｜47都道府県の推定成約ADR前年比マップ",
+      "url": "https://hotelbank.jp/trends/hotel-souba-2026-10-47-prefectures-adr-yoy-map",
+      "published_at": "2026-11-29T21:00:00+09:00",
+      "collected_at": "2026-11-30T12:49:17.555374+09:00",
+      "excerpt": "2026年10月のホテル相場は47都道府県のうち44都道府県で前年同月を上回り、前年比の中央値は+7.1%だった。青森+41.4%、愛知+26.8%、福岡+19.4%が上位。全国マップ、上位・下位10県、9月から符号が変わった県、業態別の伸びを推定成約ADRで整理する。",
+      "summary": "2026年10月のホテル相場は47都道府県のうち44都道府県で前年同月を上回り、前年比の中央値は+7.1%だった。青森+41.4%、愛知+26.8%、福岡+19.4%が上位。全国マップ、上位・下位10県、9月から符号が変わった県、業態別の伸びを推定成約ADRで整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "宿泊市場動向",
+        "ホテル相場",
+        "都道府県別",
+        "青森県",
+        "推定成約ADR",
+        "前年比"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195504-auto.png"
+    },
     {
       "id": "fd94aa1b4b636bbd",
       "source_id": "hotelbank",
