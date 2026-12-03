@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-03T02:55:23.353253+09:00",
-    "total_articles": 234,
-    "new_articles_last_run": 21,
+    "updated_at": "2026-12-04T06:53:32.539027+09:00",
+    "total_articles": 254,
+    "new_articles_last_run": 20,
     "ai_summaries_last_run": 0,
     "topic_counts": {
-      "miyako_ishigaki": 0,
-      "okinawa": 7,
-      "dx": 62
+      "miyako_ishigaki": 1,
+      "okinawa": 8,
+      "dx": 69
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-03T02:55:23.353253+09:00"
+        "checked_at": "2026-12-04T06:53:32.539027+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-03T02:55:23.353253+09:00"
+        "checked_at": "2026-12-04T06:53:32.539027+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,459 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-03T02:55:23.353253+09:00"
+        "checked_at": "2026-12-04T06:53:32.539027+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "0c38477b02e4ba13",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "黒部観光ホテルは営業中｜2026年12月の休館日6日と冬の料金・行き方",
+      "url": "https://hotelbank.jp/lifestyle/kurobe-kanko-hotel-open-winter-closed-days-price",
+      "published_at": "2026-12-04T04:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "黒部観光ホテル（長野県大町市・大町温泉郷）は営業中。公式に公表された2026年12月の休館日は4・6・10・13・14・17日の6日で、それ以外は営業する。2027年1〜3月の休館予定日、冬のOTA掲載価格（2名1室・税込で中央値18,600円、土曜25,600円）、信濃大町駅や安曇野ICからの行き方をまとめた。",
+      "summary": "黒部観光ホテル（長野県大町市・大町温泉郷）は営業中。公式に公表された2026年12月の休館日は4・6・10・13・14・17日の6日で、それ以外は営業する。2027年1〜3月の休館予定日、冬のOTA掲載価格（2名1室・税込で中央値18,600円、土曜25,600円）、信濃大町駅や安曇野ICからの行き方をまとめた。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "OTA"
+      ],
+      "tags": [
+        "ライフスタイル",
+        "休館日",
+        "大町温泉郷",
+        "温泉旅行",
+        "黒部観光ホテル",
+        "大町市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196877-auto.png"
+    },
+    {
+      "id": "2ae3c9bf8131be4c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ルートインのチェックアウトは10時・チェックインは15時｜延長料金と早着の目安【2026】",
+      "url": "https://hotelbank.jp/lifestyle/route-inn-checkout-checkin-time-fee-2026",
+      "published_at": "2026-12-04T04:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "ホテルルートインのチェックアウトは10時、チェックインは15時。10時を過ぎると14時まで1時間ごとに1名1,000円、早着も14〜15時は1名1,000円。連泊中の日中在室、遅い到着の連絡、時刻が異なる店舗の確かめ方まで公式FAQ（2026年12月2日確認）で整理。",
+      "summary": "ホテルルートインのチェックアウトは10時、チェックインは15時。10時を過ぎると14時まで1時間ごとに1名1,000円、早着も14〜15時は1名1,000円。連泊中の日中在室、遅い到着の連絡、時刻が異なる店舗の確かめ方まで公式FAQ（2026年12月2日確認）で整理。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "チェックアウト",
+        "レイトチェックアウト",
+        "延長料金",
+        "ホテルルートイン",
+        "ルートイン"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197033-auto.png"
+    },
+    {
+      "id": "6203fd58cb6a135f",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "沖縄のホテル、朝食付きは素泊まり比でシティ+24.5%・ビジネス+14.0% — 2食付の上乗せは全国下位、食事プランの値付けを読む",
+      "url": "https://hotelbank.jp/revenue-management/okinawa-hotel-meal-premium-breakfast-2026-11",
+      "published_at": "2026-12-03T21:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "沖縄県のホテルを同一ホテル内ペア比較で分析。2026年11月の朝食付きは素泊まり比でシティ+24.5%（N=8）、ビジネス+14.0%（N=75）と全国上位、2食付の上乗せは+20%台で全国下位だった。市町村別・月別の推移と推定成約ADRから、冬の食事プランの値付けを考える。",
+      "summary": "沖縄県のホテルを同一ホテル内ペア比較で分析。2026年11月の朝食付きは素泊まり比でシティ+24.5%（N=8）、ビジネス+14.0%（N=75）と全国上位、2食付の上乗せは+20%台で全国下位だった。市町村別・月別の推移と推定成約ADRから、冬の食事プランの値付けを考える。",
+      "summary_type": "excerpt",
+      "topics": [
+        "miyako_ishigaki",
+        "okinawa",
+        "dx"
+      ],
+      "matched_keywords": [
+        "宮古島",
+        "石垣市",
+        "沖縄",
+        "okinawa",
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "石垣市",
+        "食事プラン",
+        "朝食付きプラン",
+        "宮古島市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196854-auto.png"
+    },
+    {
+      "id": "453c455ca51b478e",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ルートイン一宮駅前を10億円で運営会社へ譲渡 — 鑑定7.95億円の1.26倍、1室676万円の出口",
+      "url": "https://hotelbank.jp/investment/route-inn-ichinomiya-ekimae-sale-1-billion-yen-marimo-reit-appraisal-premium-2026",
+      "published_at": "2026-12-03T21:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "マリモ地方創生リートがルートイン一宮駅前（148室）を運営会社へ10億円で譲渡。鑑定7.95億円の1.26倍、1室約676万円、譲渡価格ベースのNOI利回りは5.1%。一宮市の推定成約ADR（10月6,963円、前年比+11.5%）と駅前の客室供給から価格の合理性を分析する。",
+      "summary": "マリモ地方創生リートがルートイン一宮駅前（148室）を運営会社へ10億円で譲渡。鑑定7.95億円の1.26倍、1室約676万円、譲渡価格ベースのNOI利回りは5.1%。一宮市の推定成約ADR（10月6,963円、前年比+11.5%）と駅前の客室供給から価格の合理性を分析する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "マリモ地方創生リート",
+        "ルートイン一宮駅前",
+        "一宮市",
+        "ホテル売却",
+        "鑑定評価額"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195890-auto.png"
+    },
+    {
+      "id": "c13384ba85a0b4a4",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "羽田空港のホテル客室数は3km圏で9年に2.2倍の4,435室 — 12/26泊は45日前で他の土曜より+8pt",
+      "url": "https://hotelbank.jp/area-analysis/haneda-airport-3km-hotel-room-stock-4435-rooms-ota-ward-adr-year-end-booking-pace-2026",
+      "published_at": "2026-12-03T20:52:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "羽田空港の第1・第2ターミナル付近から3km圏のホテル客室は2017年末2,018室から2026年に4,435室へ2.2倍、増加は第3ターミナル直結と天空橋に集中した。大田区の10月ADRは14,410円で前年比+8.5%、12月26日泊は45日前で他の土曜より8pt先行する。",
+      "summary": "羽田空港の第1・第2ターミナル付近から3km圏のホテル客室は2017年末2,018室から2026年に4,435室へ2.2倍、増加は第3ターミナル直結と天空橋に集中した。大田区の10月ADRは14,410円で前年比+8.5%、12月26日泊は45日前で他の土曜より8pt先行する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "OTA"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "大田区",
+        "天空橋",
+        "羽田イノベーションシティ",
+        "客室ストック",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196154-auto.png"
+    },
+    {
+      "id": "04a59424885d9108",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "メトロエンジン、省庁の統計を元資料へのリンク付きで見られる「政府の統計・マクロデータ」を全プランに追加",
+      "url": "https://hotelbank.jp/services/metroengine-gov-stats-macro-data-2026",
+      "published_at": "2026-12-03T20:30:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "宿泊施設向けレベニューマネジメントシステム『メトロエンジンレベニューマネジメント』を提供するメトロエンジン株式会社は2026年12月3日、宿泊市場の調査画面に、省庁が公表している統計を見られる新しいメニュー「政府の統計・マクロデータ」を追加したと発表した。第一弾として観光庁の「宿泊旅行統計調査」「インバウンド消費動向調査」と、国土交通省の「建設工事費デフレーター」を掲載する。ベーシックプラン・リ […]",
+      "summary": "宿泊施設向けレベニューマネジメントシステム『メトロエンジンレベニューマネジメント』を提供するメトロエンジン株式会社は2026年12月3日、宿泊市場の調査画面に、省庁が公表している統計を見られる新しいメニュー「政府の統計・マクロデータ」を追加したと発表した。第一弾として観光庁の「宿泊旅行統計調査」「インバウンド消費動向調査」と、国土交通省の「建設工事費デフレーター」を掲載する。ベーシックプラン・リ […]",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "メトロエンジン"
+      ],
+      "tags": [
+        "サービス",
+        "プレスリリース"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/metroengine-gov-stats-img1_list.png"
+    },
+    {
+      "id": "df7bd6b1e3a848bb",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "三重県の旅館、お盆8/13は111軒中86軒で完売観測・GWはビジネス先行｜鳥羽・志摩・伊勢のADR×完売LT",
+      "url": "https://hotelbank.jp/investment/mie-ryokan-obon-sellout-gw-business-adr-lead-time-toba-shima-ise-2026",
+      "published_at": "2026-12-03T18:09:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "三重県の旅館は2026年お盆8月13日泊に対象111軒中86軒で宿泊日前の完売を観測し、22軒は45日以上前から完売。GW5月3日泊はビジネスホテルが32軒中20軒で先行した。鳥羽市の8月推定成約ADRは2.1万円・前年同月比−12.6%。ADR帯別の需要の厚さと地価から投資余地を読む。",
+      "summary": "三重県の旅館は2026年お盆8月13日泊に対象111軒中86軒で宿泊日前の完売を観測し、22軒は45日以上前から完売。GW5月3日泊はビジネスホテルが32軒中20軒で先行した。鳥羽市の8月推定成約ADRは2.1万円・前年同月比−12.6%。ADR帯別の需要の厚さと地価から投資余地を読む。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "志摩市",
+        "鳥羽市",
+        "伊勢市",
+        "完売リードタイム",
+        "ゴールデンウィーク"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195899-auto.png"
+    },
+    {
+      "id": "e844f3f260ba5baf",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "大阪のアパートメントホテルは浪速区に55% — 営業中33軒1,382室、4名利用で1人約8,200円",
+      "url": "https://hotelbank.jp/area-analysis/osaka-apartment-hotel-naniwa-ku-33-properties-1382-rooms-per-person-price-2026",
+      "published_at": "2026-12-03T15:15:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "大阪市のアパートメントホテルは、区分・名称ベースで営業中33軒1,382室。客室の55.0%が浪速区、18.5%が中央区に立地する。大人4名利用の掲載価格は1人あたり約8,200円で、半数超の施設は4名でも2名とほぼ同額だった。区別の推定成約ADR、開業の時系列、口コミの言語構成から開発・運営の示唆を整理する。",
+      "summary": "大阪市のアパートメントホテルは、区分・名称ベースで営業中33軒1,382室。客室の55.0%が浪速区、18.5%が中央区に立地する。大人4名利用の掲載価格は1人あたり約8,200円で、半数超の施設は4名でも2名とほぼ同額だった。区別の推定成約ADR、開業の時系列、口コミの言語構成から開発・運営の示唆を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "推定成約ADR",
+        "MIMARU",
+        "アパートメントホテル",
+        "ホテル開発",
+        "中央区"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196162-auto.png"
+    },
+    {
+      "id": "f9b095fce59c8a28",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "訪日ドイツ人は2025年42.9万人・+31.8%で過去最高 — 1人39.2万円・18泊、春に泊まる県と単価",
+      "url": "https://hotelbank.jp/inbound/germany-inbound-2025-429k-record-easter-spring-prefectures-adr",
+      "published_at": "2026-12-03T15:03:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "訪日ドイツ人は2025年に42万9,479人（+31.8%）で過去最高。1人39万2,251円・平均18.0泊の長期滞在型で、春の山はイースター休暇とともに動く。春に泊まる県と3〜4月の推定成約ADRを前年と比べ、2027年に向けた受け入れ余地を読む。",
+      "summary": "訪日ドイツ人は2025年に42万9,479人（+31.8%）で過去最高。1人39万2,251円・平均18.0泊の長期滞在型で、春の山はイースター休暇とともに動く。春に泊まる県と3〜4月の推定成約ADRを前年と比べ、2027年に向けた受け入れ余地を読む。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "インバウンド",
+        "イースター",
+        "訪日ドイツ人",
+        "ルフトハンザ",
+        "ドイツ",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195895-auto.png"
+    },
+    {
+      "id": "241d252332e65aa2",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "【取材】愛媛・松山「東道後のそらともり」に新サウナスイート「KORPI」誕生",
+      "url": "https://hotelbank.jp/shuzai/ehime-soratomori-korpi-2611open",
+      "published_at": "2026-12-03T11:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "愛媛県松山市の複合温浴施設「東道後のそらともり」は2026年11月21日、新たなサウナスイート「KORPI（コルピ）」を1室限定でオープンした。「氣養生」をコンセプトに掲げる同施設では、天然温泉やサウナを備えた宿泊客室を展開している。今回オープンした「KORPI」は、フィンランド語で「深い森」を意味し、音や香りを通じて自然への没入感を味わえる空間に仕上げた。約73㎡の客室には、音響特化型のレッ […]",
+      "summary": "愛媛県松山市の複合温浴施設「東道後のそらともり」は2026年11月21日、新たなサウナスイート「KORPI（コルピ）」を1室限定でオープンした。「氣養生」をコンセプトに掲げる同施設では、天然温泉やサウナを備えた宿泊客室を展開している。今回オープンした「KORPI」は、フィンランド語で「深い森」を意味し、音や香りを通じて自然への没入感を味わえる空間に仕上げた。約73㎡の客室には、音響特化型のレッ […]",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "取材",
+        "四国"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/main-655.jpg"
+    },
+    {
+      "id": "b3909072d8215b43",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "東京都、都内観光関係者向け「ナイトタイム観光フォーラム」を開催［PR］",
+      "url": "https://honichi.com/news/2026/12/03/nighttime-forum",
+      "published_at": "2026-12-03T10:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "東京都は12月14日、「第1回ナイトタイム観光フォーラム」を開催します。参加対象はナイトタイム観光に関心のある都内の観光事業者、自治体の観光担当部署や観光協会職員などです。",
+      "summary": "東京都は12月14日、「第1回ナイトタイム観光フォーラム」を開催します。参加対象はナイトタイム観光に関心のある都内の観光事業者、自治体の観光担当部署や観光協会職員などです。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "b8589ead66afd3fb",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "免税ソリューション提供のOcean、新免税制度の対応方針を発表ヤマトHDが出資",
+      "url": "https://honichi.com/news/2026/12/03/ocean_tax_refund",
+      "published_at": "2026-12-03T09:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "免税ソリューションを展開する株式会社Oceanは10月29日、「免税対応の現場実装」発表会を開催。11月1日に施行された新免税制度（リファンド方式）に伴う同社の対応方針について、同社の代表取締役星野遼氏が報告しました。また、同社へ出資するヤマトホールディングス株式会社から森憲司氏が登壇し、Oceanへの出資理由と今後のインバウンド市場への期待を述べました。",
+      "summary": "免税ソリューションを展開する株式会社Oceanは10月29日、「免税対応の現場実装」発表会を開催。11月1日に施行された新免税制度（リファンド方式）に伴う同社の対応方針について、同社の代表取締役星野遼氏が報告しました。また、同社へ出資するヤマトホールディングス株式会社から森憲司氏が登壇し、Oceanへの出資理由と今後のインバウンド市場への期待を述べました。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "リファンド方式"
+      ],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "c2ea22b06b5f7a53",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "訪日旅行で生成AIを使った人の84%が予定外の訪問先を追加、地方誘客の鍵は「移動案内」と「周遊商品」 ―電通・ジャパンブランド調査2026",
+      "url": "https://www.travelvoice.jp/20261203-160955",
+      "published_at": "2026-12-03T09:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "電通は「ジャパンブランド調査2026」の結果を発表。日本への再訪意向は46.9%で断トツ首位に。特にアジア地域の海外旅行経験者で再訪意向が高い傾向に。",
+      "summary": "電通は「ジャパンブランド調査2026」の結果を発表。日本への再訪意向は46.9%で断トツ首位に。特にアジア地域の海外旅行経験者で再訪意向が高い傾向に。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "生成ai",
+        "AI"
+      ],
+      "tags": [
+        "AI",
+        "訪日インバウンド",
+        "調査",
+        "電通"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "090cd588a6938224",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "年末年始の旅行者数は1.9%減の3889万人、国内は減少、海外は増加、平均費用は2000年以降で最高に ―JTB推計",
+      "url": "https://www.travelvoice.jp/20261203-160957",
+      "published_at": "2026-12-03T09:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "JTBは2026年末から2027年始の旅行者数を前年比1.9%減の3889万人、旅行消費額を1.9%増の2兆13億円と推計した。1人あたりの平均旅行予定費用は国内4万5000円、海外35万5000円で、ともに2000年以降で最高となる見通しだ。",
+      "summary": "JTBは2026年末から2027年始の旅行者数を前年比1.9%減の3889万人、旅行消費額を1.9%増の2兆13億円と推計した。1人あたりの平均旅行予定費用は国内4万5000円、海外35万5000円で、ともに2000年以降で最高となる見通しだ。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "年末年始",
+        "JTB",
+        "需要予測",
+        "マーケティング"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "365e16877f07f851",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "ASEANツーリズムフォーラム（ATF）2027、商談イベント「TRAVEX」で11カ国の最新観光情報を発信、1月18～22日にシンガポールで開催（PR）",
+      "url": "https://www.travelvoice.jp/20261203-160920",
+      "published_at": "2026-12-03T09:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "（PR）ASEAN観光フォーラム「ATF 2027」が2027年1月18～22日、シンガポールで開催。第46回となる今回は、ASEAN設立60周年を記念し、商談イベント「TRAVEX 2027」も実施。ASEAN11カ国の観光商品やサービス、観光産業の最新動向を紹介。",
+      "summary": "（PR）ASEAN観光フォーラム「ATF 2027」が2027年1月18～22日、シンガポールで開催。第46回となる今回は、ASEAN設立60周年を記念し、商談イベント「TRAVEX 2027」も実施。ASEAN11カ国の観光商品やサービス、観光産業の最新動向を紹介。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "MICE",
+        "PR",
+        "イベント"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "04c06ecdc4ff00c8",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "旧「ホテル雅叙園東京」、ヒルトンの高級ブランド「LXR」として本格開業、宿泊客向けに館内アートツアーも",
+      "url": "https://www.travelvoice.jp/20261203-160961",
+      "published_at": "2026-12-03T09:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "「雅叙園東京LXRホテルズ&リゾーツ」が2026年12月3日にグランドオープン。日本国内では、2021年に開業した「ROKU KYOTO, LXR Hotels & Resorts」に続き、2軒目のLXR。",
+      "summary": "「雅叙園東京LXRホテルズ&リゾーツ」が2026年12月3日にグランドオープン。日本国内では、2021年に開業した「ROKU KYOTO, LXR Hotels & Resorts」に続き、2軒目のLXR。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ホテル・旅館",
+        "新規開業"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "54ec517930b9b97a",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "星野リゾートトマム、今冬の新サービスを続々展開、ゲレンデ直結の新拠点や医師常駐のクリニック、道民向け割引も",
+      "url": "https://www.travelvoice.jp/20261203-160944",
+      "published_at": "2026-12-03T09:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "北海道の「星野リゾートトマム」にゲレンデ直結のサービス拠点「アドベンチャーベース」開設。ホテル内に医師が常駐する医療体制も整備。北海道民向け「雪離れ」対策も。",
+      "summary": "北海道の「星野リゾートトマム」にゲレンデ直結のサービス拠点「アドベンチャーベース」開設。ホテル内に医師が常駐する医療体制も整備。北海道民向け「雪離れ」対策も。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "スポーツ",
+        "ホテル・旅館",
+        "北海道",
+        "危機管理",
+        "新規開業"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "64d3e929371d4226",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "JTB、米国の宇宙施設をめぐる企業向け視察プログラムを開発へ、宇宙港運営会社と連携",
+      "url": "https://www.travelvoice.jp/20261203-160948",
+      "published_at": "2026-12-03T09:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "JTBは、スペースポート（宇宙港）オペレーターのASTRO GATE（アストロゲート）と、宇宙分野における連携・協力に関する基本合意書（MOU）を締結。",
+      "summary": "JTBは、スペースポート（宇宙港）オペレーターのASTRO GATE（アストロゲート）と、宇宙分野における連携・協力に関する基本合意書（MOU）を締結。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "JTB",
+        "宇宙事業",
+        "経営戦略、事業計画"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "2608a97673e3b9ca",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "成田空港、国際線外国人旅客数が10月として過去最高の221.1万人に",
+      "url": "https://honichi.com/news/2026/12/03/narita-airport202610",
+      "published_at": "2026-12-03T07:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "成田国際空港は11月26日、2026年10月の空港運用状況を発表しました。発表によると、国際線旅客数は310.8万人（前年同月比3％増）で、このうち外国人旅客数は221.1万人（同3％増）となり、10月として過去最高を記録しました。",
+      "summary": "成田国際空港は11月26日、2026年10月の空港運用状況を発表しました。発表によると、国際線旅客数は310.8万人（前年同月比3％増）で、このうち外国人旅客数は221.1万人（同3％増）となり、10月として過去最高を記録しました。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "2573e11b38126049",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "訪日客に人気の冬の温泉地ランキングTOP5大分県がトップ2独占（アゴダ）",
+      "url": "https://honichi.com/news/2026/12/03/agoda-onsen-ranking",
+      "published_at": "2026-12-03T06:00:00+09:00",
+      "collected_at": "2026-12-04T06:53:32.539027+09:00",
+      "excerpt": "デジタル旅行プラットフォーム「Agoda（アゴダ）」を運営するAgoda Company Pte. Ltd.は11月18日、「訪日旅行者に冬に人気の温泉地ランキングTOP5」を発表しました。ランキングでは、1位に「由布」、2位に「別府」がランクインし、大分県の温泉地がトップ2を占める結果となりました。なお、本ランキングは、2026年12月から2027年1月のチェックインを対象とした、海外旅行者による日本国内の宿泊施設検索データをもとに算出されています。",
+      "summary": "デジタル旅行プラットフォーム「Agoda（アゴダ）」を運営するAgoda Company Pte. Ltd.は11月18日、「訪日旅行者に冬に人気の温泉地ランキングTOP5」を発表しました。ランキングでは、1位に「由布」、2位に「別府」がランクインし、大分県の温泉地がトップ2を占める結果となりました。なお、本ランキングは、2026年12月から2027年1月のチェックインを対象とした、海外旅行者による日本国内の宿泊施設検索データをもとに算出されています。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "デジタル"
+      ],
+      "tags": [],
+      "image_url": ""
+    },
     {
       "id": "bd4fad36764fb13a",
       "source_id": "hotelbank",
