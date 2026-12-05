@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-04T20:21:03.655206+09:00",
-    "total_articles": 274,
-    "new_articles_last_run": 20,
+    "updated_at": "2026-12-05T12:55:43.665969+09:00",
+    "total_articles": 285,
+    "new_articles_last_run": 11,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 1,
       "okinawa": 8,
-      "dx": 73
+      "dx": 75
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-04T20:21:03.655206+09:00"
+        "checked_at": "2026-12-05T12:55:43.665969+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-04T20:21:03.655206+09:00"
+        "checked_at": "2026-12-05T12:55:43.665969+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,247 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-04T20:21:03.655206+09:00"
+        "checked_at": "2026-12-05T12:55:43.665969+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "b06f6ee41ab66a6d",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "丸亀駅のホテル投資｜1km圏の客室は9年で352→724室、市ADR6,604円と新築80室の必要単価",
+      "url": "https://hotelbank.jp/investment/marugame-station-1km-hotel-investment-724-rooms-adr-6604-required-adr-2026",
+      "published_at": "2026-12-05T12:13:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "丸亀駅周辺のホテル投資を検証。JR丸亀駅1km圏の客室は2017年の352室から2026年に724室へ倍増し、丸亀市の推定成約ADRは2026年10月に6,604円（前年同月比+7.1%）。居住人口・就業・地価・浸水想定と、新築80室の必要ADR約10,300〜11,300円、既存宿再生の許容投資額を試算する。",
+      "summary": "丸亀駅周辺のホテル投資を検証。JR丸亀駅1km圏の客室は2017年の352室から2026年に724室へ倍増し、丸亀市の推定成約ADRは2026年10月に6,604円（前年同月比+7.1%）。居住人口・就業・地価・浸水想定と、新築80室の必要ADR約10,300〜11,300円、既存宿再生の許容投資額を試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "丸亀市",
+        "丸亀駅",
+        "既存ホテル再生",
+        "必要ADR",
+        "客室ストック"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196224-auto.png"
+    },
+    {
+      "id": "157b77d33031966c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "長野県の宿お盆8/13は7日前までに36%が完売 — 旅館は41%、GW・市町村別ADRと価格帯の空白",
+      "url": "https://hotelbank.jp/investment/nagano-obon-gw-2026-sellout-timing-city-adr-price-band-whitespace",
+      "published_at": "2026-12-05T11:05:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "長野県のお盆（2026年8月13日）は351施設中35.9%が宿泊7日前までに完売し、旅館は40.8%に達した。価格帯で完売速度に差はなく、ADR2.4万円以上の客室は20.3%にとどまる。軽井沢町3.81万円など市町村別ADRと地価から投資余地を分析する。",
+      "summary": "長野県のお盆（2026年8月13日）は351施設中35.9%が宿泊7日前までに完売し、旅館は40.8%に達した。価格帯で完売速度に差はなく、ADR2.4万円以上の客室は20.3%にとどまる。軽井沢町3.81万円など市町村別ADRと地価から投資余地を分析する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "軽井沢町",
+        "ゴールデンウィーク",
+        "お盆",
+        "白馬村",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196235-auto.png"
+    },
+    {
+      "id": "5cce3b4e79286224",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ラマダン2027で訪日の山は3月前半か｜インドネシアは断食明け月+36.6%、泊まる県と3月ADR",
+      "url": "https://hotelbank.jp/inbound/ramadan-2027-japan-inbound-eid-march-indonesia-malaysia-prefectures-adr",
+      "published_at": "2026-12-05T10:10:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "2027年のラマダンは2月8日頃に始まり、断食明けは3月10日頃の見込み。インドネシアの訪日は断食明けの月に厚くなり、2026年3月は8万2,792人・+36.6%で過去最高だった。マレーシア・中東との違いと、泊まる都道府県、2026年3〜4月の推定成約ADR、2027年3月の在庫設計を読み解く。",
+      "summary": "2027年のラマダンは2月8日頃に始まり、断食明けは3月10日頃の見込み。インドネシアの訪日は断食明けの月に厚くなり、2026年3月は8万2,792人・+36.6%で過去最高だった。マレーシア・中東との違いと、泊まる都道府県、2026年3〜4月の推定成約ADR、2027年3月の在庫設計を読み解く。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "インバウンド",
+        "ムスリム",
+        "ラマダン",
+        "中東",
+        "断食明け",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196372-auto.png"
+    },
+    {
+      "id": "01a5e0417b327139",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "兵庫のシティホテル、10月の推定成約ADRは¥13,940で前年並みに — 夏の前年割れから持ち直し、ビジネスは+5.0%",
+      "url": "https://hotelbank.jp/revenue-management/hyogo-city-business-settled-adr-oct-2026",
+      "published_at": "2026-12-05T10:06:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "兵庫県のシティホテル（N=47）の推定成約ADRは2026年10月に¥13,940と前年並みに戻った。8月−8.7%・9月−7.8%の前年割れの背景と、ビジネスホテル（N=167）+5.0%との温度差、12月の予約進捗をレベニューマネージャー向けに整理する。",
+      "summary": "兵庫県のシティホテル（N=47）の推定成約ADRは2026年10月に¥13,940と前年並みに戻った。8月−8.7%・9月−7.8%の前年割れの背景と、ビジネスホテル（N=167）+5.0%との温度差、12月の予約進捗をレベニューマネージャー向けに整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "神戸",
+        "推定成約ADR",
+        "前年同月比",
+        "シティホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197148-auto.png"
+    },
+    {
+      "id": "8dd917d7d8c33b03",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "刈谷駅のホテル投資、1km圏915室は2018年から横ばい — 新築100室の必要ADRは1.39万〜1.52万円",
+      "url": "https://hotelbank.jp/investment/kariya-station-1km-hotel-investment-room-stock-915-required-adr-2026",
+      "published_at": "2026-12-05T10:02:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "刈谷駅のホテル投資を1km圏で検証。掲載8軒915室は2018年から横ばいで、就業者3万9,003人は居住人口の3.2倍。刈谷市の推定成約ADRは平常月6,100円、アジア競技大会の2026年9月は8,900円。新築100室でGOP利回り7%に必要なADRは1万3,900〜1万5,200円と試算した。",
+      "summary": "刈谷駅のホテル投資を1km圏で検証。掲載8軒915室は2018年から横ばいで、就業者3万9,003人は居住人口の3.2倍。刈谷市の推定成約ADRは平常月6,100円、アジア競技大会の2026年9月は8,900円。新築100室でGOP利回り7%に必要なADRは1万3,900〜1万5,200円と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "刈谷駅",
+        "西三河",
+        "刈谷市",
+        "必要ADR",
+        "用途地域"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196821-auto.png"
+    },
+    {
+      "id": "abc31ac942b6b608",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "湯村温泉とみやは廃業後に再開し営業中｜2020年廃業→2021年再オープン、荒湯1km圏は稼働9軒383室",
+      "url": "https://hotelbank.jp/area-analysis/yumura-onsen-tomiya-closed-2020-reopened-2021-arayu-1km-room-stock-2026",
+      "published_at": "2026-12-05T10:00:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "湯村温泉（兵庫県新温泉町）のとみやは営業中。旧法人は2020年3月末で廃業を決めたが、渡辺水産グループの宿として2021年10月20日にグランドオープンし、2026年11月も販売を確認。荒湯1km圏は稼働9軒383室、カニ期の旅館単価は夏の約1.8倍。",
+      "summary": "湯村温泉（兵庫県新温泉町）のとみやは営業中。旧法人は2020年3月末で廃業を決めたが、渡辺水産グループの宿として2021年10月20日にグランドオープンし、2026年11月も販売を確認。荒湯1km圏は稼働9軒383室、カニ期の旅館単価は夏の約1.8倍。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "とみや",
+        "新温泉町",
+        "旅館承継",
+        "湯村温泉",
+        "廃業"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195264-auto.png"
+    },
+    {
+      "id": "f08e57df6c6ee850",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "館山市の1月ホテル単価は18,766円・前年比+28.7%｜房総南部5市町の冬の山を確定月で読む",
+      "url": "https://hotelbank.jp/area-analysis/boso-south-winter-adr-tateyama-january-18766-yoy-28-7-five-cities-2026",
+      "published_at": "2026-12-05T10:00:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "館山市のホテル単価（推定成約ADR）は2026年1月に18,766円と前年同月比+28.7%、8月の94%に達した。鴨川市25,161円（+29.2%）、南房総市17,625円、勝浦市、鋸南町を加えた房総南部5市町の冬の山の高さと形を、確定月どうしの比較と冬の行事日程から読み解く。",
+      "summary": "館山市のホテル単価（推定成約ADR）は2026年1月に18,766円と前年同月比+28.7%、8月の94%に達した。鴨川市25,161円（+29.2%）、南房総市17,625円、勝浦市、鋸南町を加えた房総南部5市町の冬の山の高さと形を、確定月どうしの比較と冬の行事日程から読み解く。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "勝浦市",
+        "南房総市",
+        "房総半島",
+        "鋸南町",
+        "館山市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196202-auto.png"
+    },
+    {
+      "id": "f3c2af9d5bdc670e",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "名鉄グランドホテルは閉館せず営業中｜名古屋駅の料金と予約できる期間【2026年12月】",
+      "url": "https://hotelbank.jp/lifestyle/meitetsu-grand-hotel-still-open-nagoya",
+      "published_at": "2026-12-05T04:00:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "名鉄グランドホテル（名古屋駅）は閉館しておらず、宿泊営業を続けている。当初の2026年3月22日の営業終了は、再開発計画の見直しで延びた。2名1室の料金は1泊14,060円から。12月・1月の曜日別料金、予約方法と予約できる期間をまとめた。",
+      "summary": "名鉄グランドホテル（名古屋駅）は閉館しておらず、宿泊営業を続けている。当初の2026年3月22日の営業終了は、再開発計画の見直しで延びた。2名1室の料金は1泊14,060円から。12月・1月の曜日別料金、予約方法と予約できる期間をまとめた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "名古屋市中村区",
+        "営業継続",
+        "閉館",
+        "名鉄グランドホテル",
+        "宿泊料金"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197067-auto.png"
+    },
+    {
+      "id": "431dc149a684b4ba",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "立山国際ホテルは閉館せず営業中｜現在の名前・冬の料金・予約先",
+      "url": "https://hotelbank.jp/lifestyle/tateyama-kokusai-hotel-closed-tetra-resort",
+      "published_at": "2026-12-05T04:00:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "立山国際ホテルは閉館しておらず、現在は「ホテルテトラリゾート立山国際（旧立山国際ホテル）」の名で同じ住所・電話番号で営業中。2026年12月〜2027年1月の2名1室の掲載価格は平日19,800円前後、土曜22,000〜23,500円。温泉、立山駅からの送迎、予約先をまとめた。",
+      "summary": "立山国際ホテルは閉館しておらず、現在は「ホテルテトラリゾート立山国際（旧立山国際ホテル）」の名で同じ住所・電話番号で営業中。2026年12月〜2027年1月の2名1室の掲載価格は平日19,800円前後、土曜22,000〜23,500円。温泉、立山駅からの送迎、予約先をまとめた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "ホテルテトラリゾート立山国際",
+        "冬の料金",
+        "立山",
+        "立山国際ホテル",
+        "立山駅"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197208-auto.png"
+    },
+    {
+      "id": "bf4f34679f0ce433",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "三井ガーデンホテル大阪堂島浜プレミア、2027年2月26日開業 — 全220室と1km圏1.7万室の需給",
+      "url": "https://hotelbank.jp/supply-pipeline/mitsui-garden-hotel-osaka-dojimahama-premier-220-rooms-opening-2027-02-26",
+      "published_at": "2026-12-04T21:00:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "三井ガーデンホテル大阪堂島浜プレミアが2027年2月26日に全220室で開業し、既存館は同日「大阪中之島プレミア」へ改称する。半径1km圏の稼働客室17,225室に対し220室は1.3%。2月が谷の北区ADRを周辺区・既存館と比べ、開業期の売上感応度を試算する。",
+      "summary": "三井ガーデンホテル大阪堂島浜プレミアが2027年2月26日に全220室で開業し、既存館は同日「大阪中之島プレミア」へ改称する。半径1km圏の稼働客室17,225室に対し220室は1.3%。2月が谷の北区ADRを周辺区・既存館と比べ、開業期の売上感応度を試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "新規開業・供給",
+        "堂島浜",
+        "大阪市北区",
+        "2027年開業",
+        "中之島",
+        "複合開発"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196065-auto.png"
+    },
     {
       "id": "604b25b13fb87f32",
       "source_id": "hotelbank",
@@ -301,6 +537,29 @@
         "BCP"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196342-auto.png"
+    },
+    {
+      "id": "d6e629af0eb5bf01",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "アドベンチャー、韓国OTAとインドのBtoB旅行会社を子会社化、韓国で訪日商品の販路拡大、海外ホテルの品ぞろえも強化",
+      "url": "https://www.travelvoice.jp/20261204-160964",
+      "published_at": "2026-12-04T09:00:00+09:00",
+      "collected_at": "2026-12-05T12:55:43.665969+09:00",
+      "excerpt": "アドベンチャーは、韓国のOTAとインドのB2B旅行卸企業の株式取得を決定した。連結取扱規模は約1,800億円へと拡大し、アジア、中東、北米における流通網の強化とグローバル展開の加速を目指す。",
+      "summary": "アドベンチャーは、韓国のOTAとインドのB2B旅行卸企業の株式取得を決定した。連結取扱規模は約1,800億円へと拡大し、アジア、中東、北米における流通網の強化とグローバル展開の加速を目指す。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "OTA"
+      ],
+      "tags": [
+        "OTA",
+        "M&A"
+      ],
+      "image_url": ""
     },
     {
       "id": "22a6529d5e3c6ffe",
