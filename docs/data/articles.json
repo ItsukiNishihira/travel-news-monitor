@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-05T12:55:43.665969+09:00",
-    "total_articles": 285,
-    "new_articles_last_run": 11,
+    "updated_at": "2026-12-06T12:35:42.450001+09:00",
+    "total_articles": 295,
+    "new_articles_last_run": 10,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 1,
-      "okinawa": 8,
-      "dx": 75
+      "okinawa": 9,
+      "dx": 76
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-05T12:55:43.665969+09:00"
+        "checked_at": "2026-12-06T12:35:42.450001+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-05T12:55:43.665969+09:00"
+        "checked_at": "2026-12-06T12:35:42.450001+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,253 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-05T12:55:43.665969+09:00"
+        "checked_at": "2026-12-06T12:35:42.450001+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "bd12fe3c747a4af4",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "川越駅のホテル投資｜1km圏の客室は9年で388→588室、市ADR8,659円と新築100室の必要単価",
+      "url": "https://hotelbank.jp/investment/kawagoe-station-1km-hotel-investment-615-rooms-adr-8659-required-adr-2026",
+      "published_at": "2026-12-06T12:12:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "川越駅1km圏の稼働ホテルは7軒615室（2026年11月）。観光客716万人に対し1室あたり年1.16万人。川越市の推定成約ADRは10月8,659円（前年比+1.2%）。駅前地価で100室を新築すると必要ADRは約1.56万円、既存建物の転用なら約0.82万〜1.05万円と試算した。",
+      "summary": "川越駅1km圏の稼働ホテルは7軒615室（2026年11月）。観光客716万人に対し1室あたり年1.16万人。川越市の推定成約ADRは10月8,659円（前年比+1.2%）。駅前地価で100室を新築すると必要ADRは約1.56万円、既存建物の転用なら約0.82万〜1.05万円と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "川越駅",
+        "必要ADR",
+        "川越",
+        "埼玉県",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196325-auto.png"
+    },
+    {
+      "id": "4918d673ffa2d2d9",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "グランスノー奥伊吹のホテル投資24.2億円、冬150日なら必要ADR約8万円 — 54室・1室4,481万円の事業性試算",
+      "url": "https://hotelbank.jp/investment/grand-snow-okuibuki-hotel-54-rooms-2-42bn-yen-required-adr-150-days-2027",
+      "published_at": "2026-12-06T11:16:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "グランスノー奥伊吹がゲレンデ直結54室のホテルに総投資24.2億円を投じ、2027年12月開業を予定する。冬150日運営なら設例の必要ADRは約7.97万円、通年365日なら約3.27万円。周辺の客室ストック、白馬・湯沢の冬季ADR、滋賀の冬の稼働率から事業性を試算した。",
+      "summary": "グランスノー奥伊吹がゲレンデ直結54室のホテルに総投資24.2億円を投じ、2027年12月開業を予定する。冬150日運営なら設例の必要ADRは約7.97万円、通年365日なら約3.27万円。周辺の客室ストック、白馬・湯沢の冬季ADR、滋賀の冬の稼働率から事業性を試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "グランスノー奥伊吹",
+        "奥伊吹",
+        "米原市",
+        "必要ADR",
+        "滋賀県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196337-auto.png"
+    },
+    {
+      "id": "49babfdc50beefaf",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "東広島・八本松に148室の天然温泉ホテル、12月10日開業 — 3km圏の客室は17室→165室",
+      "url": "https://hotelbank.jp/supply-pipeline/higashihiroshima-hachihonmatsu-super-hotel-148-rooms-3km-room-stock-2026",
+      "published_at": "2026-12-06T10:31:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "スーパーホテル東広島八本松天然温泉が2026年12月10日に148室で開業。半径3km圏（10室以上）の客室は17室から165室へ、5km圏は951室に。東広島市の推定成約ADRは10月8,500円で前年同月比+11.8%。",
+      "summary": "スーパーホテル東広島八本松天然温泉が2026年12月10日に148室で開業。半径3km圏（10室以上）の客室は17室から165室へ、5km圏は951室に。東広島市の推定成約ADRは10月8,500円で前年同月比+11.8%。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "新規開業・供給",
+        "八本松",
+        "東広島市",
+        "天然温泉",
+        "広島県",
+        "客室供給"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197538-auto.png"
+    },
+    {
+      "id": "a3aa3dccd02b0a90",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "千葉のホテル推定成約ADR、確定10月はビジネス+7.5%・シティ+1.7% — 2年前比ではともに1割高で並ぶ",
+      "url": "https://hotelbank.jp/revenue-management/chiba-settled-adr-2026-10-business-city-two-year-view",
+      "published_at": "2026-12-06T10:09:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "千葉県の推定成約ADRを確定月同士で比較。2026年10月はビジネスホテル¥8,334（+7.5%）、シティホテル¥11,472（+1.7%）と前年同月比が分かれたが、2年前比では+10.5%と+11.2%で並ぶ。前年の発射台・業態間の倍率・推定OCCから月次で読み解き、11〜12月の現時点推定の扱いとRMのアクションを整理する。",
+      "summary": "千葉県の推定成約ADRを確定月同士で比較。2026年10月はビジネスホテル¥8,334（+7.5%）、シティホテル¥11,472（+1.7%）と前年同月比が分かれたが、2年前比では+10.5%と+11.2%で並ぶ。前年の発射台・業態間の倍率・推定OCCから月次で読み解き、11〜12月の現時点推定の扱いとRMのアクションを整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "推定成約ADR",
+        "前年同月比",
+        "シティホテル",
+        "千葉県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197296-auto.png"
+    },
+    {
+      "id": "e287c33140458885",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "気配りが口コミで評判の宿100軒、東京25軒・大阪11軒 — 旅館の言及率は中央値12.5%【2026年】",
+      "url": "https://hotelbank.jp/industry-trends/staff-attentiveness-review-top100-mention-rate-listed-price-2026",
+      "published_at": "2026-12-06T10:08:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "気配りが口コミで語られる宿の上位100軒は東京25軒・大阪11軒が最多。件数1位はBUB RESORT Yatsugatake 1,005件、率1位は月廼屋旅館40.2%。旅館・リゾート・シティ別の言及率と掲載価格帯の関係、専任スタッフ1名の費用を1室あたりで試算した。",
+      "summary": "気配りが口コミで語られる宿の上位100軒は東京25軒・大阪11軒が最多。件数1位はBUB RESORT Yatsugatake 1,005件、率1位は月廼屋旅館40.2%。旅館・リゾート・シティ別の言及率と掲載価格帯の関係、専任スタッフ1名の費用を1室あたりで試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "ホテルスタッフ",
+        "人員配置",
+        "接客サービス",
+        "気配り",
+        "掲載価格"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196575-auto.png"
+    },
+    {
+      "id": "b540e969650a2f15",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "恵庭・恵み野のホテルは5km圏6軒300室 — ARM恵庭102室が開業、2029年に2番館計画",
+      "url": "https://hotelbank.jp/area-analysis/eniwa-megumino-hotel-room-stock-arm-eniwa-102-rooms-fighters-farm-2026",
+      "published_at": "2026-12-06T10:08:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "恵庭・恵み野のホテルは恵み野駅5km圏で稼働6軒300室。2026年10月25日にホテルARM恵庭・恵み野駅前（102室）が開業し、客室は2019年比約3.8倍に。恵庭市の推定成約ADR、2029年の2番館計画、日本ハムのファーム移転を分析する。",
+      "summary": "恵庭・恵み野のホテルは恵み野駅5km圏で稼働6軒300室。2026年10月25日にホテルARM恵庭・恵み野駅前（102室）が開業し、客室は2019年比約3.8倍に。恵庭市の推定成約ADR、2029年の2番館計画、日本ハムのファーム移転を分析する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "アルムホールディングス",
+        "ホテルARM恵庭",
+        "恵み野",
+        "恵庭市",
+        "日本ハムファーム移転"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196858-auto.png"
+    },
+    {
+      "id": "19c33cd652e14354",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ザグランドキャッスル那覇首里城、2027年1月1日運営開始｜333室は看板替えで純増ゼロ・2026年1月ADR9,925円",
+      "url": "https://hotelbank.jp/supply-pipeline/the-grand-castle-naha-shurijo-hewitt-resort-2027-01-01-rebrand-333-rooms-no-net-increase-naha-january-adr",
+      "published_at": "2026-12-06T10:00:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "ザグランドキャッスル那覇首里城byヒューイットリゾートは2027年1月1日運営開始。ダブルツリーbyヒルトン那覇首里城333室の看板替えで純増はなく、首里1.5km圏の稼働客室は10軒1,204室。那覇市の2026年1月ADRは9,925円（前年同月比+25.6%）、2027年1月の掲載価格は16,064円。",
+      "summary": "ザグランドキャッスル那覇首里城byヒューイットリゾートは2027年1月1日運営開始。ダブルツリーbyヒルトン那覇首里城333室の看板替えで純増はなく、首里1.5km圏の稼働客室は10軒1,204室。那覇市の2026年1月ADRは9,925円（前年同月比+25.6%）、2027年1月の掲載価格は16,064円。",
+      "summary_type": "excerpt",
+      "topics": [
+        "okinawa"
+      ],
+      "matched_keywords": [
+        "那覇",
+        "首里",
+        "naha"
+      ],
+      "tags": [
+        "新規開業・供給",
+        "ザグランドキャッスル",
+        "首里",
+        "ヒューイットリゾート",
+        "ダブルツリーbyヒルトン",
+        "コアグローバルマネジメント"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195507-auto.png"
+    },
+    {
+      "id": "f9a6ec34fc3364dc",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "館内バーが口コミで評価される宿100軒｜旅館は言及率4.9%、単価は市区中央値の1.42倍",
+      "url": "https://hotelbank.jp/industry-trends/hotel-bar-review-top100-ryokan-mention-rate-adr-ratio-2026",
+      "published_at": "2026-12-06T10:00:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "館内バーが好意的に語られる宿の上位100軒を口コミ2,832件から分析。旅館の言及率中央値は4.86%、49室以下は4.30%。推定成約ADRは市区町村中央値の1.42倍。飲み放題型と有料バー型の違い、深夜営業の届出、オールインクルーシブ化の論点も整理する。",
+      "summary": "館内バーが好意的に語られる宿の上位100軒を口コミ2,832件から分析。旅館の言及率中央値は4.86%、49室以下は4.30%。推定成約ADRは市区町村中央値の1.42倍。飲み放題型と有料バー型の違い、深夜営業の届出、オールインクルーシブ化の論点も整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "深夜酒類提供",
+        "館内バー",
+        "飲み放題",
+        "オールインクルーシブ",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196416-auto.png"
+    },
+    {
+      "id": "437b57d3792264fc",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "神奈川県の旅館、11月三連休は箱根65軒中64軒が完売 — 45日以上前の完売はお盆の約2.8倍、湯河原は37軒すべて",
+      "url": "https://hotelbank.jp/investment/kanagawa-ryokan-sellout-november-3day-weekend-hakone-yugawara-obon-adr-2026",
+      "published_at": "2026-12-06T10:00:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "神奈川県の旅館は2026年11月の三連休初日11/21泊に、箱根町で対象65施設中64施設、湯河原町で37施設すべてが前日までに完売した。宿泊日の45日以上前から完売した箱根の旅館は44施設で、お盆8/13泊の約2.8倍。推定成約ADR・地価と合わせ、取得と改装投資の回収の論点を整理する。",
+      "summary": "神奈川県の旅館は2026年11月の三連休初日11/21泊に、箱根町で対象65施設中64施設、湯河原町で37施設すべてが前日までに完売した。宿泊日の45日以上前から完売した箱根の旅館は44施設で、お盆8/13泊の約2.8倍。推定成約ADR・地価と合わせ、取得と改装投資の回収の論点を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "三連休",
+        "湯河原",
+        "改装投資",
+        "温泉旅館",
+        "箱根"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196468-auto.png"
+    },
+    {
+      "id": "70aa757a89cd21d1",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "加賀屋の現在の状況｜休止中、再開は2028年度末目標・今泊まれる金沢茶屋は2名5.5万円〜",
+      "url": "https://hotelbank.jp/lifestyle/kagaya-current-status-reopening-2028-kanazawa-chaya",
+      "published_at": "2026-12-06T05:59:00+09:00",
+      "collected_at": "2026-12-06T12:35:42.450001+09:00",
+      "excerpt": "和倉温泉の加賀屋は2026年12月時点で営業休止中。新館は7階建て33室で2028年度末の開業が目標、あえの風は2028年度下期、虹と海は未定。今泊まれる加賀屋グループの宿「料理旅館金沢茶屋」の掲載価格（1泊2食・2名1室・税込、12月の中央値66,000円）と和倉温泉の探し方を確認日つきで整理。",
+      "summary": "和倉温泉の加賀屋は2026年12月時点で営業休止中。新館は7階建て33室で2028年度末の開業が目標、あえの風は2028年度下期、虹と海は未定。今泊まれる加賀屋グループの宿「料理旅館金沢茶屋」の掲載価格（1泊2食・2名1室・税込、12月の中央値66,000円）と和倉温泉の探し方を確認日つきで整理。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "料理旅館金沢茶屋",
+        "加賀屋",
+        "復興",
+        "和倉温泉",
+        "能登半島地震"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197361-auto.png"
+    },
     {
       "id": "b06f6ee41ab66a6d",
       "source_id": "hotelbank",
