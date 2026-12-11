@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-10T19:55:00.305829+09:00",
+    "updated_at": "2026-12-11T20:51:08.385861+09:00",
     "total_articles": 300,
     "new_articles_last_run": 20,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 3,
-      "okinawa": 9,
-      "dx": 69
+      "okinawa": 10,
+      "dx": 63
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-10T19:55:00.305829+09:00"
+        "checked_at": "2026-12-11T20:51:08.385861+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-10T19:55:00.305829+09:00"
+        "checked_at": "2026-12-11T20:51:08.385861+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,441 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-10T19:55:00.305829+09:00"
+        "checked_at": "2026-12-11T20:51:08.385861+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "8485d14515a4cbad",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "京の冬の旅2027の宿泊｜1/8〜3/18・15か所、東山区の2月ADRは秋の57% — 公開6区の冬の単価",
+      "url": "https://hotelbank.jp/sightseeing/kyo-no-fuyu-no-tabi-2027-hotel-adr-higashiyama-shimogyo-ward-winter-trough",
+      "published_at": "2026-12-11T18:12:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "京の冬の旅2027は1月8日〜3月18日、6区15か所で非公開文化財を特別公開。前回会期中の2026年2月、東山区の推定成約ADRは約1.8万円で11月の56.7%、下京区は45.8%だった。公開箇所のある6区の冬の宿泊単価と客室数、開幕週の予約の進み方を区別に整理する。",
+      "summary": "京の冬の旅2027は1月8日〜3月18日、6区15か所で非公開文化財を特別公開。前回会期中の2026年2月、東山区の推定成約ADRは約1.8万円で11月の56.7%、下京区は45.8%だった。公開箇所のある6区の冬の宿泊単価と客室数、開幕週の予約の進み方を区別に整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "観光",
+        "京の冬の旅",
+        "京都デスティネーションキャンペーン",
+        "冬の閑散期",
+        "特別公開",
+        "下京区"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197393-auto.png"
+    },
+    {
+      "id": "65cf62d27a195963",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "海老名駅のホテル開業は2028年、温浴付き約120室｜1km圏4軒666室に+18%・必要ADR1.1万〜1.7万円",
+      "url": "https://hotelbank.jp/investment/ebina-station-vina-gardens-hotel-onsen-120-rooms-2028-required-adr",
+      "published_at": "2026-12-11T18:09:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "海老名駅西口のViNA GARDENSに、小田急電鉄が約120室のホテルと天然温泉の日帰り温浴を備えた地上12階の棟を2028年に開業する予定。駅1km圏の稼働4軒666室に対し+18%の供給となる。就業人口2.64万人、地価、浸水想定、建設費から必要ADRを¥11,300〜¥17,300と試算した。",
+      "summary": "海老名駅西口のViNA GARDENSに、小田急電鉄が約120室のホテルと天然温泉の日帰り温浴を備えた地上12階の棟を2028年に開業する予定。駅1km圏の稼働4軒666室に対し+18%の供給となる。就業人口2.64万人、地価、浸水想定、建設費から必要ADRを¥11,300〜¥17,300と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "ViNA GARDENS",
+        "小田急電鉄",
+        "海老名",
+        "必要ADR",
+        "温浴施設"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197171-auto.png"
+    },
+    {
+      "id": "5de77680c717c17f",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "イタリアの訪日は2025年30.9万人・+34.6%で過去最高 — 山はイースターの4月、泊まる県と春の単価",
+      "url": "https://hotelbank.jp/inbound/italy-inbound-2025-309k-record-easter-april-prefectures-spring-adr",
+      "published_at": "2026-12-11T15:22:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "イタリアからの訪日客は2025年に30万9,377人（+34.6%）で過去最高。1人35万7,002円・平均13.7泊の長期滞在型で、春の山はイースターと祝日の並びで動く。泊まる県とイタリア語口コミの分布、3〜4月の推定成約ADRを前年と比べ、2027年3月28日のイースターに向けた受け入れ余地を読む。",
+      "summary": "イタリアからの訪日客は2025年に30万9,377人（+34.6%）で過去最高。1人35万7,002円・平均13.7泊の長期滞在型で、春の山はイースターと祝日の並びで動く。泊まる県とイタリア語口コミの分布、3〜4月の推定成約ADRを前年と比べ、2027年3月28日のイースターに向けた受け入れ余地を読む。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "インバウンド",
+        "イースター",
+        "イタリア",
+        "外国語口コミ",
+        "推定成約ADR",
+        "石川県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197376-auto.png"
+    },
+    {
+      "id": "dd42874f240bfeb9",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "新八柱駅のホテル、東横INN181室が2028年7月頃開業へ — 3km圏の客室140→321室、松戸市補助と必要ADR",
+      "url": "https://hotelbank.jp/investment/shin-yahashira-station-toyoko-inn-181-rooms-2028-matsudo-hotel-subsidy-required-adr",
+      "published_at": "2026-12-11T15:07:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "新八柱駅徒歩4分に東横INN（14階・181室）が2028年7月頃オープン予定。計画地3km圏の客室は140室から321室へ約2.3倍になる。松戸市のホテル等立地促進補助金の補助率・上限と1室あたりの効果、補助あり・なしの必要ADRを松戸市の推定成約ADR約8,000円と比べて試算した。",
+      "summary": "新八柱駅徒歩4分に東横INN（14階・181室）が2028年7月頃オープン予定。計画地3km圏の客室は140室から321室へ約2.3倍になる。松戸市のホテル等立地促進補助金の補助率・上限と1室あたりの効果、補助あり・なしの必要ADRを松戸市の推定成約ADR約8,000円と比べて試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "ホテル等立地促進補助金",
+        "新八柱",
+        "松戸市",
+        "必要ADR",
+        "東横イン"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197168-auto.png"
+    },
+    {
+      "id": "26c8984fcb29f2be",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "台湾の旧正月2027は2月6日、春節連休は2/4〜2/10の7連休｜2月に台湾客が寄る県と推定成約ADR",
+      "url": "https://hotelbank.jp/inbound/taiwan-lunar-new-year-2027-feb6-holiday-feb4-10-february-prefecture-share-adr",
+      "published_at": "2026-12-11T12:27:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "台湾の旧正月2027は2月6日（土）が元日（春節）で、行政機関の連休は2月4日（木）〜10日（水）の7連休。2026年より11日早く、台湾客の山は2月上旬へ移る。2月の台湾客の宿泊は北海道・新潟・長野など8道県に全国の30.7%が集まり、2026年2月の推定成約ADRは8道県すべてで前年同月を上回った。",
+      "summary": "台湾の旧正月2027は2月6日（土）が元日（春節）で、行政機関の連休は2月4日（木）〜10日（水）の7連休。2026年より11日早く、台湾客の山は2月上旬へ移る。2月の台湾客の宿泊は北海道・新潟・長野など8道県に全国の30.7%が集まり、2026年2月の推定成約ADRは8道県すべてで前年同月を上回った。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "インバウンド",
+        "旧正月",
+        "春節",
+        "推定成約ADR",
+        "台湾",
+        "新潟県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197399-auto.png"
+    },
+    {
+      "id": "4d5e93c37a87df51",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "加古川駅のホテル立地評価｜1km圏は3軒318室、5km圏は9年で579→940室・新築の必要ADR8,300円〜",
+      "url": "https://hotelbank.jp/investment/kakogawa-station-hotel-location-1km-318-rooms-5km-940-rooms-required-adr-2026",
+      "published_at": "2026-12-11T12:22:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "加古川駅1km圏の客室は3軒318室で2019年から横ばい、5km圏は579室から940室に増えた。洪水浸水想定3〜5m、加古川市10月の推定成約ADR7,050円を重ね、新築100室の必要ADRを約8,300〜9,500円と試算し、ADR×稼働率別の利回りを示す。",
+      "summary": "加古川駅1km圏の客室は3軒318室で2019年から横ばい、5km圏は579室から940室に増えた。洪水浸水想定3〜5m、加古川市10月の推定成約ADR7,050円を重ね、新築100室の必要ADRを約8,300〜9,500円と試算し、ADR×稼働率別の利回りを示す。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "加古川市",
+        "加古川駅",
+        "洪水浸水想定",
+        "必要ADR",
+        "客室ストック"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197174-auto.png"
+    },
+    {
+      "id": "f4c421ee7bcb5e6c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "韓国旧正月2027は2月7日（日）、連休は2/6〜9の4日間｜ソルラル（春節）に韓国客が泊まる県と2月の単価",
+      "url": "https://hotelbank.jp/inbound/korea-seollal-2027-feb7-4day-holiday-feb-prefectures-adr",
+      "published_at": "2026-12-11T11:21:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "韓国の旧正月（ソルラル）2027は2月7日（日）、連休は2月6日（土）〜9日（火）の4日間。韓国客の2月の宿泊は東京・大阪・福岡・北海道で68.8%を占め、2026年2月の推定成約ADRは沖縄+31.0%、北海道+11.9%、福岡+8.7%。日本側の暦と重ねた泊ごとの整理と宿の打ち手をまとめた。",
+      "summary": "韓国の旧正月（ソルラル）2027は2月7日（日）、連休は2月6日（土）〜9日（火）の4日間。韓国客の2月の宿泊は東京・大阪・福岡・北海道で68.8%を占め、2026年2月の推定成約ADRは沖縄+31.0%、北海道+11.9%、福岡+8.7%。日本側の暦と重ねた泊ごとの整理と宿の打ち手をまとめた。",
+      "summary_type": "excerpt",
+      "topics": [
+        "okinawa"
+      ],
+      "matched_keywords": [
+        "沖縄"
+      ],
+      "tags": [
+        "インバウンド",
+        "旧正月",
+        "ソルラル",
+        "春節",
+        "推定成約ADR",
+        "大阪府"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197404-auto.png"
+    },
+    {
+      "id": "58d353864170a95f",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "熊本の旅館、11月三連休は45日前に77%が完売｜お盆17%・南小国は全19軒、市町村別ADR",
+      "url": "https://hotelbank.jp/investment/kumamoto-ryokan-sellout-nov-3day-weekend-77pct-obon-17pct-municipal-adr-2026",
+      "published_at": "2026-12-11T11:01:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "熊本県の旅館118軒を同じ条件で追うと、11月三連休初日の11/21泊は宿泊45日前に77.1%（109軒中84軒）が残室0室、お盆8/13泊は17.3%だった。南小国町は対象19軒すべてが45日前に完売。市町村別の推定成約ADR、地価、2026年の新規開業と重ね、温泉地ごとの投資機会を整理する。",
+      "summary": "熊本県の旅館118軒を同じ条件で追うと、11月三連休初日の11/21泊は宿泊45日前に77.1%（109軒中84軒）が残室0室、お盆8/13泊は17.3%だった。南小国町は対象19軒すべてが45日前に完売。市町村別の推定成約ADR、地価、2026年の新規開業と重ね、温泉地ごとの投資機会を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "山鹿温泉",
+        "天草",
+        "九州ふっこう応援割",
+        "南小国町",
+        "熊本県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197178-auto.png"
+    },
+    {
+      "id": "f65470b4d09c587f",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "北海道の旅館完売は2026年11月21日泊で144軒中96軒 — 定山渓は11軒中7軒が30日前、ADR×完売LT",
+      "url": "https://hotelbank.jp/investment/hokkaido-ryokan-sellout-2026-11-21-96-of-144-jozankei-noboribetsu-adr-lead-time-reinvestment",
+      "published_at": "2026-12-11T10:04:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "北海道の旅館は2026年11月21日泊で144軒中96軒が完売し、43軒は30日以上前に埋まった。定山渓は11軒中7軒、ADR2万円以上の帯は48%が早期完売。一方で前日の残室10.0%は45都道府県で最も高い。温泉地別のADR×完売LTから再投資の余地を試算する。",
+      "summary": "北海道の旅館は2026年11月21日泊で144軒中96軒が完売し、43軒は30日以上前に埋まった。定山渓は11軒中7軒、ADR2万円以上の帯は48%が早期完売。一方で前日の残室10.0%は45都道府県で最も高い。温泉地別のADR×完売LTから再投資の余地を試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "定山渓温泉",
+        "推定成約ADR",
+        "登別温泉",
+        "3連休",
+        "旅館投資"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197328-auto.png"
+    },
+    {
+      "id": "900b73e3cde61b4d",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "YOTEL東京銀座244室をWestmontが取得、ヒルトン連携へ — 新橋1km圏は稼働90軒1.48万室",
+      "url": "https://hotelbank.jp/investment/yotel-tokyo-ginza-244-rooms-westmont-acquisition-frasers-select-by-hilton-shimbashi-1km-stock-2026",
+      "published_at": "2026-12-11T10:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "YOTEL東京銀座（244室）をカナダのWestmont Hospitality GroupがFrasers Propertyから取得した。取得価格は非公表で、ヒルトンとの提携方針が示されている。新橋・銀座1km圏は稼働90軒14,835室、港区の2026年10月ADRは22,400円（前年同月比+14.4%）。",
+      "summary": "YOTEL東京銀座（244室）をカナダのWestmont Hospitality GroupがFrasers Propertyから取得した。取得価格は非公表で、ヒルトンとの提携方針が示されている。新橋・銀座1km圏は稼働90軒14,835室、港区の2026年10月ADRは22,400円（前年同月比+14.4%）。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "Frasers Property",
+        "Westmont Hospitality Group",
+        "YOTEL東京銀座",
+        "セレクトbyヒルトン",
+        "新橋"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-197158-d548eea7ac3e.jpg"
+    },
+    {
+      "id": "20948f2b48297f01",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "AIエージェント時代のOTAの存在意義とは？ホッパーCEOが見通す流通構造の変化、手数料モデルの限界、代替されない価値",
+      "url": "https://www.travelvoice.jp/20261211-161000",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "OTAホッパー（Hopper）のCEO兼共同創業者フレデリック・ラロンド氏は、「The Phocuswright Conference 2026」のインタビューで自律型AIエージェントの台頭やこれからのOTAの役割などについて語った。",
+      "summary": "OTAホッパー（Hopper）のCEO兼共同創業者フレデリック・ラロンド氏は、「The Phocuswright Conference 2026」のインタビューで自律型AIエージェントの台頭やこれからのOTAの役割などについて語った。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "AI",
+        "OTA"
+      ],
+      "tags": [
+        "AI",
+        "OTA",
+        "フォーカスライト",
+        "経営戦略、事業計画"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "4bb5f63e77992610",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "世界ホテル大手アコー、メタ社のAIエージェント「Muse」と連携、会話で希望に合う宿泊先を提案、直接予約につなぐ",
+      "url": "https://www.travelvoice.jp/20261211-160997",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "アコーの予約プラットフォーム兼ロイヤリティプログラム「ALL Accor」は、Metaが提供するAI「Muse」と連携。",
+      "summary": "アコーの予約プラットフォーム兼ロイヤリティプログラム「ALL Accor」は、Metaが提供するAI「Muse」と連携。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "tags": [
+        "AI",
+        "ホテル・旅館",
+        "ロイヤリティプログラム"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "32074db9d494e9ff",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "【2027年版】台湾の祝日・連休カレンダーとインバウンド動向",
+      "url": "https://honichi.com/news/2026/12/11/2027taiwanholiday",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "台湾は、訪日外客数・訪日外国人消費額いずれも毎年上位にランクインしており、インバウンド市場において重要な国・地域の一つです。台湾市場に向けてプロモーションを実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まるタイミングを把握しておくことが重要です。本記事では、2027年の台湾の祝日・連休をまとめて紹介し、最新の訪日動向についても解説します。",
+      "summary": "台湾は、訪日外客数・訪日外国人消費額いずれも毎年上位にランクインしており、インバウンド市場において重要な国・地域の一つです。台湾市場に向けてプロモーションを実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まるタイミングを把握しておくことが重要です。本記事では、2027年の台湾の祝日・連休をまとめて紹介し、最新の訪日動向についても解説します。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "c8dff99e38bb5255",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "ドバイ、有料・招待制の観光会員プログラムを開始、5年間有効な複数回入国ビザ、民間企業から各種特典を付与",
+      "url": "https://www.travelvoice.jp/20261211-160996",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "ドバイ経済観光局（DET）は、新たに招待制の観光会員プログラム「ドバイ・アクセス・クラブ（Dubai Access Club）」を立ち上げた。ドバイへの再訪を促す取り組みとして。",
+      "summary": "ドバイ経済観光局（DET）は、新たに招待制の観光会員プログラム「ドバイ・アクセス・クラブ（Dubai Access Club）」を立ち上げた。ドバイへの再訪を促す取り組みとして。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ロイヤリティプログラム",
+        "海外旅行"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "1fb43d8657089318",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "アブダビ、文化観光の促進へ新たな近現代美術館、ルーヴル美術館と同地区に「グッゲンハイム・アブダビ」が開館",
+      "url": "https://www.travelvoice.jp/20261211-161006",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "アブダビ文化観光局が2026年12月11日、フランク・ゲーリー設計の近現代美術館「グッゲンハイム・アブダビ」を開館した。1960年代以降の美術品を展示し、開館記念の展覧会や特別プログラムも実施する。",
+      "summary": "アブダビ文化観光局が2026年12月11日、フランク・ゲーリー設計の近現代美術館「グッゲンハイム・アブダビ」を開館した。1960年代以降の美術品を展示し、開館記念の展覧会や特別プログラムも実施する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "現地情報"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "d7d8d09144309071",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "イタリア・ローマに新名所、コロッセオ隣に「剣闘士養成所の遺跡」一般公開、入場料は12ユーロ",
+      "url": "https://www.travelvoice.jp/20261211-160979",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "ロイター通信によると、ローマのコロッセオの新たな見どころとして、かつての剣闘士養成所「ルードゥス・マグヌス（Ludus Magnus）」の一般公開が始まった。",
+      "summary": "ロイター通信によると、ローマのコロッセオの新たな見どころとして、かつての剣闘士養成所「ルードゥス・マグヌス（Ludus Magnus）」の一般公開が始まった。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ロイター通信",
+        "海外旅行",
+        "現地情報"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "37b0ebf5ef0b783c",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "福島県・スパリゾートハワイアンズ、温泉旅館の運営開始、宿泊施設5施設・総客室数536室に拡大",
+      "url": "https://www.travelvoice.jp/20261211-161005",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "常磐興産は2026年12月11日より、スパリゾートハワイアンズ隣接の温泉旅館「ときわの宿浜とく」の運営を開始した。全60室が加わり宿泊規模は5施設536室に拡大。",
+      "summary": "常磐興産は2026年12月11日より、スパリゾートハワイアンズ隣接の温泉旅館「ときわの宿浜とく」の運営を開始した。全60室が加わり宿泊規模は5施設536室に拡大。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "新規開業"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "60675b3d56933435",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "観光消費の増加だけでは限界、EYが新たな財源確保の仕組みを提言、「訪問地域貢献税」も選択肢に、地域貢献の仕組み不在に一石",
+      "url": "https://www.travelvoice.jp/20261210-160995",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "EYストラテジー・アンド・コンサルティングが地域への再投資を促す新提言を発表。消費頼みの限界を指摘し、訪問者をゲストから「地域の担い手」へ転換する仕組みを訴えた。",
+      "summary": "EYストラテジー・アンド・コンサルティングが地域への再投資を促す新提言を発表。消費頼みの限界を指摘し、訪問者をゲストから「地域の担い手」へ転換する仕組みを訴えた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "DMO",
+        "オーバーツーリズム",
+        "ホテル・旅館",
+        "自治体",
+        "訪日インバウンド",
+        "EY"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "602d380fccb1dd2c",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "【12月2週人気記事】主要観光地107か所の4割で訪日客が減少台湾が6割超の地点で首位にほか｜インバウンドニュース週間アクセスTOP5",
+      "url": "https://honichi.com/news/2026/12/11/accessranking_20261211",
+      "published_at": "2026-12-11T08:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "この1週間でアクセス数が多かった、インバウンドニュースのランキングを発表します！見逃している記事があれば、この機会にぜひご覧ください。",
+      "summary": "この1週間でアクセス数が多かった、インバウンドニュースのランキングを発表します！見逃している記事があれば、この機会にぜひご覧ください。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "778e2052ea42fb44",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "ベトナム航空、年末年始にハノイ〜長崎線で初のチャーター便運航へ",
+      "url": "https://honichi.com/news/2026/12/11/taipei-nagasaki",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "collected_at": "2026-12-11T20:51:08.385861+09:00",
+      "excerpt": "長崎県は11月25日、ベトナム航空が年末年始にハノイ〜長崎線にて初のチャーター便を運航すると発表しました。1往復2便での運航が予定されており、現地旅行会社によると、運航スケジュールは次のとおりです。行き：ハノイ（12月29日*1時50分）出発→長崎（7時30分）到着帰り：長崎（1月2日12時）出発→ハノイ（14時50分）到着 *ツアー出発日は12月28日チャーター便が含まれるツアーでは、長崎だけでなく福岡や熊本にも立ち寄る予定...",
+      "summary": "長崎県は11月25日、ベトナム航空が年末年始にハノイ〜長崎線にて初のチャーター便を運航すると発表しました。1往復2便での運航が予定されており、現地旅行会社によると、運航スケジュールは次のとおりです。行き：ハノイ（12月29日*1時50分）出発→長崎（7時30分）到着帰り：長崎（1月2日12時）出発→ハノイ（14時50分）到着 *ツアー出発日は12月28日チャーター便が含まれるツアーでは、長崎だけでなく福岡や熊本にも立ち寄る予定...",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
     {
       "id": "9e258dc7388e4844",
       "source_id": "hotelbank",
@@ -6296,457 +6726,6 @@
         "推定OCC"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-194971-auto.png"
-    },
-    {
-      "id": "428d7627ab163438",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "新潟県ホテルの完売、お盆は旅館124軒中103軒・GWはビジネスが先行｜ADR×完売LTで読む投資余地",
-      "url": "https://hotelbank.jp/investment/niigata-hotel-sellout-obon-ryokan-gw-business-adr-lead-time-investment-2026",
-      "published_at": "2026-11-25T10:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "新潟県のホテル・旅館は2026年お盆の8月13日に旅館124軒中103軒、GWの5月3日はビジネスホテル24軒中10軒が完売を観測した。完売の早さ（LT45→1）を市町村別の推定成約ADRと価格帯に重ね、旅館3万円以上14軒・166室などの投資余地と、津波・液状化の想定区域を整理する。",
-      "summary": "新潟県のホテル・旅館は2026年お盆の8月13日に旅館124軒中103軒、GWの5月3日はビジネスホテル24軒中10軒が完売を観測した。完売の早さ（LT45→1）を市町村別の推定成約ADRと価格帯に重ね、旅館3万円以上14軒・166室などの投資余地と、津波・液状化の想定区域を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "新潟市",
-        "推定成約ADR",
-        "新潟県",
-        "長岡市",
-        "ホテル投資"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195033-auto.png"
-    },
-    {
-      "id": "58b7e3b20e7ba2a5",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "2人以上世帯のネット「旅行」支出は8％増、ネット消費全体の伸びをけん引 ―家計消費状況調査（2026年9月）",
-      "url": "https://www.travelvoice.jp/20261126-160910",
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "総務省統計局による「家計消費状況調査」によると、2026年9月の二人以上の世帯のネットショッピング支出額は前年比0.6％増の2万6303円。そのうち旅行関係費は6255円で前年比8.0％増となった。",
-      "summary": "総務省統計局による「家計消費状況調査」によると、2026年9月の二人以上の世帯のネットショッピング支出額は前年比0.6％増の2万6303円。そのうち旅行関係費は6255円で前年比8.0％増となった。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "図解シリーズ",
-        "調査"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "326665efa4aff5b6",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "「現地の人が通う店」の情報が価値にローンチから約1年で400万ダウンロードを記録した「食べログ多言語版アプリ」のこだわり",
-      "url": "https://honichi.com/news/2026/11/25/tabelog-inbound",
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "レストラン検索・予約サービスの「食べログ」を提供するカカクコムは2024年にインバウンド向けネット予約をリリースして以降、インバウンド事業を本格展開しています。そんな同社が、2025年11月にリリースしたのが、訪日旅行者向けに現地の人が通う店の情報や口コミを提供する「食べログ多言語版アプリ」です。英語・中国語（繁体字）・韓国語・タイ語に対応し、日本全国7万店以上の飲食店のインバウンド予約を受け付ける同アプリは、リリースから約1年で累計ダウンロード数400万を突破しました（2026年10...",
-      "summary": "レストラン検索・予約サービスの「食べログ」を提供するカカクコムは2024年にインバウンド向けネット予約をリリースして以降、インバウンド事業を本格展開しています。そんな同社が、2025年11月にリリースしたのが、訪日旅行者向けに現地の人が通う店の情報や口コミを提供する「食べログ多言語版アプリ」です。英語・中国語（繁体字）・韓国語・タイ語に対応し、日本全国7万店以上の飲食店のインバウンド予約を受け付ける同アプリは、リリースから約1年で累計ダウンロード数400万を突破しました（2026年10...",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "アプリ"
-      ],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "56b212d4d1588f7e",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "HIS社員が地域で実践する地方創生とは？誘客から関係人口づくりまで、旅行会社のノウハウとデジタル技術を活用した3地域の事例（PR）",
-      "url": "https://www.travelvoice.jp/20261125-160854",
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "（PR）HISが社員の自治体出向で進める地方創生とは？旅行会社の知見と地域活性化への情熱、デジタル技術で誘客や関係人口創出に挑む、熊本県球磨村・長野県木曽町・東京都奥多摩町の事例。",
-      "summary": "（PR）HISが社員の自治体出向で進める地方創生とは？旅行会社の知見と地域活性化への情熱、デジタル技術で誘客や関係人口創出に挑む、熊本県球磨村・長野県木曽町・東京都奥多摩町の事例。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "デジタル"
-      ],
-      "tags": [
-        "インタビュー",
-        "PR",
-        "HIS",
-        "自治体",
-        "地方創生"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "32a77be855e460e5",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "米フォーカスライトの旅行イノベーション最優秀賞に「Pintours」、来訪者に合わせて案内を変える観光施設向けAIガイドを開発",
-      "url": "https://www.travelvoice.jp/20261125-160908",
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "米国の旅行調査会社フォーカスライトが主催する「フォーカスライト・カンファレンス2026」で、「Travel Innovator of the Year（トラベル・イノベーター・オブ・ザ・イヤー）」に、「Pintours」が選出された。AIで観光施設やアトラクションなどでの体験を「パーソナルガイド」に変えるソリューションを開発。",
-      "summary": "米国の旅行調査会社フォーカスライトが主催する「フォーカスライト・カンファレンス2026」で、「Travel Innovator of the Year（トラベル・イノベーター・オブ・ザ・イヤー）」に、「Pintours」が選出された。AIで観光施設やアトラクションなどでの体験を「パーソナルガイド」に変えるソリューションを開発。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "AI"
-      ],
-      "tags": [
-        "AI",
-        "アワード、認定",
-        "フォーカスライト",
-        "外電"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "63e931294e9cf66c",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "飲食店予約「食べログ」、多言語版で訪日客向けに寿司作りや酒蔵ツアーを販売、「JTB BÓKUN」と在庫をリアルタイム連携",
-      "url": "https://www.travelvoice.jp/20261125-160914",
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "体験アクティビティ予約管理システム「JTB BÓKUN」は、レストラン検索・予約サービス「食べログ」の多言語版アプリとAPI連携。食体験アクティビティ事業者に新たな販路。",
-      "summary": "体験アクティビティ予約管理システム「JTB BÓKUN」は、レストラン検索・予約サービス「食べログ」の多言語版アプリとAPI連携。食体験アクティビティ事業者に新たな販路。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "デジタル",
-        "アプリ",
-        "テクノロジー",
-        "API"
-      ],
-      "tags": [
-        "JTB",
-        "ガストロノミー",
-        "デジタル・テクノロジー",
-        "訪日インバウンド"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "a2307c6c5351fa69",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "JTB山北会長「AI時代こそ人材育成」、アコーCEOと議論した観光産業の次の10年、旅先での協業も焦点",
-      "url": "https://www.travelvoice.jp/20261124-160817",
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "WTTCグローバルサミットでJTB山北栄二郎会長とアコーのセバスチャン・バザン会長兼CEOが対談。AIによる旅行の意思決定の変化、人材の高度化、ホテルと旅行会社の協業、雇用創出をめぐる討論を詳報。",
-      "summary": "WTTCグローバルサミットでJTB山北栄二郎会長とアコーのセバスチャン・バザン会長兼CEOが対談。AIによる旅行の意思決定の変化、人材の高度化、ホテルと旅行会社の協業、雇用創出をめぐる討論を詳報。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "AI"
-      ],
-      "tags": [
-        "レポート",
-        "WTTC",
-        "JTB",
-        "AI"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "ce3f9ed444a30163",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "宿泊施設の人材不足解消への一手を学ぶ、12月は「プロの調理人活用」編、観光庁がウェビナー開催 ―12月3日（PR）",
-      "url": "https://www.travelvoice.jp/20261125-160898",
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "（PR）12月3日、観光庁が宿泊事業者向け無料セミナーを開催。テーマは「プロの調理人活用」。シェアダイン今野氏が登壇し、調理師不足の解消や人材定着につながる新たな採用手法を解説する。詳細はこちら。",
-      "summary": "（PR）12月3日、観光庁が宿泊事業者向け無料セミナーを開催。テーマは「プロの調理人活用」。シェアダイン今野氏が登壇し、調理師不足の解消や人材定着につながる新たな採用手法を解説する。詳細はこちら。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "PR",
-        "イベント",
-        "ホテル・旅館",
-        "観光庁"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "0c34c6b8442681b3",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "商船三井・さんふらわあ、船内を「海のオーベルジュ」をテーマに改装、大洗／苫小牧のフェリー「ふらの」",
-      "url": "https://www.travelvoice.jp/20261125-160916",
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "商船三井さんふらわあは、夕方便「さんふらわあふらの」のパブリックスペースをリニューアルし、2026年11月24日の大洗出港便から運航を開始。",
-      "summary": "商船三井さんふらわあは、夕方便「さんふらわあふらの」のパブリックスペースをリニューアルし、2026年11月24日の大洗出港便から運航を開始。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "国内旅行"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "f444eb3c8f4a434f",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "「金木犀の香り」が訪日韓国人客に人気、関連商品を調べるユーザーが前年の約5.8倍に",
-      "url": "https://honichi.com/news/2026/11/25/payke-osmanthus-korea",
-      "published_at": "2026-11-25T08:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "訪日外国人向けショッピングサポートアプリ「Payke（ペイク）」を運営する株式会社Paykeは、訪日外国人ユーザーの商品スキャンデータをもとに、「金木犀（キンモクセイ）」の香りの商品への関心を市場別に分析しました。その結果、金木犀の香りの商品を調べた韓国籍ユーザーの割合が、前年同期比で約5.8倍となりました。比較した市場のうち、大きな伸びが見られたのは韓国のみでした。なお同調査は、2026年4月から9月に日本国内で商品をスキャンした訪日外国人ユーザーのうち、金木犀の香りの商品をスキ...",
-      "summary": "訪日外国人向けショッピングサポートアプリ「Payke（ペイク）」を運営する株式会社Paykeは、訪日外国人ユーザーの商品スキャンデータをもとに、「金木犀（キンモクセイ）」の香りの商品への関心を市場別に分析しました。その結果、金木犀の香りの商品を調べた韓国籍ユーザーの割合が、前年同期比で約5.8倍となりました。比較した市場のうち、大きな伸びが見られたのは韓国のみでした。なお同調査は、2026年4月から9月に日本国内で商品をスキャンした訪日外国人ユーザーのうち、金木犀の香りの商品をスキ...",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "アプリ"
-      ],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "1dea8ee4371b45c6",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "白馬エリア、冬のインバウンド成長から通年・滞在型の観光地経営へHAKUBAVALLEY TOURISMが観光グランドデザインを策定",
-      "url": "https://honichi.com/news/2026/11/25/hakuba-valley-tourism-grand-design",
-      "published_at": "2026-11-25T07:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "一般社団法人HAKUBAVALLEY TOURISM（以下、HVT）は11月5日、長野県の大町市・白馬村・小谷村の3市村を対象とした指針「Hakuba Valley観光グランドデザイン」を公開しました。冬季のインバウンド需要を軸に成長を遂げてきた同エリアにおいて、今後は季節や地域の偏り、地域経済の域外流出といった課題に対応し、通年型・滞在型の観光地経営へ移行する方針が示されています。",
-      "summary": "一般社団法人HAKUBAVALLEY TOURISM（以下、HVT）は11月5日、長野県の大町市・白馬村・小谷村の3市村を対象とした指針「Hakuba Valley観光グランドデザイン」を公開しました。冬季のインバウンド需要を軸に成長を遂げてきた同エリアにおいて、今後は季節や地域の偏り、地域経済の域外流出といった課題に対応し、通年型・滞在型の観光地経営へ移行する方針が示されています。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "0c2c5cd616ba4b9c",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "ホテルのランドリーサービス料金は？ワイシャツ300円台から、コインランドリーは1回300〜500円【2026年11月】",
-      "url": "https://hotelbank.jp/lifestyle/hotel-laundry-service-price-guide",
-      "published_at": "2026-11-25T05:59:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "ホテルのランドリーサービス料金を公式サイトの掲載例で解説。預けるクリーニングはワイシャツ1枚300円台から、宿泊者用コインランドリーは1回300〜500円ほど。受付締切や洗剤の要否、出張・連泊・子連れの使い分けまで、予約前に確認したい点を整理します。",
-      "summary": "ホテルのランドリーサービス料金を公式サイトの掲載例で解説。預けるクリーニングはワイシャツ1枚300円台から、宿泊者用コインランドリーは1回300〜500円ほど。受付締切や洗剤の要否、出張・連泊・子連れの使い分けまで、予約前に確認したい点を整理します。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ライフスタイル",
-        "クリーニング",
-        "ホテルの使い方",
-        "ランドリーサービス",
-        "出張",
-        "子連れ旅行"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195653-auto.png"
-    },
-    {
-      "id": "20840ded6446fef4",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "大江戸温泉物語お台場は2021年9月5日に閉館｜今お台場・有明で泊まるなら6軒、12月は1室2名9,270円〜【2026年】",
-      "url": "https://hotelbank.jp/lifestyle/odaiba-ooedo-onsen-closed-ariake-hotels-december-2026",
-      "published_at": "2026-11-25T04:00:00+09:00",
-      "collected_at": "2026-11-25T14:08:08.255850+09:00",
-      "excerpt": "東京お台場大江戸温泉物語は2021年9月5日に閉館し、現在は入館も宿泊もできません。閉館の理由と跡地について確認できる範囲を整理し、いまお台場・有明・豊洲に泊まる場合の6軒を2026年12月の掲載価格（1室2名・税込）で比べます。最安は9,270円からです。",
-      "summary": "東京お台場大江戸温泉物語は2021年9月5日に閉館し、現在は入館も宿泊もできません。閉館の理由と跡地について確認できる範囲を整理し、いまお台場・有明・豊洲に泊まる場合の6軒を2026年12月の掲載価格（1室2名・税込）で比べます。最安は9,270円からです。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ライフスタイル",
-        "東京のホテル",
-        "閉館情報",
-        "お台場",
-        "有明",
-        "大江戸温泉物語"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195626-auto.png"
-    },
-    {
-      "id": "ade4fd70558f782b",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "宿泊旅行統計調査2026年9月｜延べ5,282万人泊−2.6%・外国人−9.2%、稼働率62.6%と都道府県別ADR",
-      "url": "https://hotelbank.jp/trends/shukuhaku-ryoko-tokei-chosa-2026-09-guest-nights-occupancy-prefecture-adr",
-      "published_at": "2026-11-24T15:13:00+09:00",
-      "collected_at": "2026-11-24T15:33:36.637261+09:00",
-      "excerpt": "観光庁の宿泊旅行統計調査（2026年9月・第1次速報）によると、延べ宿泊者数は5,282万人泊で前年同月比−2.6%、日本人−0.6%、外国人−9.2%、客室稼働率は62.6%だった。8月の47都道府県を日本人×外国人の増減で4区分し、施設タイプ別稼働率と都道府県別の推定成約ADR（9月は44都道府県で上昇）を重ねる。",
-      "summary": "観光庁の宿泊旅行統計調査（2026年9月・第1次速報）によると、延べ宿泊者数は5,282万人泊で前年同月比−2.6%、日本人−0.6%、外国人−9.2%、客室稼働率は62.6%だった。8月の47都道府県を日本人×外国人の増減で4区分し、施設タイプ別稼働率と都道府県別の推定成約ADR（9月は44都道府県で上昇）を重ねる。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "宿泊市場動向",
-        "外国人宿泊者",
-        "都道府県別",
-        "推定成約ADR",
-        "2026年9月",
-        "延べ宿泊者数"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-194797-auto.png"
-    },
-    {
-      "id": "87a40dfac43ffdb1",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "千葉県のホテル新規開業2026は77軒1,753室｜100室超4軒が客室の79%、浦安・美浜区のADR",
-      "url": "https://hotelbank.jp/investment/chiba-new-hotel-openings-2026-77-properties-1753-rooms-maihama-makuhari",
-      "published_at": "2026-11-24T15:12:00+09:00",
-      "collected_at": "2026-11-24T15:33:36.637261+09:00",
-      "excerpt": "千葉県で2026年に開業した宿泊施設は77軒1,753室（11月16日時点、OTA掲載確認ベース）。100室以上の4軒が客室の79%を占め、舞浜・幕張の湾岸に集中した。浦安市10月の推定成約ADRは2.73万円（前年同月比−8.5%）、美浜区は1.48万円（+14.6%）。",
-      "summary": "千葉県で2026年に開業した宿泊施設は77軒1,753室（11月16日時点、OTA掲載確認ベース）。100室以上の4軒が客室の79%を占め、舞浜・幕張の湾岸に集中した。浦安市10月の推定成約ADRは2.73万円（前年同月比−8.5%）、美浜区は1.48万円（+14.6%）。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "OTA"
-      ],
-      "tags": [
-        "投資・開発",
-        "ザロイヤルパークホテル舞浜リゾート東京ベイ",
-        "浦安市",
-        "推定成約ADR",
-        "供給パイプライン",
-        "舞浜"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-194599-auto.png"
-    },
-    {
-      "id": "1b7fdec39f1f3c02",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "ペット同伴客室の改修費用、床材だけで1室6万〜37万円 — 口コミ100軒の単価は市区中央値の1.31倍",
-      "url": "https://hotelbank.jp/investment/pet-friendly-room-renovation-cost-per-room-review-top100-adr-ratio-2026",
-      "published_at": "2026-11-24T12:13:00+09:00",
-      "collected_at": "2026-11-24T15:33:36.637261+09:00",
-      "excerpt": "ペット同伴が口コミで語られる宿100軒は静岡・千葉・栃木に集まり、推定成約ADRは所在市区町村の中央値の1.31倍（N=66軒）。床材だけで1室約6万〜37万円となる改修費を、10年で回収する1泊上乗せ額に換算し、投資額と稼働率別に試算する。",
-      "summary": "ペット同伴が口コミで語られる宿100軒は静岡・千葉・栃木に集まり、推定成約ADRは所在市区町村の中央値の1.31倍（N=66軒）。床材だけで1室約6万〜37万円となる改修費を、10年で回収する1泊上乗せ額に換算し、投資額と稼働率別に試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "客室改修",
-        "わんわんリゾート",
-        "旅館再生",
-        "推定成約ADR",
-        "Capex"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-194619-auto.png"
-    },
-    {
-      "id": "e54b6725c6fae9b4",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "貸切風呂の増設費は1室1泊約50〜460円｜口コミ上位100軒、6割が市区町村ADR超",
-      "url": "https://hotelbank.jp/investment/private-bath-review-top100-adr-ratio-capex-2026",
-      "published_at": "2026-11-24T11:06:00+09:00",
-      "collected_at": "2026-11-24T15:33:36.637261+09:00",
-      "excerpt": "貸切風呂1か所の増設費（300万〜1,500万円）を47室の宿で割り戻すと、5〜10年回収で1室1泊約50〜460円。口コミ上位100軒は静岡県20軒が最多、肯定言及21,108件・否定0件で、比較できた94軒の63%が市区町村の推定成約ADRを上回った。",
-      "summary": "貸切風呂1か所の増設費（300万〜1,500万円）を47室の宿で割り戻すと、5〜10年回収で1室1泊約50〜460円。口コミ上位100軒は静岡県20軒が最多、肯定言及21,108件・否定0件で、比較できた94軒の63%が市区町村の推定成約ADRを上回った。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "家族風呂",
-        "設備投資",
-        "推定成約ADR",
-        "回収年数",
-        "貸切風呂"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-194622-auto.png"
-    },
-    {
-      "id": "2d06a803a70c1b15",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "ベトナムのサンフーコック航空、2027年初頭に成田～ホーチミン線を新規開設日本初の国際定期路線",
-      "url": "https://honichi.com/news/2026/11/24/sunphuquoc-narita",
-      "published_at": "2026-11-24T11:00:00+09:00",
-      "collected_at": "2026-11-24T15:33:36.637261+09:00",
-      "excerpt": "ベトナムのフルサービス航空会社であるサンフーコック航空は11月13日、2027年初頭に東京（成田）～ホーチミン線に新規就航すると発表しました。同社にとって日本初の国際定期路線となります。発表によると、新路線は毎日1往復の運航を計画しており、使用機材はエアバスA321NX型機が予定されています。運航スケジュールは、ホーチミンを0時45分に出発して成田に8時30分に到着する便と、成田を10時に出発してホーチミンに15時5分に到着する便が設定されていま...",
-      "summary": "ベトナムのフルサービス航空会社であるサンフーコック航空は11月13日、2027年初頭に東京（成田）～ホーチミン線に新規就航すると発表しました。同社にとって日本初の国際定期路線となります。発表によると、新路線は毎日1往復の運航を計画しており、使用機材はエアバスA321NX型機が予定されています。運航スケジュールは、ホーチミンを0時45分に出発して成田に8時30分に到着する便と、成田を10時に出発してホーチミンに15時5分に到着する便が設定されていま...",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "12e1d486c7b86a30",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "大阪の朝食上乗せ率、10月はビジネス+9.9%・シティ+14.7% — 同一ホテル比較で見る朝食の値付け",
-      "url": "https://hotelbank.jp/revenue-management/osaka-breakfast-premium-paired-2026-10",
-      "published_at": "2026-11-24T10:26:00+09:00",
-      "collected_at": "2026-11-24T15:33:36.637261+09:00",
-      "excerpt": "大阪府の同一ホテル内ペア比較で、2026年10月の朝食付きの上乗せ率（対素泊まり）はビジネス+9.9%（N=161）、シティ+14.7%（N=57）、デラックス+26.2%（N=15）。福岡・東京・京都との比較、季節推移、2食付きの上乗せ率から朝食の値付けを読み解く。",
-      "summary": "大阪府の同一ホテル内ペア比較で、2026年10月の朝食付きの上乗せ率（対素泊まり）はビジネス+9.9%（N=161）、シティ+14.7%（N=57）、デラックス+26.2%（N=15）。福岡・東京・京都との比較、季節推移、2食付きの上乗せ率から朝食の値付けを読み解く。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "revenue-management"
-      ],
-      "tags": [
-        "エリア・施設分析",
-        "レベニューマネジメント",
-        "価格設計",
-        "朝食付きプラン",
-        "推定成約ADR",
-        "食事プレミアム"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195632-auto.png"
-    },
-    {
-      "id": "5284b08c02b158bc",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "富山駅のホテル客室数は1km圏34軒4,649室｜9年で38%増、投資目線の新築必要ADRは1.15万円",
-      "url": "https://hotelbank.jp/investment/toyama-station-1km-hotel-room-stock-4649-rooms-investment-required-adr-2026",
-      "published_at": "2026-11-24T10:05:00+09:00",
-      "collected_at": "2026-11-24T15:33:36.637261+09:00",
-      "excerpt": "富山駅1km圏の稼働ホテルは34軒4,649室で、9年で客室が38.4%増えた。ビジネスホテルが76.6%、富山市の10月ADRは8,376円（前年同月比+17.2%）。用途地域・地価・洪水浸水想定を整理し、新築100室の必要ADR1万1,500円を感度分析で試算する。",
-      "summary": "富山駅1km圏の稼働ホテルは34軒4,649室で、9年で客室が38.4%増えた。ビジネスホテルが76.6%、富山市の10月ADRは8,376円（前年同月比+17.2%）。用途地域・地価・洪水浸水想定を整理し、新築100室の必要ADR1万1,500円を感度分析で試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "富山駅",
-        "洪水浸水想定",
-        "必要ADR",
-        "駅前立地",
-        "客室ストック"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-194758-auto.png"
     }
   ]
 }
