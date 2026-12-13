@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-12T21:00:44.508085+09:00",
+    "updated_at": "2026-12-13T18:50:40.001992+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 12,
+    "new_articles_last_run": 10,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 3,
-      "okinawa": 10,
-      "dx": 61
+      "okinawa": 9,
+      "dx": 59
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-12T21:00:44.508085+09:00"
+        "checked_at": "2026-12-13T18:50:40.001992+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-12T21:00:44.508085+09:00"
+        "checked_at": "2026-12-13T18:50:40.001992+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,256 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-12T21:00:44.508085+09:00"
+        "checked_at": "2026-12-13T18:50:40.001992+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "79efb1f219d0dbb4",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "日立駅のホテル投資・立地評価｜1km圏8軒721室、平日稼働9割・ADR6,568円",
+      "url": "https://hotelbank.jp/investment/hitachi-station-hotel-investment-location-2026",
+      "published_at": "2026-12-13T18:03:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "日立駅1km圏のホテルは8軒721室で9年間+2室。火〜木の推定稼働率93.4%に対し日曜60.9%の業務需要型で、日立市の推定成約ADRは6,568円（2026年10月）。新築100室の必要ADR約14,200円と改装の必要上げ幅、地価・津波浸水想定を合わせて立地を評価する。",
+      "summary": "日立駅1km圏のホテルは8軒721室で9年間+2室。火〜木の推定稼働率93.4%に対し日曜60.9%の業務需要型で、日立市の推定成約ADRは6,568円（2026年10月）。新築100室の必要ADR約14,200円と改装の必要上げ幅、地価・津波浸水想定を合わせて立地を評価する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "改装・再投資",
+        "日立市",
+        "日立駅",
+        "必要ADR",
+        "茨城県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197465-auto.png"
+    },
+    {
+      "id": "420bef4175c70076",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "三原駅のホテル投資｜1km圏客室は9年で545→746室、三原市ADR6,108円は尾道の43%",
+      "url": "https://hotelbank.jp/investment/mihara-station-1km-hotel-investment-758-rooms-adr-6108-onomichi-flood-required-adr-2026",
+      "published_at": "2026-12-13T16:17:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "三原駅1km圏の客室は2017年545室→2026年746室（+36.9%）。三原市の推定成約ADRは2026年10月6,108円（前年比+11.0%）で尾道市の42.9%。浸水想定と居住人口−25.6%を踏まえ、新築100室の必要ADR約8,600〜15,500円と改装の上乗せ幅を試算する。",
+      "summary": "三原駅1km圏の客室は2017年545室→2026年746室（+36.9%）。三原市の推定成約ADRは2026年10月6,108円（前年比+11.0%）で尾道市の42.9%。浸水想定と居住人口−25.6%を踏まえ、新築100室の必要ADR約8,600〜15,500円と改装の上乗せ幅を試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "三原市",
+        "三原駅",
+        "駅前ホテル",
+        "浸水想定",
+        "尾道市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197497-auto-1.png"
+    },
+    {
+      "id": "28f7d59df221b431",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "富山県の旅館、2026年11月21日泊は24軒中20軒が完売｜13軒は45日以上前から、南砺・氷見のADR",
+      "url": "https://hotelbank.jp/investment/toyama-ryokan-sellout-leadtime-2026-11-21-nanto-himi-adr",
+      "published_at": "2026-12-13T15:24:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "富山県の旅館は2026年11月21日（3連休初日）泊を公開枠30%以上の24軒中20軒が完売し、13軒は45日以上前に初めて完売した。お盆との比較、市町村別の分布、10月推定成約ADR（南砺+33.5%・氷見+17.1%）と地価公示を重ねてポジショニングを読む。",
+      "summary": "富山県の旅館は2026年11月21日（3連休初日）泊を公開枠30%以上の24軒中20軒が完売し、13軒は45日以上前に初めて完売した。お盆との比較、市町村別の分布、10月推定成約ADR（南砺+33.5%・氷見+17.1%）と地価公示を重ねてポジショニングを読む。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "南砺市",
+        "氷見市",
+        "完売",
+        "富山県",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197461-auto.png"
+    },
+    {
+      "id": "8e73f19e65f1ca01",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "北海道のビジネスホテル、2026年開業16軒1,529室の内訳 — 純増は千歳に集中、確定11月の推定成約ADRは前年並み",
+      "url": "https://hotelbank.jp/revenue-management/hokkaido-business-hotel-new-supply-settled-adr-2026-12",
+      "published_at": "2026-12-13T15:10:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "北海道で2026年に開業したビジネスホテルは16軒1,529室。札幌市中央区の3軒はリブランドで、新築の純増は千歳市の552室に集中した。推定成約ADRの確定月前年比とブッキングカーブから、供給増の局面での値付けを整理する。",
+      "summary": "北海道で2026年に開業したビジネスホテルは16軒1,529室。札幌市中央区の3軒はリブランドで、新築の純増は千歳市の552室に集中した。推定成約ADRの確定月前年比とブッキングカーブから、供給増の局面での値付けを整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "千歳市",
+        "札幌市中央区",
+        "推定成約ADR",
+        "リブランド"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198484-auto.png"
+    },
+    {
+      "id": "160c918947771361",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ホテル寧奈良は約100室・2030年度開業予定 — 1室延床86㎡、必要ADRを3シナリオで試算",
+      "url": "https://hotelbank.jp/investment/hotel-nei-nara-100-rooms-2030-kintetsu-nara-1km-required-adr-2026",
+      "published_at": "2026-12-13T13:34:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "ホテル寧奈良は約100室で2030年度の開業予定（JR東海グループ発表）。延床約8,630㎡は1室86㎡に当たる。近鉄奈良駅前の計画地1km圏は稼働中36軒2,076室で上乗せは+4.8%、推定ADR2.5万円以上は5軒157室。建設費と利回りの3シナリオで必要ADRは約3.0万〜6.7万円と試算した。",
+      "summary": "ホテル寧奈良は約100室で2030年度の開業予定（JR東海グループ発表）。延床約8,630㎡は1室86㎡に当たる。近鉄奈良駅前の計画地1km圏は稼働中36軒2,076室で上乗せは+4.8%、推定ADR2.5万円以上は5軒157室。建設費と利回りの3シナリオで必要ADRは約3.0万〜6.7万円と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "アンバウンドコレクションby Hyatt",
+        "ホテル寧奈良",
+        "開業予定",
+        "近鉄奈良駅",
+        "必要ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197486-auto.png"
+    },
+    {
+      "id": "1fd3d62309f59585",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "合志市・御代志にスーパーホテル221室、2028年夏 — 駅3km圏86室が3.6倍、成立ADR試算は9,700円〜",
+      "url": "https://hotelbank.jp/investment/koshi-miyoshi-super-hotel-221-rooms-2028-supply-impact-required-adr",
+      "published_at": "2026-12-13T12:31:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "合志市・御代志駅北側にスーパーホテル221室が2028年夏に開業予定。駅3km圏の客室は86室から307室へ3.6倍になる。大津町の推定成約ADR9,058円（2026年10月）を基準に、建物投資額37〜53億円の3ケースで成立ADRを9,700〜13,800円と試算する。",
+      "summary": "合志市・御代志駅北側にスーパーホテル221室が2028年夏に開業予定。駅3km圏の客室は86室から307室へ3.6倍になる。大津町の推定成約ADR9,058円（2026年10月）を基準に、建物投資額37〜53億円の3ケースで成立ADRを9,700〜13,800円と試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "御代志",
+        "成立ADR",
+        "熊本県",
+        "大津町",
+        "合志市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197477-auto.png"
+    },
+    {
+      "id": "6fabd07efcbc0f14",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "山形県のホテル新規開業2026は12軒203室｜新規確認は66室、駅前72室は旧ホテルの再開業",
+      "url": "https://hotelbank.jp/investment/yamagata-new-hotel-openings-2026-12-properties-203-rooms-net-new-66-reopen-111",
+      "published_at": "2026-12-13T11:02:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "山形県で2026年に開業計上された宿泊施設は12軒・203室。前身を1軒ずつ確認すると新規は7軒66室で、山形駅前72室を含む3軒111室は既存建物の再開業だった。市町村別の推定成約ADRと、鶴岡・酒田・山形の駅周辺に控える2027〜28年の建築計画5件1,104室も整理する。",
+      "summary": "山形県で2026年に開業計上された宿泊施設は12軒・203室。前身を1軒ずつ確認すると新規は7軒66室で、山形駅前72室を含む3軒111室は既存建物の再開業だった。市町村別の推定成約ADRと、鶴岡・酒田・山形の駅周辺に控える2027〜28年の建築計画5件1,104室も整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "酒田市",
+        "鶴岡市",
+        "供給パイプライン",
+        "蔵王温泉",
+        "ホテル投資"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197473-auto.png"
+    },
+    {
+      "id": "44778e218ab5854b",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "東京の土曜、ビジネスとシティの予約進捗差は45日前14.7pt→前日0.9pt — 12/19はビジネス7日前88.9%・シティ95.5%",
+      "url": "https://hotelbank.jp/revenue-management/tokyo-business-city-booking-curve-saturday-gap-20261212",
+      "published_at": "2026-12-13T10:27:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "東京都のビジネスホテルとシティホテルの推定OCC（OTA掲載在庫ベース）を45日前・30日前・直前の3定点で比較。12/12土曜は45日前14.7ptの差が前日0.9ptに縮小。12/19・12/26の現在地と、推定成約ADRの前年同月比、ビジネスホテルの直前期の打ち手を整理する。",
+      "summary": "東京都のビジネスホテルとシティホテルの推定OCC（OTA掲載在庫ベース）を45日前・30日前・直前の3定点で比較。12/12土曜は45日前14.7ptの差が前日0.9ptに縮小。12/19・12/26の現在地と、推定成約ADRの前年同月比、ビジネスホテルの直前期の打ち手を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management",
+        "OTA"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "直前販売",
+        "推定成約ADR",
+        "シティホテル",
+        "推定OCC",
+        "ブッキングカーブ"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198579-auto.png"
+    },
+    {
+      "id": "dee60c0dee789f6c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "白浜町の宿泊税、2027年3月施行予定で1人1泊200〜1,000円｜4区分の早見表と町の推定成約ADR",
+      "url": "https://hotelbank.jp/industry-trends/shirahama-lodging-tax-2027-03-200-1000yen-rate-table-settled-adr",
+      "published_at": "2026-12-13T10:00:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "和歌山県白浜町の宿泊税は1人1泊200〜1,000円の4区分で、2027年3月1日施行予定。区分は食事代・消費税・入湯税等を除く素泊まり料金で判定する。税額早見表と計算例、町の推定成約ADR（2026年10月13,700円・N=55）と区分の関係、事業者の準備を整理する。",
+      "summary": "和歌山県白浜町の宿泊税は1人1泊200〜1,000円の4区分で、2027年3月1日施行予定。区分は食事代・消費税・入湯税等を除く素泊まり料金で判定する。税額早見表と計算例、町の推定成約ADR（2026年10月13,700円・N=55）と区分の関係、事業者の準備を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "白浜町",
+        "特別徴収",
+        "法定外目的税",
+        "和歌山県",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197451-auto.png"
+    },
+    {
+      "id": "dbef12c60b6a1ed7",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "東横INN京都長岡京、2027年1月22日開業・182室 — 3km圏の稼働客室は16室から198室へ",
+      "url": "https://hotelbank.jp/supply-pipeline/toyoko-inn-kyoto-nagaokakyo-182-rooms-opening-2027-01-22-3km-room-stock-adr",
+      "published_at": "2026-12-13T10:00:00+09:00",
+      "collected_at": "2026-12-13T18:50:40.001992+09:00",
+      "excerpt": "東横INN京都長岡京は2027年1月22日に182室で開業し、半径3km圏の稼働客室は16室から198室へ広がる。2026年11月の推定成約ADRは下京区2.6万円（前年同月比+10.7%）、高槻市1.15万円。単価差と京都市の宿泊税から乙訓エリアの受け皿としての機会を読む。",
+      "summary": "東横INN京都長岡京は2027年1月22日に182室で開業し、半径3km圏の稼働客室は16室から198室へ広がる。2026年11月の推定成約ADRは下京区2.6万円（前年同月比+10.7%）、高槻市1.15万円。単価差と京都市の宿泊税から乙訓エリアの受け皿としての機会を読む。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "新規開業・供給",
+        "乙訓",
+        "長岡京市",
+        "東横イン",
+        "推定成約ADR",
+        "宿泊税"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197739-auto.png"
+    },
     {
       "id": "fff5e2a66c4f9157",
       "source_id": "hotelbank",
@@ -6515,221 +6760,6 @@
         "客室供給"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195090-auto.png"
-    },
-    {
-      "id": "469b9ef1a7cc4fae",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "【取材】五島列島・福江商店街に誕生した「五島余白」、宿と茶房で地域活性化へ",
-      "url": "https://hotelbank.jp/shuzai/nagasaki-gotoyohaku-2609open",
-      "published_at": "2026-11-26T09:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "株式会社リージョン・クエストは2026年9月、長崎県五島市の福江商店街に、1964年築の古民家をリノベーションした複合施設「五島余白」を開設した。1日1組限定の一棟貸し宿「五島余白宿STAY」と、テイクアウトを中心とした茶房「五島余白茶TEA」で構成される。宿泊施設は4つの寝室を備えた4LDKで、最大10名が宿泊可能。家族や友人同士のグループ旅行、企業研修など、幅広い宿泊需要を想定してい […]",
-      "summary": "株式会社リージョン・クエストは2026年9月、長崎県五島市の福江商店街に、1964年築の古民家をリノベーションした複合施設「五島余白」を開設した。1日1組限定の一棟貸し宿「五島余白宿STAY」と、テイクアウトを中心とした茶房「五島余白茶TEA」で構成される。宿泊施設は4つの寝室を備えた4LDKで、最大10名が宿泊可能。家族や友人同士のグループ旅行、企業研修など、幅広い宿泊需要を想定してい […]",
-      "summary_type": "excerpt",
-      "topics": [
-        "okinawa"
-      ],
-      "matched_keywords": [
-        "沖縄"
-      ],
-      "tags": [
-        "取材",
-        "九州 / 沖縄"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/main-651.jpg"
-    },
-    {
-      "id": "97bd6bc2c7200f0d",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "スペイン開催の国際観光見本市「FITUR（フィトゥール）2027」、AIや持続可能な観光に焦点、展示規模を拡大して1月20～24日開催（PR）",
-      "url": "https://www.travelvoice.jp/20261126-160884",
-      "published_at": "2026-11-26T09:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "（PR）スペイン・マドリードで開催される国際観光見本市「FITUR（フィトゥール）2027」。2027年1月20～24日の5日間、11ホールに規模を拡大し、世界各国の観光関連企業が集結。AIやテクノロジー、持続可能性など観光産業の最新動向を紹介。",
-      "summary": "（PR）スペイン・マドリードで開催される国際観光見本市「FITUR（フィトゥール）2027」。2027年1月20～24日の5日間、11ホールに規模を拡大し、世界各国の観光関連企業が集結。AIやテクノロジー、持続可能性など観光産業の最新動向を紹介。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "テクノロジー",
-        "AI"
-      ],
-      "tags": [
-        "MICE",
-        "PR",
-        "イベント"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "5ef3efc015ad5661",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "ナビタイム、添乗員のスマホに行程表・指示書を共有する新機能、旅行会社は現在地を把握、大型バスの迂回ルート検索も",
-      "url": "https://www.travelvoice.jp/20261126-160927",
-      "published_at": "2026-11-26T09:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "ナビタイムジャパンは、大型観光バス対応の行程表作成ツール「行程表クラウドby NAVITIME」で新機能「添乗員サポート」の提供を開始。最新の行程表や添乗員指示書を添乗員のスマートフォン・タブレット端末へ共有。",
-      "summary": "ナビタイムジャパンは、大型観光バス対応の行程表作成ツール「行程表クラウドby NAVITIME」で新機能「添乗員サポート」の提供を開始。最新の行程表や添乗員指示書を添乗員のスマートフォン・タブレット端末へ共有。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "クラウド",
-        "デジタル",
-        "テクノロジー"
-      ],
-      "tags": [
-        "デジタル・テクノロジー",
-        "ナビタイム",
-        "国内旅行",
-        "旅行会社"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "51bb748eb594a4eb",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "富良野・美瑛エリア、クチコミ分析で観光サービス改善へ、混雑状況や駐車場など旅行者の声を把握、トラスト・ユーを導入",
-      "url": "https://www.travelvoice.jp/20261126-160925",
-      "published_at": "2026-11-26T09:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "富良野美瑛広域観光推進協議会は、旅行者の満足度向上や地域全体のサービス改善を目的として、TrustYou（トラスト・ユー）の口コミ分析・管理プラットフォームを導入。",
-      "summary": "富良野美瑛広域観光推進協議会は、旅行者の満足度向上や地域全体のサービス改善を目的として、TrustYou（トラスト・ユー）の口コミ分析・管理プラットフォームを導入。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "口コミ分析",
-        "クチコミ分析"
-      ],
-      "tags": [
-        "DMO",
-        "クチコミ",
-        "トラストユー"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "4ee5bb22e3328a5d",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "日本、アルゼンチン・キプロスと航空当局間枠組みを締結実運航やコードシェアでネットワークの充実に期待（国土交通省）",
-      "url": "https://honichi.com/news/2026/11/26/mlit-argentina-cyprus-aviation-framework",
-      "published_at": "2026-11-26T09:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "国土交通省は11月17日、日本とアルゼンチン、および日本とキプロスの間でそれぞれ航空当局間枠組みを締結したと発表しました。今回の枠組み設定により、両国と日本を結ぶ航空ネットワークの充実や、航空サービスの利便性向上が期待されます。",
-      "summary": "国土交通省は11月17日、日本とアルゼンチン、および日本とキプロスの間でそれぞれ航空当局間枠組みを締結したと発表しました。今回の枠組み設定により、両国と日本を結ぶ航空ネットワークの充実や、航空サービスの利便性向上が期待されます。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "bebc1e8bdd1d5b1d",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "韓国ソウル市、ウェルネス観光100選を発表、「休・味・粋」の3テーマで都市型体験を紹介、海外発信を強化",
-      "url": "https://www.travelvoice.jp/20261126-160928",
-      "published_at": "2026-11-26T09:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "韓国ソウル市は、「ソウル・ウェルネス観光100選（100 SEOUL WELLNESS TRAVEL 2026）」を発表。英語版公式サイトではテーマ別の検索と地図で各所を探すことが可能。",
-      "summary": "韓国ソウル市は、「ソウル・ウェルネス観光100選（100 SEOUL WELLNESS TRAVEL 2026）」を発表。英語版公式サイトではテーマ別の検索と地図で各所を探すことが可能。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ウェルネス",
-        "海外旅行",
-        "自治体"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "1df3dd1638661915",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "調査レポート「ウェルネスツーリズム2027」を発表、急成長する市場規模や世界の最新事例・トレンドを網羅（ダウンロード無料） ―トラベルボイスREPORT",
-      "url": "https://www.travelvoice.jp/20261125-160857",
-      "published_at": "2026-11-26T09:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "トラベルボイスが調査レポート「ウェルネスツーリズム2027」を発表。1兆ドルに迫る市場規模や高単価旅行者の動向、世界の最新事例やトレンドを網羅した（無料ダウンロード可）。",
-      "summary": "トラベルボイスが調査レポート「ウェルネスツーリズム2027」を発表。1兆ドルに迫る市場規模や高単価旅行者の動向、世界の最新事例やトレンドを網羅した（無料ダウンロード可）。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ウェルネス",
-        "トラベルボイスREPORT",
-        "調査"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "bfe50f0d411c4503",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "渋谷の観光支援施設shibuya-sanで多言語AI観光案内の実証開始WhatsAppで24時間・50言語に対応（東急不動産・ikura）",
-      "url": "https://honichi.com/news/2026/11/26/shibuya-san-ai-tourism-whatsapp",
-      "published_at": "2026-11-26T08:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "トラベルテック企業のikuraは11月11日、東急不動産と連携し、渋谷フクラス1階の観光支援施設「shibuya-san tourist information & art center（以下、shibuya-san）」において、多言語AI観光案内サービス「Chat with shibuya-san」の実証運用を11月中旬より開始すると発表しました。本取り組みは、一般社団法人渋谷国際都市共創機構の2026年度「会員プロジェクト支援費」の採択プロジェクトとして実施されるものです。実証...",
-      "summary": "トラベルテック企業のikuraは11月11日、東急不動産と連携し、渋谷フクラス1階の観光支援施設「shibuya-san tourist information & art center（以下、shibuya-san）」において、多言語AI観光案内サービス「Chat with shibuya-san」の実証運用を11月中旬より開始すると発表しました。本取り組みは、一般社団法人渋谷国際都市共創機構の2026年度「会員プロジェクト支援費」の採択プロジェクトとして実施されるものです。実証...",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "AI"
-      ],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "4ef0d26107e023bf",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "訪日客の観光ルートに変化南関東から大阪・京都へ向かう動きが増加（りそな総合研究所）",
-      "url": "https://honichi.com/news/2026/11/26/inbound-route",
-      "published_at": "2026-11-26T07:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "りそな総合研究所株式会社は、「訪日客の観光ルートをめぐる変化」と題した特集レポートを公表しました。発表によると、コロナ後の観光ルートの変化により、関西が新たな強みを得ているとしています。なお同レポートでは、国土交通省の「訪日外国人流動データ」をもとに、インバウンドの移動状況を2019年と2024年で比較しています。",
-      "summary": "りそな総合研究所株式会社は、「訪日客の観光ルートをめぐる変化」と題した特集レポートを公表しました。発表によると、コロナ後の観光ルートの変化により、関西が新たな強みを得ているとしています。なお同レポートでは、国土交通省の「訪日外国人流動データ」をもとに、インバウンドの移動状況を2019年と2024年で比較しています。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "9535e491eb54e2dc",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "東横イン価格は1室2名1.14万円・1名9,763円｜曜日別の早見表【2026年12月】",
-      "url": "https://hotelbank.jp/lifestyle/toyoko-inn-price-guide-2026",
-      "published_at": "2026-11-26T04:00:00+09:00",
-      "collected_at": "2026-11-26T13:34:08.848569+09:00",
-      "excerpt": "東横インの価格は2026年12月の宿泊で1室2名が平均11,434円、1名利用が平均9,763円（税込・掲載価格）。日〜木曜なら1室2名11,270円が目安です。月別・曜日別の早見表と、無料朝食などの料金に含まれるサービスをまとめます。",
-      "summary": "東横インの価格は2026年12月の宿泊で1室2名が平均11,434円、1名利用が平均9,763円（税込・掲載価格）。日〜木曜なら1室2名11,270円が目安です。月別・曜日別の早見表と、無料朝食などの料金に含まれるサービスをまとめます。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ライフスタイル",
-        "無料朝食",
-        "東横INNクラブカード",
-        "東横イン",
-        "掲載価格",
-        "東横INN"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195827-auto.png"
     }
   ]
 }
