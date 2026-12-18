@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-17T11:54:49.189017+09:00",
+    "updated_at": "2026-12-18T10:50:32.885313+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 19,
+    "new_articles_last_run": 15,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 3,
       "okinawa": 8,
-      "dx": 61
+      "dx": 62
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-17T11:54:49.189017+09:00"
+        "checked_at": "2026-12-18T10:50:32.885313+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-17T11:54:49.189017+09:00"
+        "checked_at": "2026-12-18T10:50:32.885313+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,324 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-17T11:54:49.189017+09:00"
+        "checked_at": "2026-12-18T10:50:32.885313+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "bf361e751d60d384",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "GRAND HOSTEL LDK広島が12月15日開業、41室で最大259名｜6名個室は1人2,000円台",
+      "url": "https://hotelbank.jp/supply-pipeline/grand-hostel-ldk-hiroshima-opening-2026-12-15-41-rooms-259-guests-station-1km-per-person-price",
+      "published_at": "2026-12-18T10:34:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "GRAND HOSTEL LDK広島は2026年12月15日開業、41室で最大259名。広島駅1km圏のホテル客室は9年で+36.4%の7,670室、南区の推定成約ADRは11月に前年比+12.1%。6名個室は1人約2,600円で、駅周辺の最安水準に近い。",
+      "summary": "GRAND HOSTEL LDK広島は2026年12月15日開業、41室で最大259名。広島駅1km圏のホテル客室は9年で+36.4%の7,670室、南区の推定成約ADRは11月に前年比+12.1%。6名個室は1人約2,600円で、駅周辺の最安水準に近い。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "新規開業・供給",
+        "GRAND HOSTEL LDK",
+        "大和ライフネクスト",
+        "客室ストック",
+        "推定成約ADR",
+        "ホステル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-199039-11ab8667e1e1.jpg"
+    },
+    {
+      "id": "3b428bc3d870b6dc",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ホテル売上ランキング日本｜REIT開示の施設別売上高30施設、宿泊業全体は2026年9月6,401億円",
+      "url": "https://hotelbank.jp/investment/hotel-sales-ranking-japan-reit-disclosed-revenue-by-property-2026",
+      "published_at": "2026-12-18T10:08:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "日本のホテル売上ランキングは、施設単位ではホテルREITの開示で確認できる。開示値を30施設の一覧にすると最大はハイアットリージェンシー東京の11,156百万円（2025年）。1室あたり売上高、宿泊と料飲の構成比、宿泊業全体の売上高（2026年9月6,400.9億円・前年同月比+11.4%）と並べて読み方を示す。",
+      "summary": "日本のホテル売上ランキングは、施設単位ではホテルREITの開示で確認できる。開示値を30施設の一覧にすると最大はハイアットリージェンシー東京の11,156百万円（2025年）。1室あたり売上高、宿泊と料飲の構成比、宿泊業全体の売上高（2026年9月6,400.9億円・前年同月比+11.4%）と並べて読み方を示す。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "1室あたり売上高",
+        "いちごホテルリート投資法人",
+        "ホテル売上高",
+        "サービス産業動態統計調査",
+        "ジャパン・ホテル・リート投資法人"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198532-auto.png"
+    },
+    {
+      "id": "198a1decfb451617",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "青森駅のホテル投資｜1km圏18軒2,206室は全て津波浸水想定内、市ADRは8月1.76万円・3月7,046円",
+      "url": "https://hotelbank.jp/investment/aomori-station-1km-hotel-investment-2206-rooms-tsunami-zone-seasonal-adr-required-adr-2026",
+      "published_at": "2026-12-18T10:05:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "青森駅のホテル投資を立地から評価する。駅1km圏の客室は18軒2,206室で、全施設が津波浸水想定区域内（3〜5m帯に13軒1,768室）。青森市の推定成約ADRは8月17,579円・3月7,046円と約2.5倍開き、新築100室の必要ADRは約1.2万〜1.4万円。冬の谷の単価が取得価格をどう動かすかを試算した。",
+      "summary": "青森駅のホテル投資を立地から評価する。駅1km圏の客室は18軒2,206室で、全施設が津波浸水想定区域内（3〜5m帯に13軒1,768室）。青森市の推定成約ADRは8月17,579円・3月7,046円と約2.5倍開き、新築100室の必要ADRは約1.2万〜1.4万円。冬の谷の単価が取得価格をどう動かすかを試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "青森",
+        "青森駅",
+        "津波浸水想定",
+        "必要ADR",
+        "青森県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198629-auto.png"
+    },
+    {
+      "id": "aaa417841c7d5efb",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "インバウンド需要とは｜訪日客1〜10月3,464万人・前年比−2.5%、ホテルが見る3指標と今後の読み方",
+      "url": "https://hotelbank.jp/inbound/inbound-demand-definition-3-indicators-2026-jan-oct-hotel-outlook",
+      "published_at": "2026-12-18T10:03:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "インバウンド需要とは、訪日外国人旅行者が日本国内で生む宿泊・消費の需要のこと。JNTO推計で2026年1〜10月の訪日外客数は3,464万3,000人（前年同期比−2.5%）、10月は391万2,500人で単月過去最高。需要を測る3指標の違いと、ホテルが商圏で需要を読む手順、今後の確認点を整理する。",
+      "summary": "インバウンド需要とは、訪日外国人旅行者が日本国内で生む宿泊・消費の需要のこと。JNTO推計で2026年1〜10月の訪日外客数は3,464万3,000人（前年同期比−2.5%）、10月は391万2,500人で単月過去最高。需要を測る3指標の違いと、ホテルが商圏で需要を読む手順、今後の確認点を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "インバウンド",
+        "訪日外国人旅行消費額",
+        "観光立国推進基本計画",
+        "推定成約ADR",
+        "外国人延べ宿泊者数",
+        "訪日外客数"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198545-auto.png"
+    },
+    {
+      "id": "94dcaa33c80246e3",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "城崎温泉を抱える豊岡市の宿、大晦日は16日前94.5% — 1/3は19日前75.7%、残る打ち手をT-14で逆算",
+      "url": "https://hotelbank.jp/revenue-management/toyooka-kinosaki-new-year-booking-curve-2027",
+      "published_at": "2026-12-18T10:01:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "兵庫県豊岡市（城崎温泉を含む）の年末年始を宿泊日別のブッキングカーブで比較。大晦日は16日前94.5%で45日前から+2.5pt、1/3は19日前75.7%と+10.9pt伸びた。温泉地5市町との比較と3シナリオ、T-14の逆算で残る打ち手の日を整理する。",
+      "summary": "兵庫県豊岡市（城崎温泉を含む）の年末年始を宿泊日別のブッキングカーブで比較。大晦日は16日前94.5%で45日前から+2.5pt、1/3は19日前75.7%と+10.9pt伸びた。温泉地5市町との比較と3シナリオ、T-14の逆算で残る打ち手の日を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "季節・イベント",
+        "逆算カレンダー",
+        "豊岡市",
+        "成人の日",
+        "年末年始"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199314-auto.png"
+    },
+    {
+      "id": "5f0f3178d1a2c08a",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "京都ホテルの冬の谷、単価は11月の半値・稼働の底は1月65.7% — 区別ADRの下落率と3月の戻り",
+      "url": "https://hotelbank.jp/seasonal-events/kyoto-winter-adr-trough-by-ward-occupancy-bottom-january-march-rebound-lunar-new-year-2027",
+      "published_at": "2026-12-18T10:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "京都のホテル単価は冬にどこまで下がるか。2026年2月の推定成約ADRは下京区・中京区で11月の47.2%、南区43.5%、東山区52.4%で、3月に8割前後へ戻った。市内主要ホテルの稼働率の底は1月65.7%と単価の底より1か月早い。春節が2月5〜13日に早まる2027年の暦と打ち手を整理する。",
+      "summary": "京都のホテル単価は冬にどこまで下がるか。2026年2月の推定成約ADRは下京区・中京区で11月の47.2%、南区43.5%、東山区52.4%で、3月に8割前後へ戻った。市内主要ホテルの稼働率の底は1月65.7%と単価の底より1か月早い。春節が2月5〜13日に早まる2027年の暦と打ち手を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "季節・イベント",
+        "京の冬の旅",
+        "春節2027",
+        "閑散期",
+        "下京区",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198255-auto.png"
+    },
+    {
+      "id": "084c8d99704876d6",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "SNSの動画閲覧きっかけに訪問経験は17％、旅先で生成AIに相談したい内容は、行程15％、グルメ14.7％ ―JTB総合研究所",
+      "url": "https://www.travelvoice.jp/20261211-160904",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "JTB総合研究所は、「テクノロジーの進化と旅行に関する調査（2026）」の結果を発表。AI関連サービス全般の利用経験が前年比8.8ポイント増の67.5％に。",
+      "summary": "JTB総合研究所は、「テクノロジーの進化と旅行に関する調査（2026）」の結果を発表。AI関連サービス全般の利用経験が前年比8.8ポイント増の67.5％に。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "生成ai",
+        "デジタル",
+        "テクノロジー",
+        "AI"
+      ],
+      "tags": [
+        "AI",
+        "JTB",
+        "デジタル・テクノロジー",
+        "調査"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "41cb86e4a501ec4e",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "【取材】群馬県前橋市に「BnA noie」開業、アートホテルから広がる新たなまちづくり",
+      "url": "https://hotelbank.jp/new-hotels/gunma-bna-noie-2612open",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "BnA株式会社は2026年12月21日、群馬県前橋市三河町に複合文化施設「BnA noie」をフルオープンする。街全体を一つの文化施設として育てる「寺町藝術センター」構想の一環として、築約50年の建物を改修したものだ。かつて雀荘だった2階には、4組のアーティストが「空白で遊ぶ」をテーマに制作した1日1組限定のアートホテルを整備。約60㎡の客室には最大4名が宿泊でき、家族やグループでの滞在にも対応 […]",
+      "summary": "BnA株式会社は2026年12月21日、群馬県前橋市三河町に複合文化施設「BnA noie」をフルオープンする。街全体を一つの文化施設として育てる「寺町藝術センター」構想の一環として、築約50年の建物を改修したものだ。かつて雀荘だった2階には、4組のアーティストが「空白で遊ぶ」をテーマに制作した1日1組限定のアートホテルを整備。約60㎡の客室には最大4名が宿泊でき、家族やグループでの滞在にも対応 […]",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "取材",
+        "新規ホテル情報",
+        "関東"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/main-665.jpg"
+    },
+    {
+      "id": "6668ea8ca91e9a9f",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "日本の武道をどう観光につなぐ？体験で終わらせず、文化継承を支える「武道ツーリズム」へ【コラム】",
+      "url": "https://www.travelvoice.jp/20261217-161004",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "日本観光振興協会理事長の最明仁氏によるコラム。今回は、日本の武道が持つ観光資源としての可能性を考察。単なる体験商品として消費するのではなく、精神性や歴史を伝え、指導者や道場、後継者育成に還元する「武道ツーリズム」のあり方を探る。",
+      "summary": "日本観光振興協会理事長の最明仁氏によるコラム。今回は、日本の武道が持つ観光資源としての可能性を考察。単なる体験商品として消費するのではなく、精神性や歴史を伝え、指導者や道場、後継者育成に還元する「武道ツーリズム」のあり方を探る。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "コラム",
+        "日本観光振興協会"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "949a1e645237b0b9",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "【12月3週人気記事】訪日数半減も、全市場では3位中国市場の現在地をファーウェイジャパンに聞くほか｜インバウンドニュース週間アクセスTOP5",
+      "url": "https://honichi.com/news/2026/12/18/accessranking_20261218",
+      "published_at": "2026-12-18T08:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "この1週間でアクセス数が多かった、インバウンドニュースのランキングを発表します！見逃している記事があれば、この機会にぜひご覧ください。",
+      "summary": "この1週間でアクセス数が多かった、インバウンドニュースのランキングを発表します！見逃している記事があれば、この機会にぜひご覧ください。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "3a12f0b8e417132d",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "長野・上高地、外国人延べ宿泊者が前年比24％増に台湾が約4割を占める",
+      "url": "https://honichi.com/news/2026/12/18/kamikochi-inbound",
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "長野県松本市は11月25日、市長による定例記者会見で、上高地の2026年の来訪者数が23年ぶりに180万人を超えたと発表しました。また、上高地における外国人の延べ宿泊者数が前年比24％増となり、台湾が全体の39.3％を占めてもっとも多くなったことがわかりました。",
+      "summary": "長野県松本市は11月25日、市長による定例記者会見で、上高地の2026年の来訪者数が23年ぶりに180万人を超えたと発表しました。また、上高地における外国人の延べ宿泊者数が前年比24％増となり、台湾が全体の39.3％を占めてもっとも多くなったことがわかりました。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "5c1d2818d6c947a7",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "日光の宿泊費は1室2名で約2万〜4万円｜宿タイプ別・月別・曜日別の相場【2027年1月】",
+      "url": "https://hotelbank.jp/lifestyle/nikko-stay-cost-by-type-month",
+      "published_at": "2026-12-18T04:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "日光（栃木県日光市）の宿泊費を掲載価格で整理。2027年1月の1室2名・税込の平均は旅館39,349円（N=86軒）、ペンション24,144円、ビジネスホテル20,343円。安い月は2月、高い月は紅葉の10月。平日と土曜の差、東照宮周辺・奥日光・鬼怒川・湯西川の選び方、予約のコツをまとめました。",
+      "summary": "日光（栃木県日光市）の宿泊費を掲載価格で整理。2027年1月の1室2名・税込の平均は旅館39,349円（N=86軒）、ペンション24,144円、ビジネスホテル20,343円。安い月は2月、高い月は紅葉の10月。平日と土曜の差、東照宮周辺・奥日光・鬼怒川・湯西川の選び方、予約のコツをまとめました。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "中禅寺湖",
+        "奥日光",
+        "湯西川",
+        "鬼怒川",
+        "宿泊費の相場"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199234-auto.png"
+    },
+    {
+      "id": "fe57df4b761e8b54",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "新宿のホテル料金はビジネス2.2万円・シティ3.5万円｜安い月と曜日、エリアの選び方【2027年1月】",
+      "url": "https://hotelbank.jp/lifestyle/shinjuku-hotel-price-guide",
+      "published_at": "2026-12-18T04:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "新宿（新宿区）のホテル料金の目安を宿タイプ別に紹介。2027年1月の2名1室・税込の平均は、ビジネスホテル21,910円、シティホテル34,792円、カプセルホテル13,415円です。安い月と高い月、土曜と平日の差、西新宿・歌舞伎町・新宿三丁目・南口の選び方、予約のコツもまとめました。",
+      "summary": "新宿（新宿区）のホテル料金の目安を宿タイプ別に紹介。2027年1月の2名1室・税込の平均は、ビジネスホテル21,910円、シティホテル34,792円、カプセルホテル13,415円です。安い月と高い月、土曜と平日の差、西新宿・歌舞伎町・新宿三丁目・南口の選び方、予約のコツもまとめました。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "西新宿",
+        "宿泊料金",
+        "歌舞伎町",
+        "新宿",
+        "シティホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-199423-4faad1390359.jpg"
+    },
+    {
+      "id": "2965475cb658fb2f",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ホテルエバーホーム蘇我131室が12/25開業予定｜蘇我駅1km圏は343→474室、中央区ADR1.03万円",
+      "url": "https://hotelbank.jp/investment/hotel-everhome-soga-131-rooms-dec-25-opening-soga-station-1km-343-to-474-rooms-chiba-chuo-adr-2026",
+      "published_at": "2026-12-17T21:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "ホテルエバーホーム蘇我（131室）が2026年12月25日に開業予定。蘇我駅1km圏の客室は343室から474室へ38.2%増える。千葉市中央区の11月の推定成約ADRは約1万300円、ビジネスホテルの稼働率（推定）は86〜94%台。吸収余地と客室売上を試算する。",
+      "summary": "ホテルエバーホーム蘇我（131室）が2026年12月25日に開業予定。蘇我駅1km圏の客室は343室から474室へ38.2%増える。千葉市中央区の11月の推定成約ADRは約1万300円、ビジネスホテルの稼働率（推定）は86〜94%台。吸収余地と客室売上を試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "ホテルエバーホーム",
+        "吸収余地",
+        "相鉄ホテルズ",
+        "蘇我",
+        "千葉市中央区"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198134-auto.png"
+    },
     {
       "id": "821b0cd34432c544",
       "source_id": "hotelbank",
@@ -225,6 +538,32 @@
       "topics": [],
       "matched_keywords": [],
       "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "c5b9cb6046de3097",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "ナビタイム、生成AIで最新のルート案内を可能に、旅行計画や出張手配での誤回答を抑制へ、共通規格「MCP」に対応",
+      "url": "https://www.travelvoice.jp/20261217-161053",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "collected_at": "2026-12-18T10:50:32.885313+09:00",
+      "excerpt": "ナビタイムジャパンは、2026年12月17日より「NAVITIME API」を共通規格MCPに対応させる。生成AIとの連携が容易になり、自然言語による高精度な経路探索や混雑予測の提供が可能となる。",
+      "summary": "ナビタイムジャパンは、2026年12月17日より「NAVITIME API」を共通規格MCPに対応させる。生成AIとの連携が容易になり、自然言語による高精度な経路探索や混雑予測の提供が可能となる。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "生成ai",
+        "AI",
+        "MCP",
+        "API"
+      ],
+      "tags": [
+        "ナビタイム",
+        "AI"
+      ],
       "image_url": ""
     },
     {
@@ -6397,323 +6736,6 @@
         "訪日インバウンド"
       ],
       "image_url": ""
-    },
-    {
-      "id": "e96083a3cc577d7d",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "世界の空港ランキング2026、羽田は3位を維持、シカゴは8位から2位に浮上、ドバイは中東情勢の影響で4位に後退",
-      "url": "https://www.travelvoice.jp/20261202-160950",
-      "published_at": "2026-12-02T09:00:00+09:00",
-      "collected_at": "2026-12-03T02:55:23.353253+09:00",
-      "excerpt": "OAGが2026年の出発便の予定座席数で世界の空港をランキング。アトランタが首位を維持し、シカゴ・オヘアが前年の8位から2位に浮上した。羽田は5520万席で前年と同じ3位。総合4位のドバイは国際線で首位となった。",
-      "summary": "OAGが2026年の出発便の予定座席数で世界の空港をランキング。アトランタが首位を維持し、シカゴ・オヘアが前年の8位から2位に浮上した。羽田は5520万席で前年と同じ3位。総合4位のドバイは国際線で首位となった。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ランキング",
-        "OAG"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "6f5c3b377c69099a",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "ジェット燃料高が航空会社の経営に追い打ち、運航停止や債務再編、スピリットなど米欧5社の動き",
-      "url": "https://www.travelvoice.jp/20261202-160949",
-      "published_at": "2026-12-02T09:00:00+09:00",
-      "collected_at": "2026-12-03T02:55:23.353253+09:00",
-      "excerpt": "ロイター通信は、ジェット燃料の急騰で苦境に陥った航空会社についてリポート。2026年5月2日に運航を停止したスピリット航空や2026年11月27日に全便運航停止したノース・アトランティックなど。",
-      "summary": "ロイター通信は、ジェット燃料の急騰で苦境に陥った航空会社についてリポート。2026年5月2日に運航を停止したスピリット航空や2026年11月27日に全便運航停止したノース・アトランティックなど。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "LCC",
-        "ロイター通信",
-        "経営戦略、事業計画",
-        "航空会社",
-        "外電"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "9dec24361dd85aaf",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "中国、日本含む49カ国のビザ免除を2028年末まで延長、観光や商用で最長30日の滞在可能",
-      "url": "https://www.travelvoice.jp/20261202-160951",
-      "published_at": "2026-12-02T09:00:00+09:00",
-      "collected_at": "2026-12-03T02:55:23.353253+09:00",
-      "excerpt": "中国外務省は、日本やフランス、カナダなど49カ国を対象とするビザ免除措置を2028年12月31日まで延長すると発表した。対象国の一般旅券所持者は、観光や商用、親族・友人訪問、交流訪問、乗り継ぎを目的に、ビザなしで最長30日間滞在できる。",
-      "summary": "中国外務省は、日本やフランス、カナダなど49カ国を対象とするビザ免除措置を2028年12月31日まで延長すると発表した。対象国の一般旅券所持者は、観光や商用、親族・友人訪問、交流訪問、乗り継ぎを目的に、ビザなしで最長30日間滞在できる。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "出入国管理"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "50a389b021db0076",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "ニューヨーク市、新観光キャンペーンを日本含む19市場で展開、NBA優勝やW杯の熱気を誘客につなげる",
-      "url": "https://www.travelvoice.jp/20261202-160954",
-      "published_at": "2026-12-02T09:00:00+09:00",
-      "collected_at": "2026-12-03T02:55:23.353253+09:00",
-      "excerpt": "ニューヨーク市観光会議局は、新キャンペーン「The NYC Effect」を開始した。俳優アンソニー・ラモス氏を起用し、2027年6月まで世界19カ国で展開。市ならではの刺激的な体験と自己成長を訴求する。",
-      "summary": "ニューヨーク市観光会議局は、新キャンペーン「The NYC Effect」を開始した。俳優アンソニー・ラモス氏を起用し、2027年6月まで世界19カ国で展開。市ならではの刺激的な体験と自己成長を訴求する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "DMO",
-        "キャンペーン"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "ead8b249759caeb5",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "しまむら、福岡・天神西通りに国内初の複合型店舗をオープン新規顧客獲得・訪日客からの認知向上を図る",
-      "url": "https://honichi.com/news/2026/12/02/shimamura-tenjin",
-      "published_at": "2026-12-02T08:00:00+09:00",
-      "collected_at": "2026-12-03T02:55:23.353253+09:00",
-      "excerpt": "株式会社しまむらは、「しまむらFUKUOKA TENJIN」を12月2日、福岡市中央区の天神西通りにオープンすると発表しました。同店舗は、「しまむら」「カジュアル＆シューズアベイル」「ベビー・子供用品バースデイ」の3事業の商品を同一店舗内で取り扱う国内初の複合型店舗となります。",
-      "summary": "株式会社しまむらは、「しまむらFUKUOKA TENJIN」を12月2日、福岡市中央区の天神西通りにオープンすると発表しました。同店舗は、「しまむら」「カジュアル＆シューズアベイル」「ベビー・子供用品バースデイ」の3事業の商品を同一店舗内で取り扱う国内初の複合型店舗となります。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "259e1b993f85453b",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "ロイヤルHD、第3四半期累計期間の売上高・経常利益が過去最高ホテル事業はインバウンドと国内観光需要で増収増益（2026年12月期第3四半期決算）",
-      "url": "https://honichi.com/news/2026/12/02/royal-hd-202612-03",
-      "published_at": "2026-12-02T07:00:00+09:00",
-      "collected_at": "2026-12-03T02:55:23.353253+09:00",
-      "excerpt": "外食事業やホテル事業などを展開するロイヤルホールディングス（以下、ロイヤルHD）は11月16日、2026年12月期第3四半期決算を発表しました。ホテル事業が国内観光需要とインバウンド需要を背景に増収増益となった中、売上高および経常利益は第3四半期累計期間（1月～9月）として過去最高を更新しています。",
-      "summary": "外食事業やホテル事業などを展開するロイヤルホールディングス（以下、ロイヤルHD）は11月16日、2026年12月期第3四半期決算を発表しました。ホテル事業が国内観光需要とインバウンド需要を背景に増収増益となった中、売上高および経常利益は第3四半期累計期間（1月～9月）として過去最高を更新しています。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "8a497076c2f9b17e",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "鹿児島中央駅1km圏のホテル客室は9年で2,251→2,444室｜11月101室は看板替え・新築必要ADR8,000円〜",
-      "url": "https://hotelbank.jp/investment/kagoshima-chuo-station-1km-hotel-room-stock-2444-rooms-smile-hotel-rebrand-required-adr-2026",
-      "published_at": "2026-12-01T18:04:00+09:00",
-      "collected_at": "2026-12-01T20:19:00.789104+09:00",
-      "excerpt": "鹿児島中央駅1km圏のホテル客室は2017年末2,251室から2026年11月2,444室へ+8.6%。11月開業のスマイルホテル101室は既存館のリブランドで純増なし。鹿児島市10月の推定成約ADRは7,131円、100室新築の必要ADRを4案と稼働率別に試算する。",
-      "summary": "鹿児島中央駅1km圏のホテル客室は2017年末2,251室から2026年11月2,444室へ+8.6%。11月開業のスマイルホテル101室は既存館のリブランドで純増なし。鹿児島市10月の推定成約ADRは7,131円、100室新築の必要ADRを4案と稼働率別に試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "スマイルホテル",
-        "鹿児島中央駅",
-        "浸水想定",
-        "必要ADR",
-        "鹿児島県"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195595-auto.png"
-    },
-    {
-      "id": "039a9a38401099e3",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "THE GENTLE OSAKA KITAHAMA約40室、北浜ホテルの必要ADRは5.5万〜6万円と試算",
-      "url": "https://hotelbank.jp/investment/the-gentle-osaka-kitahama-40-rooms-2030-kitahama-1km-required-adr",
-      "published_at": "2026-12-01T15:22:00+09:00",
-      "collected_at": "2026-12-01T20:19:00.789104+09:00",
-      "excerpt": "THE GENTLE OSAKA KITAHAMA（仮称）は約40室・平均約40㎡で2030年開業予定。北浜駅1km圏は稼働57軒・10,663室、就業者28.9万人。40室の器で必要な推定成約ADRを3シナリオで試算すると5.5万〜6.0万円になる。",
-      "summary": "THE GENTLE OSAKA KITAHAMA（仮称）は約40室・平均約40㎡で2030年開業予定。北浜駅1km圏は稼働57軒・10,663室、就業者28.9万人。40室の器で必要な推定成約ADRを3シナリオで試算すると5.5万〜6.0万円になる。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "THE GENTLE OSAKA KITAHAMA",
-        "北浜",
-        "テイクアンドギヴ・ニーズ",
-        "大阪市中央区",
-        "必要ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195587-auto.png"
-    },
-    {
-      "id": "430a04a1df6d5bd8",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "宿泊の人流データはどこで見るか｜ホテル・旅館向け公的統計と、2026年お盆は26県で稼働+10pt",
-      "url": "https://hotelbank.jp/industry-trends/lodging-people-flow-data-sources-mlit-1km-mesh-obon-gw-occupancy-2026",
-      "published_at": "2026-12-01T15:03:00+09:00",
-      "collected_at": "2026-12-01T20:19:00.789104+09:00",
-      "excerpt": "宿泊の人流データは国交省1kmメッシュ（2019〜2021年）、デジタル観光統計、RESASが無料で使え、宿泊実績は宿泊旅行統計で補う。2026年お盆の推定稼働は26県で6月平均比+10pt以上、富山+24.2pt・東京−1.6ptと分かれた。入手先と突き合わせ方を整理する。",
-      "summary": "宿泊の人流データは国交省1kmメッシュ（2019〜2021年）、デジタル観光統計、RESASが無料で使え、宿泊実績は宿泊旅行統計で補う。2026年お盆の推定稼働は26県で6月平均比+10pt以上、富山+24.2pt・東京−1.6ptと分かれた。入手先と突き合わせ方を整理する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "デジタル"
-      ],
-      "tags": [
-        "業界トレンド",
-        "RESAS",
-        "デジタル観光統計",
-        "人流データ",
-        "和歌山",
-        "ゴールデンウィーク"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195840-auto.png"
-    },
-    {
-      "id": "6336aa3299bcfb66",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "福島県のホテル新規開業2026は15軒419室 — 新築98室、283室は既存宿と同住所",
-      "url": "https://hotelbank.jp/investment/fukushima-new-hotels-2026-supply-quality",
-      "published_at": "2026-12-01T12:17:00+09:00",
-      "collected_at": "2026-12-01T20:19:00.789104+09:00",
-      "excerpt": "福島県の2026年の新規開業は15軒419室。公式に新築と確認できたのは双葉町の98室で、283室は既存宿と同じ住所での開業だった。所在市町の推定成約ADR、1km圏の客室ストック、地価と災害想定を重ね、東北の投資家に向けて供給の質を読み解く。",
-      "summary": "福島県の2026年の新規開業は15軒419室。公式に新築と確認できたのは双葉町の98室で、283室は既存宿と同じ住所での開業だった。所在市町の推定成約ADR、1km圏の客室ストック、地価と災害想定を重ね、東北の投資家に向けて供給の質を読み解く。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "双葉町",
-        "福島市",
-        "郡山市",
-        "いわき市",
-        "供給パイプライン"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195605-auto.png"
-    },
-    {
-      "id": "b59817bffc822267",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "訪日オーストラリア人、2026年冬は59.3%がスキー｜倶知安・ニセコ・白馬の1月単価と予約進捗",
-      "url": "https://hotelbank.jp/inbound/australia-inbound-winter-2026-ski-59pct-kutchan-niseko-hakuba-january-adr-booking-pace",
-      "published_at": "2026-12-01T11:20:00+09:00",
-      "collected_at": "2026-12-01T20:19:00.789104+09:00",
-      "excerpt": "冬に訪日するオーストラリア人の59.3%がスキーをし、平均14.9泊・1人40.7万円を使う（観光庁、2026年1〜3月期）。2025年の105.8万人を月別・道県別に確かめ、倶知安・ニセコ・白馬・野沢温泉の1月推定成約ADRと、増便・学校休暇に重なる12月中旬〜1月中旬の予約進捗を読む。",
-      "summary": "冬に訪日するオーストラリア人の59.3%がスキーをし、平均14.9泊・1人40.7万円を使う（観光庁、2026年1〜3月期）。2025年の105.8万人を月別・道県別に確かめ、倶知安・ニセコ・白馬・野沢温泉の1月推定成約ADRと、増便・学校休暇に重なる12月中旬〜1月中旬の予約進捗を読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "インバウンド",
-        "オーストラリア",
-        "ニセコ町",
-        "野沢温泉村",
-        "白馬村",
-        "推定成約ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196629-auto.png"
-    },
-    {
-      "id": "04393968e0869789",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "豊田市駅のホテル客室数、1km圏は稼働9軒898室 — 就業1.9万人と新設に必要なADR【2026】",
-      "url": "https://hotelbank.jp/investment/toyotashi-station-1km-hotel-room-stock-898-rooms-employees-required-adr-investment-2026",
-      "published_at": "2026-12-01T11:15:00+09:00",
-      "collected_at": "2026-12-01T20:19:00.789104+09:00",
-      "excerpt": "豊田市駅1km圏のホテルは稼働9軒898室（2026年11月時点）。従業者1万8,835人、居住人口は2040年に2025年比−4.4%。豊田市の推定成約ADRは10月7,910円、アジア競技大会の9月は9,669円。150室新設でGOP利回り6%に必要なADRを試算した。",
-      "summary": "豊田市駅1km圏のホテルは稼働9軒898室（2026年11月時点）。従業者1万8,835人、居住人口は2040年に2025年比−4.4%。豊田市の推定成約ADRは10月7,910円、アジア競技大会の9月は9,669円。150室新設でGOP利回り6%に必要なADRを試算した。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "豊田市駅",
-        "豊田市",
-        "西三河",
-        "アジア競技大会",
-        "推定成約ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195602-auto.png"
-    },
-    {
-      "id": "f0484dba5f11a760",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "【取材】奈良「WeBase NARA」開業へ送らない手紙を楽しむ宿",
-      "url": "https://hotelbank.jp/new-hotels/nara-we-base-2611open",
-      "published_at": "2026-12-01T11:00:00+09:00",
-      "collected_at": "2026-12-01T20:19:00.789104+09:00",
-      "excerpt": "株式会社WeBaseは2026年11月20日、奈良市の商業施設「ミ・ナーラ」7階に、国内6店舗目となるホステル「WeBase NARA」を開業する。ドミトリー88床と個室5室を備え、奈良を訪れる旅行者の滞在拠点として展開する。館内には、宿泊者以外も利用できる時間制ラウンジ「BE CRAZY by WeBase NARA」を設置。読書やタイプライター、旅の記録を残すジャーニーノートなど、自分の好き […]",
-      "summary": "株式会社WeBaseは2026年11月20日、奈良市の商業施設「ミ・ナーラ」7階に、国内6店舗目となるホステル「WeBase NARA」を開業する。ドミトリー88床と個室5室を備え、奈良を訪れる旅行者の滞在拠点として展開する。館内には、宿泊者以外も利用できる時間制ラウンジ「BE CRAZY by WeBase NARA」を設置。読書やタイプライター、旅の記録を残すジャーニーノートなど、自分の好き […]",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "取材",
-        "新規ホテル情報",
-        "近畿"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/main-648.jpg"
-    },
-    {
-      "id": "6026ef1cbb82c868",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "世界の国際旅行者数、2026年は過去最多の15億7,000万人の見通し2032年には22億人へ",
-      "url": "https://honichi.com/news/2026/12/01/wtm-report2026",
-      "published_at": "2026-12-01T11:00:00+09:00",
-      "collected_at": "2026-12-01T20:19:00.789104+09:00",
-      "excerpt": "旅行業界向け見本市「ワールド・トラベル・マーケット（WTM）ロンドン」は11月3日、「WTMグローバル・トラベル・レポート2026」を発表しました。同レポートは、オックスフォード・エコノミクス傘下のツーリズム・エコノミクスが185か国以上のデータをもとに作成した、世界の旅行動向と今後の見通しをまとめたものです。2026年は、中東紛争や原油高、生活費の上昇で成長が鈍化するなか、国際旅行者数が過去最多を更新する見通しとなっています。",
-      "summary": "旅行業界向け見本市「ワールド・トラベル・マーケット（WTM）ロンドン」は11月3日、「WTMグローバル・トラベル・レポート2026」を発表しました。同レポートは、オックスフォード・エコノミクス傘下のツーリズム・エコノミクスが185か国以上のデータをもとに作成した、世界の旅行動向と今後の見通しをまとめたものです。2026年は、中東紛争や原油高、生活費の上昇で成長が鈍化するなか、国際旅行者数が過去最多を更新する見通しとなっています。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "b520164f23e95b7f",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "鹿児島の確定10月、ビジネス+8.4%・シティ−8.5%の内訳 — 継続施設で見るとシティも+3.9%",
-      "url": "https://hotelbank.jp/revenue-management/kagoshima-settled-adr-2026-10-business-city-yoy",
-      "published_at": "2026-12-01T10:47:00+09:00",
-      "collected_at": "2026-12-01T20:19:00.789104+09:00",
-      "excerpt": "鹿児島県の推定成約ADR（確定2026年10月）はビジネスホテル+8.4%、シティホテル−8.5%。ただしシティは対象が23→27施設に増えており、継続23施設の施設別前年比中央値は+3.9%（16施設が上昇）。構成効果の読み方と11〜12月の値付けの論点を整理する。",
-      "summary": "鹿児島県の推定成約ADR（確定2026年10月）はビジネスホテル+8.4%、シティホテル−8.5%。ただしシティは対象が23→27施設に増えており、継続23施設の施設別前年比中央値は+3.9%（16施設が上昇）。構成効果の読み方と11〜12月の値付けの論点を整理する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "revenue-management"
-      ],
-      "tags": [
-        "エリア・施設分析",
-        "レベニューマネジメント",
-        "鹿児島県",
-        "鹿児島市",
-        "推定成約ADR",
-        "前年同月比"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196597-auto.png"
     }
   ]
 }
