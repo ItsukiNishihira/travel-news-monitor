@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-19T10:46:03.065657+09:00",
+    "updated_at": "2026-12-20T10:30:46.737557+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 19,
+    "new_articles_last_run": 10,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 3,
       "okinawa": 7,
-      "dx": 64
+      "dx": 65
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-19T10:46:03.065657+09:00"
+        "checked_at": "2026-12-20T10:30:46.737557+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-19T10:46:03.065657+09:00"
+        "checked_at": "2026-12-20T10:30:46.737557+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,257 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-19T10:46:03.065657+09:00"
+        "checked_at": "2026-12-20T10:30:46.737557+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "acd7dc0c77298326",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "宮城のビジネスホテル、共通テスト初日1/16土曜は30日前で83.6% — 45日前からの上積みは+1.7pt、動いているのは前泊の金曜",
+      "url": "https://hotelbank.jp/revenue-management/miyagi-business-kyotsu-test-2027-booking-curve",
+      "published_at": "2026-12-20T10:00:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "2027年1月16日の共通テスト初日、宮城県ビジネスホテル66施設の推定OCCは30日前で83.6%。前週との差は20.5pt、翌週との差は4.9ptで、受験だけでは説明しきれない。9都道県比較と着地3シナリオから、30日前・14日前・直前の打ち手を逆算する。",
+      "summary": "2027年1月16日の共通テスト初日、宮城県ビジネスホテル66施設の推定OCCは30日前で83.6%。前週との差は20.5pt、翌週との差は4.9ptで、受験だけでは説明しきれない。9都道県比較と着地3シナリオから、30日前・14日前・直前の打ち手を逆算する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "季節・イベント",
+        "共通テスト",
+        "宮城県",
+        "イベント需要",
+        "推定OCC"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199703-auto.png"
+    },
+    {
+      "id": "c386163b511d5017",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ブルーノ・マーズ来日2027のホテル、6ドーム5km圏は125室〜10.9万室 — 札幌1/10は稼働85.7%",
+      "url": "https://hotelbank.jp/seasonal-events/bruno-mars-japan-dome-tour-2027-hotel-6-cities-room-stock-booking-pace",
+      "published_at": "2026-12-20T10:00:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "ブルーノ・マーズ来日2027のホテル事情を6都市で比較。会場5km圏で稼働中の客室は札幌125室・所沢425室から東京10万9,417室まで開きがある。2026年1月の推定成約ADR、名古屋・札幌の予約の進み、公演日と通常の同曜日の稼働率・掲載価格の差を、開催都市のホテル運営者向けに整理した。",
+      "summary": "ブルーノ・マーズ来日2027のホテル事情を6都市で比較。会場5km圏で稼働中の客室は札幌125室・所沢425室から東京10万9,417室まで開きがある。2026年1月の推定成約ADR、名古屋・札幌の予約の進み、公演日と通常の同曜日の稼働率・掲載価格の差を、開催都市のホテル運営者向けに整理した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "季節・イベント",
+        "ドーム公演",
+        "ブルーノ・マーズ",
+        "東京ドーム",
+        "イベント需要",
+        "名古屋"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198590-auto.png"
+    },
+    {
+      "id": "aa79349b64c820c9",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "相鉄フレッサイン仙台を私募ファンドが取得｜JR東日本・相鉄が共同AM、224室と1km圏1.16万室【2026】",
+      "url": "https://hotelbank.jp/investment/sotetsu-fresa-inn-sendai-private-fund-jr-east-sotetsu-joint-am-224-rooms-per-room-value-2026",
+      "published_at": "2026-12-20T10:00:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "相鉄フレッサイン仙台（224室）は、JR東日本と相鉄グループが共同運用する私募ファンド「ジェイエス1号合同会社」が取得した（2026年11月19日組成、取得価格は非開示）。仙台駅1km圏の稼働1.16万室、青葉区の推定成約ADR、期待利回り5.3%から1室あたり価値を約2,010万〜3,140万円で試算する。",
+      "summary": "相鉄フレッサイン仙台（224室）は、JR東日本と相鉄グループが共同運用する私募ファンド「ジェイエス1号合同会社」が取得した（2026年11月19日組成、取得価格は非開示）。仙台駅1km圏の稼働1.16万室、青葉区の推定成約ADR、期待利回り5.3%から1室あたり価値を約2,010万〜3,140万円で試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "相鉄グループ",
+        "青葉区",
+        "相鉄フレッサイン",
+        "期待利回り",
+        "JR東日本"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-198799-9649b8cc132f.jpg"
+    },
+    {
+      "id": "d19eb5819be53b42",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "東横INN Jr.横浜伊勢佐木長者町の料金は2名9,976円｜場所と予約【2027年1月】",
+      "url": "https://hotelbank.jp/lifestyle/toyoko-inn-jr-yokohama-isezaki-chojamachi",
+      "published_at": "2026-12-20T04:00:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "東横INN Jr.横浜伊勢佐木長者町の料金は、2027年1月宿泊分で1室2名・税込9,976円（確認できた24泊すべて同額）。2月の祝日の前日は14,176円、3月18日泊からは10,500円。横浜市内の東横INN 12軒で平均が最も低い。場所・朝食・予約のしかたもまとめた。",
+      "summary": "東横INN Jr.横浜伊勢佐木長者町の料金は、2027年1月宿泊分で1室2名・税込9,976円（確認できた24泊すべて同額）。2月の祝日の前日は14,176円、3月18日泊からは10,500円。横浜市内の東横INN 12軒で平均が最も低い。場所・朝食・予約のしかたもまとめた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "伊勢佐木長者町",
+        "横浜市南区",
+        "阪東橋",
+        "東横イン",
+        "東横INN"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-199636-9fdddbf3dea0.jpg"
+    },
+    {
+      "id": "0e83ae32ec162b42",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "熱海の宿泊料金は1室2名で約5万円｜旅館71軒は56,899円【2027年1月】",
+      "url": "https://hotelbank.jp/lifestyle/atami-hotel-ryokan-price-guide-2027",
+      "published_at": "2026-12-20T04:00:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "熱海（静岡県熱海市）の宿泊料金は1室2名で1泊約5万円（2027年1月の掲載平均50,787円・N=84軒）。旅館56,899円、民宿やゲストハウスは2万円台。安い月は2026年が1〜2月、2025年は6月。宿泊税を含む2泊の予算、近隣温泉地との比較、地区の選び方もまとめた。",
+      "summary": "熱海（静岡県熱海市）の宿泊料金は1室2名で1泊約5万円（2027年1月の掲載平均50,787円・N=84軒）。旅館56,899円、民宿やゲストハウスは2万円台。安い月は2026年が1〜2月、2025年は6月。宿泊税を含む2泊の予算、近隣温泉地との比較、地区の選び方もまとめた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "伊豆山",
+        "宿泊料金",
+        "熱海温泉",
+        "温泉旅館",
+        "宿泊税"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199775-auto.png"
+    },
+    {
+      "id": "2c8fdf27d31cd406",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "香川県のホテル新規開業2026は39軒835室｜改装・看板替え282室、主要6軒の純増は361室",
+      "url": "https://hotelbank.jp/supply-pipeline/kagawa-hotel-new-openings-2026-39-properties-835-rooms-rebrand-282-net-new-361-municipal-adr",
+      "published_at": "2026-12-19T21:00:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "香川県で2026年に開業したホテル・宿は39軒835室（メトロエンジンリサーチ把握分）。客室の7割はビジネスホテル4軒で、主要6軒のうち新規開業は3軒361室、JRクレメントイン高松兵庫町など2軒282室は改装・リブランド。市町別の客室と推定成約ADR、2028年の計画を整理する。",
+      "summary": "香川県で2026年に開業したホテル・宿は39軒835室（メトロエンジンリサーチ把握分）。客室の7割はビジネスホテル4軒で、主要6軒のうち新規開業は3軒361室、JRクレメントイン高松兵庫町など2軒282室は改装・リブランド。市町別の客室と推定成約ADR、2028年の計画を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "メトロエンジン"
+      ],
+      "tags": [
+        "新規開業・供給",
+        "ホテル新規開業",
+        "観音寺市",
+        "HOTEL AZ",
+        "マンダリンオリエンタル",
+        "高松市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-198699-74070af8d0b4.jpg"
+    },
+    {
+      "id": "64717bf48124a125",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "草津温泉の1月、連休初日1/9は24日前で90.1% — 前夜1/8金曜57.7%・1/16土曜74.2%を45日前・30日前・14日前で逆算",
+      "url": "https://hotelbank.jp/revenue-management/kusatsu-onsen-january-2027-booking-curve",
+      "published_at": "2026-12-19T21:00:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "草津町の宿の2027年1月の予約進捗を2026年12月16日時点で集計。成人の日連休初日1/9（土）は24日前で推定OCC90.1%、前夜1/8（金）は57.7%、1/16（土）は31日前74.2%。12月前半の着地を物差しに、45日前・30日前・14日前の打ち手を整理する。",
+      "summary": "草津町の宿の2027年1月の予約進捗を2026年12月16日時点で集計。成人の日連休初日1/9（土）は24日前で推定OCC90.1%、前夜1/8（金）は57.7%、1/16（土）は31日前74.2%。12月前半の着地を物差しに、45日前・30日前・14日前の打ち手を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "季節・イベント",
+        "成人の日連休",
+        "草津町",
+        "群馬県",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199532-auto.png"
+    },
+    {
+      "id": "de443aceb96abb49",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ブラックロック系ファンドがアパートメントホテル取得｜Minn品川East25室・定員8名、天王洲1km圏1,407室",
+      "url": "https://hotelbank.jp/investment/blackrock-fund-acquires-apartment-hotel-minn-shinagawa-east-25-rooms-tennozu-1km-supply-required-adr",
+      "published_at": "2026-12-19T21:00:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "ブラックロックの不動産部門が運用する私募ファンドが品川区東品川のアパートメントホテル「Minn品川East」全25室を取得、2026年11月30日に開業した。1室46〜49㎡・最大8名の設計を、中央区6.4万円・台東区5.4万円の同業態ADR、天王洲アイル1km圏9軒1,407室、必要ADR試算から読み解く。",
+      "summary": "ブラックロックの不動産部門が運用する私募ファンドが品川区東品川のアパートメントホテル「Minn品川East」全25室を取得、2026年11月30日に開業した。1室46〜49㎡・最大8名の設計を、中央区6.4万円・台東区5.4万円の同業態ADR、天王洲アイル1km圏9軒1,407室、必要ADR試算から読み解く。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "Minn品川East",
+        "ブラックロック",
+        "天王洲アイル",
+        "第一リアルター",
+        "品川区"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-198416-a41f8f9e7c3a.jpg"
+    },
+    {
+      "id": "0a8bc81d1bb89184",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "グランドホテル太陽の売却、公表資料は確認できず — 白浜3km圏536室と南房総の単価",
+      "url": "https://hotelbank.jp/area-analysis/grand-hotel-taiyo-shirahama-sale-3km-room-stock-minamiboso-adr-2026",
+      "published_at": "2026-12-19T18:12:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "グランドホテル太陽（南房総市白浜町）の売却・事業譲渡を伝える公表資料や報道は、2026年12月12日時点で編集部が調べた範囲では確認できなかった。12月の宿泊分は予約サイトで販売中。86室は白浜3km圏の稼働客室473室の18.2%にあたる。",
+      "summary": "グランドホテル太陽（南房総市白浜町）の売却・事業譲渡を伝える公表資料や報道は、2026年12月12日時点で編集部が調べた範囲では確認できなかった。12月の宿泊分は予約サイトで販売中。86室は白浜3km圏の稼働客室473室の18.2%にあたる。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "グランドホテル太陽",
+        "南房総市",
+        "房総半島",
+        "館山市",
+        "ホテル売却"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-198721-a9a46e5c19e1.jpg"
+    },
+    {
+      "id": "dc219fb857cf48cc",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "エスコンジャパンリートのホテル取得は2物件29億円 — 1区画1,292万〜1,591万円・NOI利回り4.6〜5.7%",
+      "url": "https://hotelbank.jp/investment/escon-japan-reit-hotel-plus-hostel-sapporo-akihabara-acquisition-2900m-per-unit-noi-yield-2026",
+      "published_at": "2026-12-19T18:10:00+09:00",
+      "collected_at": "2026-12-20T10:30:46.737557+09:00",
+      "excerpt": "エスコンジャパンリート投資法人のホテル取得は、ホテルプラスホステル札幌・東京秋葉原の2物件・計29億円。1区画あたり1,292万〜1,591万円、鑑定NOIを取得価格で割った利回りは5.67%・4.60%。GOP連動の変動賃料の仕組みと感応度、ホテルREITの取得単価との比較、両エリアの単価と客室ストックを整理する。",
+      "summary": "エスコンジャパンリート投資法人のホテル取得は、ホテルプラスホステル札幌・東京秋葉原の2物件・計29億円。1区画あたり1,292万〜1,591万円、鑑定NOIを取得価格で割った利回りは5.67%・4.60%。GOP連動の変動賃料の仕組みと感応度、ホテルREITの取得単価との比較、両エリアの単価と客室ストックを整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "エスコンジャパンリート",
+        "ホテルプラスホステル",
+        "ナインアワーズ",
+        "資産入替",
+        "秋葉原"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-198435-4b414efe40e2.jpg"
+    },
     {
       "id": "6500fbb81fb0c03c",
       "source_id": "hotelbank",
@@ -6540,216 +6786,6 @@
         "プレスリリース"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/metroengine-gov-stats-img1_list.png"
-    },
-    {
-      "id": "df7bd6b1e3a848bb",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "三重県の旅館、お盆8/13は111軒中86軒で完売観測・GWはビジネス先行｜鳥羽・志摩・伊勢のADR×完売LT",
-      "url": "https://hotelbank.jp/investment/mie-ryokan-obon-sellout-gw-business-adr-lead-time-toba-shima-ise-2026",
-      "published_at": "2026-12-03T18:09:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "三重県の旅館は2026年お盆8月13日泊に対象111軒中86軒で宿泊日前の完売を観測し、22軒は45日以上前から完売。GW5月3日泊はビジネスホテルが32軒中20軒で先行した。鳥羽市の8月推定成約ADRは2.1万円・前年同月比−12.6%。ADR帯別の需要の厚さと地価から投資余地を読む。",
-      "summary": "三重県の旅館は2026年お盆8月13日泊に対象111軒中86軒で宿泊日前の完売を観測し、22軒は45日以上前から完売。GW5月3日泊はビジネスホテルが32軒中20軒で先行した。鳥羽市の8月推定成約ADRは2.1万円・前年同月比−12.6%。ADR帯別の需要の厚さと地価から投資余地を読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "志摩市",
-        "鳥羽市",
-        "伊勢市",
-        "完売リードタイム",
-        "ゴールデンウィーク"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195899-auto.png"
-    },
-    {
-      "id": "e844f3f260ba5baf",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "大阪のアパートメントホテルは浪速区に55% — 営業中33軒1,382室、4名利用で1人約8,200円",
-      "url": "https://hotelbank.jp/area-analysis/osaka-apartment-hotel-naniwa-ku-33-properties-1382-rooms-per-person-price-2026",
-      "published_at": "2026-12-03T15:15:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "大阪市のアパートメントホテルは、区分・名称ベースで営業中33軒1,382室。客室の55.0%が浪速区、18.5%が中央区に立地する。大人4名利用の掲載価格は1人あたり約8,200円で、半数超の施設は4名でも2名とほぼ同額だった。区別の推定成約ADR、開業の時系列、口コミの言語構成から開発・運営の示唆を整理する。",
-      "summary": "大阪市のアパートメントホテルは、区分・名称ベースで営業中33軒1,382室。客室の55.0%が浪速区、18.5%が中央区に立地する。大人4名利用の掲載価格は1人あたり約8,200円で、半数超の施設は4名でも2名とほぼ同額だった。区別の推定成約ADR、開業の時系列、口コミの言語構成から開発・運営の示唆を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "エリア・施設分析",
-        "推定成約ADR",
-        "MIMARU",
-        "アパートメントホテル",
-        "ホテル開発",
-        "中央区"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196162-auto.png"
-    },
-    {
-      "id": "f9b095fce59c8a28",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "訪日ドイツ人は2025年42.9万人・+31.8%で過去最高 — 1人39.2万円・18泊、春に泊まる県と単価",
-      "url": "https://hotelbank.jp/inbound/germany-inbound-2025-429k-record-easter-spring-prefectures-adr",
-      "published_at": "2026-12-03T15:03:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "訪日ドイツ人は2025年に42万9,479人（+31.8%）で過去最高。1人39万2,251円・平均18.0泊の長期滞在型で、春の山はイースター休暇とともに動く。春に泊まる県と3〜4月の推定成約ADRを前年と比べ、2027年に向けた受け入れ余地を読む。",
-      "summary": "訪日ドイツ人は2025年に42万9,479人（+31.8%）で過去最高。1人39万2,251円・平均18.0泊の長期滞在型で、春の山はイースター休暇とともに動く。春に泊まる県と3〜4月の推定成約ADRを前年と比べ、2027年に向けた受け入れ余地を読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "インバウンド",
-        "イースター",
-        "訪日ドイツ人",
-        "ルフトハンザ",
-        "ドイツ",
-        "推定成約ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195895-auto.png"
-    },
-    {
-      "id": "241d252332e65aa2",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "【取材】愛媛・松山「東道後のそらともり」に新サウナスイート「KORPI」誕生",
-      "url": "https://hotelbank.jp/shuzai/ehime-soratomori-korpi-2611open",
-      "published_at": "2026-12-03T11:00:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "愛媛県松山市の複合温浴施設「東道後のそらともり」は2026年11月21日、新たなサウナスイート「KORPI（コルピ）」を1室限定でオープンした。「氣養生」をコンセプトに掲げる同施設では、天然温泉やサウナを備えた宿泊客室を展開している。今回オープンした「KORPI」は、フィンランド語で「深い森」を意味し、音や香りを通じて自然への没入感を味わえる空間に仕上げた。約73㎡の客室には、音響特化型のレッ […]",
-      "summary": "愛媛県松山市の複合温浴施設「東道後のそらともり」は2026年11月21日、新たなサウナスイート「KORPI（コルピ）」を1室限定でオープンした。「氣養生」をコンセプトに掲げる同施設では、天然温泉やサウナを備えた宿泊客室を展開している。今回オープンした「KORPI」は、フィンランド語で「深い森」を意味し、音や香りを通じて自然への没入感を味わえる空間に仕上げた。約73㎡の客室には、音響特化型のレッ […]",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "取材",
-        "四国"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/main-655.jpg"
-    },
-    {
-      "id": "b3909072d8215b43",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "東京都、都内観光関係者向け「ナイトタイム観光フォーラム」を開催［PR］",
-      "url": "https://honichi.com/news/2026/12/03/nighttime-forum",
-      "published_at": "2026-12-03T10:00:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "東京都は12月14日、「第1回ナイトタイム観光フォーラム」を開催します。参加対象はナイトタイム観光に関心のある都内の観光事業者、自治体の観光担当部署や観光協会職員などです。",
-      "summary": "東京都は12月14日、「第1回ナイトタイム観光フォーラム」を開催します。参加対象はナイトタイム観光に関心のある都内の観光事業者、自治体の観光担当部署や観光協会職員などです。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "b8589ead66afd3fb",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "免税ソリューション提供のOcean、新免税制度の対応方針を発表ヤマトHDが出資",
-      "url": "https://honichi.com/news/2026/12/03/ocean_tax_refund",
-      "published_at": "2026-12-03T09:00:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "免税ソリューションを展開する株式会社Oceanは10月29日、「免税対応の現場実装」発表会を開催。11月1日に施行された新免税制度（リファンド方式）に伴う同社の対応方針について、同社の代表取締役星野遼氏が報告しました。また、同社へ出資するヤマトホールディングス株式会社から森憲司氏が登壇し、Oceanへの出資理由と今後のインバウンド市場への期待を述べました。",
-      "summary": "免税ソリューションを展開する株式会社Oceanは10月29日、「免税対応の現場実装」発表会を開催。11月1日に施行された新免税制度（リファンド方式）に伴う同社の対応方針について、同社の代表取締役星野遼氏が報告しました。また、同社へ出資するヤマトホールディングス株式会社から森憲司氏が登壇し、Oceanへの出資理由と今後のインバウンド市場への期待を述べました。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "リファンド方式"
-      ],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "c2ea22b06b5f7a53",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "訪日旅行で生成AIを使った人の84%が予定外の訪問先を追加、地方誘客の鍵は「移動案内」と「周遊商品」 ―電通・ジャパンブランド調査2026",
-      "url": "https://www.travelvoice.jp/20261203-160955",
-      "published_at": "2026-12-03T09:00:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "電通は「ジャパンブランド調査2026」の結果を発表。日本への再訪意向は46.9%で断トツ首位に。特にアジア地域の海外旅行経験者で再訪意向が高い傾向に。",
-      "summary": "電通は「ジャパンブランド調査2026」の結果を発表。日本への再訪意向は46.9%で断トツ首位に。特にアジア地域の海外旅行経験者で再訪意向が高い傾向に。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "生成ai",
-        "AI"
-      ],
-      "tags": [
-        "AI",
-        "訪日インバウンド",
-        "調査",
-        "電通"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "090cd588a6938224",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "年末年始の旅行者数は1.9%減の3889万人、国内は減少、海外は増加、平均費用は2000年以降で最高に ―JTB推計",
-      "url": "https://www.travelvoice.jp/20261203-160957",
-      "published_at": "2026-12-03T09:00:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "JTBは2026年末から2027年始の旅行者数を前年比1.9%減の3889万人、旅行消費額を1.9%増の2兆13億円と推計した。1人あたりの平均旅行予定費用は国内4万5000円、海外35万5000円で、ともに2000年以降で最高となる見通しだ。",
-      "summary": "JTBは2026年末から2027年始の旅行者数を前年比1.9%減の3889万人、旅行消費額を1.9%増の2兆13億円と推計した。1人あたりの平均旅行予定費用は国内4万5000円、海外35万5000円で、ともに2000年以降で最高となる見通しだ。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "年末年始",
-        "JTB",
-        "需要予測",
-        "マーケティング"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "365e16877f07f851",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "ASEANツーリズムフォーラム（ATF）2027、商談イベント「TRAVEX」で11カ国の最新観光情報を発信、1月18～22日にシンガポールで開催（PR）",
-      "url": "https://www.travelvoice.jp/20261203-160920",
-      "published_at": "2026-12-03T09:00:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "（PR）ASEAN観光フォーラム「ATF 2027」が2027年1月18～22日、シンガポールで開催。第46回となる今回は、ASEAN設立60周年を記念し、商談イベント「TRAVEX 2027」も実施。ASEAN11カ国の観光商品やサービス、観光産業の最新動向を紹介。",
-      "summary": "（PR）ASEAN観光フォーラム「ATF 2027」が2027年1月18～22日、シンガポールで開催。第46回となる今回は、ASEAN設立60周年を記念し、商談イベント「TRAVEX 2027」も実施。ASEAN11カ国の観光商品やサービス、観光産業の最新動向を紹介。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "MICE",
-        "PR",
-        "イベント"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "04c06ecdc4ff00c8",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "旧「ホテル雅叙園東京」、ヒルトンの高級ブランド「LXR」として本格開業、宿泊客向けに館内アートツアーも",
-      "url": "https://www.travelvoice.jp/20261203-160961",
-      "published_at": "2026-12-03T09:00:00+09:00",
-      "collected_at": "2026-12-04T06:53:32.539027+09:00",
-      "excerpt": "「雅叙園東京LXRホテルズ&リゾーツ」が2026年12月3日にグランドオープン。日本国内では、2021年に開業した「ROKU KYOTO, LXR Hotels & Resorts」に続き、2軒目のLXR。",
-      "summary": "「雅叙園東京LXRホテルズ&リゾーツ」が2026年12月3日にグランドオープン。日本国内では、2021年に開業した「ROKU KYOTO, LXR Hotels & Resorts」に続き、2軒目のLXR。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ホテル・旅館",
-        "新規開業"
-      ],
-      "image_url": ""
     }
   ]
 }
