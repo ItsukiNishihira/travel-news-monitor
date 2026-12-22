@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-21T10:39:24.393567+09:00",
+    "updated_at": "2026-12-22T12:36:24.447064+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 14,
+    "new_articles_last_run": 25,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 2,
-      "okinawa": 6,
-      "dx": 62
+      "okinawa": 7,
+      "dx": 63
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-21T10:39:24.393567+09:00"
+        "checked_at": "2026-12-22T12:36:24.447064+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-21T10:39:24.393567+09:00"
+        "checked_at": "2026-12-22T12:36:24.447064+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,490 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-21T10:39:24.393567+09:00"
+        "checked_at": "2026-12-22T12:36:24.447064+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "39ffd19eae9e023a",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "呉の防衛拠点でホテル投資は成り立つか — 呉駅1km圏861室、新築の必要ADRは約1.1万〜1.7万円",
+      "url": "https://hotelbank.jp/investment/kure-defense-base-station-1km-hotel-investment-861-rooms-required-adr-2026",
+      "published_at": "2026-12-22T12:22:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "呉駅前にホテルを新築するには推定成約ADR約11,300〜16,500円が必要と試算した。呉駅1km圏の稼働客室は13軒861室、呉市の2026年11月のADRは6,839円（前年同月比+9.4%）。防衛拠点の誘致企業は2027年5月頃に選定、民間エリア約18.8haは2028年度から段階的に貸し付けられる。",
+      "summary": "呉駅前にホテルを新築するには推定成約ADR約11,300〜16,500円が必要と試算した。呉駅1km圏の稼働客室は13軒861室、呉市の2026年11月のADRは6,839円（前年同月比+9.4%）。防衛拠点の誘致企業は2027年5月頃に選定、民間エリア約18.8haは2028年度から段階的に貸し付けられる。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "呉駅",
+        "日本製鉄呉地区跡地",
+        "複合防衛拠点",
+        "客室改装",
+        "必要ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198994-auto.png"
+    },
+    {
+      "id": "3089bab152eb820f",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "京都のシティホテル、12月の2食付は朝食付比+38.5% — 夕食は1人約9,000円、夕食付プランの上乗せ幅をどう決めるか",
+      "url": "https://hotelbank.jp/revenue-management/kyoto-dinner-plan-premium-2026-12",
+      "published_at": "2026-12-22T11:14:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "京都府のホテルの2食付プランは、2026年12月にシティで朝食付比+38.5%（N=22）、ビジネスで+31.2%（N=16）。同一ホテル内のペア比較と推定成約ADRから、率と額を分けて読み、夕食付プランを出すかどうかと上乗せ幅の決め方を整理する。",
+      "summary": "京都府のホテルの2食付プランは、2026年12月にシティで朝食付比+38.5%（N=22）、ビジネスで+31.2%（N=16）。同一ホテル内のペア比較と推定成約ADRから、率と額を分けて読み、夕食付プランを出すかどうかと上乗せ幅の決め方を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "2食付プラン",
+        "食事プラン",
+        "推定成約ADR",
+        "シティホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200281-auto.png"
+    },
+    {
+      "id": "e16011856b41eca1",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "LXRホテルズ&リゾーツ箱根強羅は94室・2028年開業予定｜必要ADRは6.5万〜12.9万円の試算",
+      "url": "https://hotelbank.jp/investment/lxr-hotels-resorts-hakone-gora-94-rooms-2028-required-adr-gora-1km-supply-2026",
+      "published_at": "2026-12-22T11:04:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "LXRホテルズ&リゾーツ箱根強羅は94室・2028年開業予定。強羅駅1km圏の稼働客室は38軒1,278室で、年平均8万円以上は2軒109室にとどまる。1室総事業費1.5億〜3億円の仮定で、GOP利回り5%・通年稼働率70%の必要ADRを6.5万〜12.9万円と試算する。",
+      "summary": "LXRホテルズ&リゾーツ箱根強羅は94室・2028年開業予定。強羅駅1km圏の稼働客室は38軒1,278室で、年平均8万円以上は2軒109室にとどまる。1室総事業費1.5億〜3億円の仮定で、GOP利回り5%・通年稼働率70%の必要ADRを6.5万〜12.9万円と試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "強羅",
+        "LXRホテルズ&リゾーツ",
+        "必要ADR",
+        "ヒルトン",
+        "ホテル投資"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199051-auto.png"
+    },
+    {
+      "id": "3bb2cbe2d0136c8b",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "【取材】沖縄マリオット・リザン・リゾート＆スパ開業、リブランドの背景と今後の展望",
+      "url": "https://hotelbank.jp/new-hotels/okinawa-marriott-rizzan-resort-and-spa-2612open",
+      "published_at": "2026-12-22T11:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "ホテルマネージメントインターナショナル株式会社（HMIホテルグループ）は2026年12月1日、沖縄県国頭郡恩納村の「リザンシーパークホテル谷茶ベイ」をリブランドし、「沖縄マリオット・リザン・リゾート＆スパ」として開業した。マリオット・インターナショナルとの戦略的パートナーシップに基づく5番目のホテルであり、両社の取り組みでは初のリゾートホテルとなる。沖縄海岸国定公園内に位置する同ホテルは、約80 […]",
+      "summary": "ホテルマネージメントインターナショナル株式会社（HMIホテルグループ）は2026年12月1日、沖縄県国頭郡恩納村の「リザンシーパークホテル谷茶ベイ」をリブランドし、「沖縄マリオット・リザン・リゾート＆スパ」として開業した。マリオット・インターナショナルとの戦略的パートナーシップに基づく5番目のホテルであり、両社の取り組みでは初のリゾートホテルとなる。沖縄海岸国定公園内に位置する同ホテルは、約80 […]",
+      "summary_type": "excerpt",
+      "topics": [
+        "okinawa"
+      ],
+      "matched_keywords": [
+        "沖縄",
+        "恩納村",
+        "恩納",
+        "okinawa"
+      ],
+      "tags": [
+        "取材",
+        "新規ホテル情報",
+        "九州 / 沖縄"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/main-661.jpg"
+    },
+    {
+      "id": "7c930d4993ba26aa",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "2025年に日本で開催された国際会議、前年比1.3倍外国人参加者数はコロナ前88％まで回復",
+      "url": "https://honichi.com/news/2026/12/22/jnto-international-conference2025",
+      "published_at": "2026-12-22T11:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "日本政府観光局（JNTO）は12月10日、2025年に日本で開催された国際会議の統計を発表しました。発表によると、開催件数は2,198件（前年比29.1％増）となったほか、会議のために訪日した外国人参加者総数は18万8,571人（同18.6％増）となり、2019年の約88％まで回復しました。",
+      "summary": "日本政府観光局（JNTO）は12月10日、2025年に日本で開催された国際会議の統計を発表しました。発表によると、開催件数は2,198件（前年比29.1％増）となったほか、会議のために訪日した外国人参加者総数は18万8,571人（同18.6％増）となり、2019年の約88％まで回復しました。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "322decbb0e6c81fb",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "東京シティホテルのクリスマス、12/25は94.8%・12/23は86.5%｜宿泊2〜4日前のカーブと大阪比較",
+      "url": "https://hotelbank.jp/seasonal-events/tokyo-city-hotel-christmas-2026-booking-curve-occ-osaka",
+      "published_at": "2026-12-22T10:25:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "東京都のシティホテル（53施設・15,398室）の推定OCCは12月21日観測で12/23が86.5%、12/24が90.2%、12/25が94.8%。LT45からのブッキングカーブ、掲載価格、大阪府との違い、残り数日の販売の打ち手を整理する。",
+      "summary": "東京都のシティホテル（53施設・15,398室）の推定OCCは12月21日観測で12/23が86.5%、12/24が90.2%、12/25が94.8%。LT45からのブッキングカーブ、掲載価格、大阪府との違い、残り数日の販売の打ち手を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ"
+      ],
+      "tags": [
+        "季節・イベント",
+        "クリスマス",
+        "シティホテル",
+        "ブッキングカーブ",
+        "稼働率",
+        "レベニューマネジメント"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200197-auto.png"
+    },
+    {
+      "id": "603a82a70a867768",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "神奈川県のシティホテルADRは11月に前年比−7.5%、ビジネスは+2.1% — 2026年の推定成約ADRと年末年始の予約進捗",
+      "url": "https://hotelbank.jp/revenue-management/kanagawa-city-business-settled-adr-2026-11",
+      "published_at": "2026-12-22T10:09:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "神奈川県の推定成約ADRを確定月同士で比較。シティホテルは2026年11月¥16,200（N=42）で前年同月比−7.5%、ビジネスホテルは¥9,600（N=215）で+2.1%。1都3県の比較と年末年始のブッキングカーブから、冬〜春の価格設定の物差しを整理する。",
+      "summary": "神奈川県の推定成約ADRを確定月同士で比較。シティホテルは2026年11月¥16,200（N=42）で前年同月比−7.5%、ビジネスホテルは¥9,600（N=215）で+2.1%。1都3県の比較と年末年始のブッキングカーブから、冬〜春の価格設定の物差しを整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "推定成約ADR",
+        "年末年始",
+        "シティホテル",
+        "推定OCC"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199994-auto.png"
+    },
+    {
+      "id": "f579536859f54dfb",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ブランド・運営会社の口コミを横並びで比較 — メトロエンジンが「口コミインサイト」を追加",
+      "url": "https://hotelbank.jp/industry-trends/metroengines-review-insight-added-202612",
+      "published_at": "2026-12-22T10:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "メトロエンジンは2026年12月16日、リサーチデータプランに新機能「口コミインサイト」を追加した。口コミをブランド・運営会社・REIT単位で集計し、最大6グループの項目別評価（5点満点）や話題の傾向、前年同期との差を横並びで比べられる。機能と使い方を画面とともに紹介する。",
+      "summary": "メトロエンジンは2026年12月16日、リサーチデータプランに新機能「口コミインサイト」を追加した。口コミをブランド・運営会社・REIT単位で集計し、最大6グループの項目別評価（5点満点）や話題の傾向、前年同期との差を横並びで比べられる。機能と使い方を画面とともに紹介する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "メトロエンジン"
+      ],
+      "tags": [
+        "業界トレンド",
+        "口コミインサイト",
+        "競合比較",
+        "メトロエンジン",
+        "ホテルブランド",
+        "ホテル運営会社"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199284-auto.png"
+    },
+    {
+      "id": "d4341128089fd1af",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ワールドマスターズゲームズ2027関西、宿泊は2.5万〜15万室泊の試算 — 会場2km圏の客室と5月ADR",
+      "url": "https://hotelbank.jp/seasonal-events/wmg2027-kansai-room-nights-venue-2km-may-adr",
+      "published_at": "2026-12-22T10:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "ワールドマスターズゲームズ2027関西（2027年5月14〜30日）の宿泊は、参加目標5万人で延べ2.5万〜15万室泊と試算。会場は10府県50市町村・86会場。2026年5月の推定成約ADRは京都府¥17,800、大阪府¥10,300（2024年比+10.7%）だった。",
+      "summary": "ワールドマスターズゲームズ2027関西（2027年5月14〜30日）の宿泊は、参加目標5万人で延べ2.5万〜15万室泊と試算。会場は10府県50市町村・86会場。2026年5月の推定成約ADRは京都府¥17,800、大阪府¥10,300（2024年比+10.7%）だった。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "季節・イベント",
+        "スポーツイベント",
+        "ワールドマスターズゲームズ2027関西",
+        "推定成約ADR",
+        "宿泊需要",
+        "大阪府"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-198950-a1b819ce41b3.jpg"
+    },
+    {
+      "id": "64fa7b7c785face4",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "栃木県の宿の口コミ、外国語は8.6%｜日光市16.9%に8割が集中、フランス語が繁体字を上回る評価軸と冬の単価",
+      "url": "https://hotelbank.jp/inbound/tochigi-review-language-share-8-6pct-nikko-french-traditional-chinese-onsen-winter-adr-2026",
+      "published_at": "2026-12-22T10:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "栃木県の宿の口コミ171,674件のうち外国語は8.6%（英語4.2%・フランス語1.1%・繁体字0.8%）。日光市が16.9%で県内の外国語の82.5%を占め、温泉への言及はフランス語17.0%と日本語の1.7倍。日光市の推定成約ADRは2025年12月20,200円・前年同月比+20.0%。",
+      "summary": "栃木県の宿の口コミ171,674件のうち外国語は8.6%（英語4.2%・フランス語1.1%・繁体字0.8%）。日光市が16.9%で県内の外国語の82.5%を占め、温泉への言及はフランス語17.0%と日本語の1.7倍。日光市の推定成約ADRは2025年12月20,200円・前年同月比+20.0%。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "インバウンド",
+        "外国人宿泊数",
+        "那須塩原市",
+        "宇都宮市",
+        "那須町",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199224-auto.png"
+    },
+    {
+      "id": "b6e0c66f0306ff49",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "TOKYO BASE、第3四半期累計の免税売上高が41.5％増インバウンド比率は37.2％に上昇（2027年1月期第3四半期決算）",
+      "url": "https://honichi.com/news/2026/12/22/tokyobase-3q-2027",
+      "published_at": "2026-12-22T10:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "「STUDIOUS」や「UNITED TOKYO」などを展開する株式会社TOKYO BASEは12月15日、2027年1月期第3四半期（2026年2月1日～10月31日）の連結決算を発表しました。同社の国内実店舗における免税売上高は前年同期比41.5％増の52億5,512万円でした。また、国内実店舗売上高に占める構成比も30.7％から37.2％へ上昇しています。",
+      "summary": "「STUDIOUS」や「UNITED TOKYO」などを展開する株式会社TOKYO BASEは12月15日、2027年1月期第3四半期（2026年2月1日～10月31日）の連結決算を発表しました。同社の国内実店舗における免税売上高は前年同期比41.5％増の52億5,512万円でした。また、国内実店舗売上高に占める構成比も30.7％から37.2％へ上昇しています。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "5237c53f53cdcaf7",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "【取材】老舗干物店の上階をホテルに再生、熱海「L.L.L ATAMI」",
+      "url": "https://hotelbank.jp/new-hotels/shizuoka-lll-atami-himono-stay-2612open",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "株式会社コンシャスマネジメントは2026年12月15日、静岡県熱海市に全6室のアパートメントホテル「L.L.L ATAMI -himono stay-（エルエルエルアタミ・ヒモノステイ）」を開業した。JR熱海駅から徒歩5分の場所に位置する同施設は、創業60年の老舗干物店「東海ひもの」が入るビルの3・4階にある、かつて住居として使われていた空き部屋を改装した宿泊施設だ。全室にキッチンや調理器具な […]",
+      "summary": "株式会社コンシャスマネジメントは2026年12月15日、静岡県熱海市に全6室のアパートメントホテル「L.L.L ATAMI -himono stay-（エルエルエルアタミ・ヒモノステイ）」を開業した。JR熱海駅から徒歩5分の場所に位置する同施設は、創業60年の老舗干物店「東海ひもの」が入るビルの3・4階にある、かつて住居として使われていた空き部屋を改装した宿泊施設だ。全室にキッチンや調理器具な […]",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "取材",
+        "新規ホテル情報",
+        "中部"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/main-99.png"
+    },
+    {
+      "id": "7adb0366e31e94ab",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "中国10都市の海外旅行予定者、国慶節の渡航先に日本を選んだ割合は11.4〜17.8％最多は上海（インタセクト・コミュニケーションズ調査）",
+      "url": "https://honichi.com/news/2026/12/22/china-10cities-japan-travel",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "中国・台湾からの訪日誘客支援などを手掛けるインタセクト・コミュニケーションズ株式会社は12月10日、「2026年国慶節期間の日本旅行に関する調査」の都市別分析の結果を発表しました。調査は2026年8月17日～20日にかけ、中国10都市の在住者5,471人を対象にWeChatを通じて実施されたものです。このうち、2026年10月の国慶節期間中に海外旅行を予定していた2,412人の回答を分析したところ、日本を渡航先に選んだ割合は10都市で11.4％～17.8％となりました。関連記...",
+      "summary": "中国・台湾からの訪日誘客支援などを手掛けるインタセクト・コミュニケーションズ株式会社は12月10日、「2026年国慶節期間の日本旅行に関する調査」の都市別分析の結果を発表しました。調査は2026年8月17日～20日にかけ、中国10都市の在住者5,471人を対象にWeChatを通じて実施されたものです。このうち、2026年10月の国慶節期間中に海外旅行を予定していた2,412人の回答を分析したところ、日本を渡航先に選んだ割合は10都市で11.4％～17.8％となりました。関連記...",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "f8c60005b1ffb15c",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "ヒルトン、日本でのホテル開発戦略を聞いた、建築費高騰に対応する新手法から日本進出を視野に入れる3ブランドまで",
+      "url": "https://www.travelvoice.jp/20261222-161039",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "ヒルトンは、日本におけるビジネス戦略に関するメディアラウンドテーブルを開催。今後の事業展開、最新の旅行トレンド、開発計画などを説明した。",
+      "summary": "ヒルトンは、日本におけるビジネス戦略に関するメディアラウンドテーブルを開催。今後の事業展開、最新の旅行トレンド、開発計画などを説明した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ホテル・旅館",
+        "経営戦略、事業計画"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "6612aa6544d82d3a",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "パリの高級ホテル、クリスマス商戦で値下げ、社会不安で富裕層の予約キャンセル相次ぐ、高級ブランドの売上にも影響",
+      "url": "https://www.travelvoice.jp/20261222-161070",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "ロイター通信は、パリの高級ホテルが、社会不安を受けて富裕層の旅行者が相次いで予約をキャンセルしていることから、今年のクリスマス期間に向けて客室料金を引き下げていると報じている。",
+      "summary": "ロイター通信は、パリの高級ホテルが、社会不安を受けて富裕層の旅行者が相次いで予約をキャンセルしていることから、今年のクリスマス期間に向けて客室料金を引き下げていると報じている。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "フランス観光開発機構",
+        "ホテル・旅館",
+        "ロイター通信",
+        "富裕層旅行"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "b7f2f3c36aec75f9",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "中国、海南島のビザ免除を拡大、医療ツーリズムで最大180日の滞在可能に、広州での乗り継ぎも柔軟化",
+      "url": "https://www.travelvoice.jp/20261222-161069",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "2026年12月18日から、海南島のビザ免除が拡大。20カ国が追加され、生体情報で税関・出入国手続きも迅速化。",
+      "summary": "2026年12月18日から、海南島のビザ免除が拡大。20カ国が追加され、生体情報で税関・出入国手続きも迅速化。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "出入国管理",
+        "海外旅行",
+        "空港関連",
+        "行政、政策",
+        "外電"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "cb52361188b56eda",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "東京観光財団、「シティガイド検定」を実施、観光事業者の人材育成やファン拡大の機会に、申し込み受付",
+      "url": "https://www.travelvoice.jp/20261216-160994",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "東京観光財団が、第24回東京シティガイド検定を2027年1～2月に実施。歴史、文化、産業などを幅広く学び、観光関連事業者の人材育成や東京ファン拡大の機会に。",
+      "summary": "東京観光財団が、第24回東京シティガイド検定を2027年1～2月に実施。歴史、文化、産業などを幅広く学び、観光関連事業者の人材育成や東京ファン拡大の機会に。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "東京都"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "4bd6786b062024d0",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "千葉県勝浦市と東急不動産、JR東日本ら、関係人口の拡大へ実証、海を守る「担い手活動」や移住体験、交通費補助も",
+      "url": "https://www.travelvoice.jp/20261222-161040",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "千葉県勝浦市、東急不動産、JR東日本らが、関係人口拡大を目的に官民連携の実証プロジェクト開始。海を守る担い手活動や移住体験プログラムで継続的な来訪や二地域居住につなげる。",
+      "summary": "千葉県勝浦市、東急不動産、JR東日本らが、関係人口拡大を目的に官民連携の実証プロジェクト開始。海を守る担い手活動や移住体験プログラムで継続的な来訪や二地域居住につなげる。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "JR東日本",
+        "ふるさと住民登録制度",
+        "二地域居住",
+        "地方創生",
+        "自治体",
+        "関係人口"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "6d995d8e1ec8514c",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "世界で日本が1位になった旅行・観光開発指数「TTDI」とは？早大大学院の池上教授に聞いた、2040年ビジョンや「価値転換の連鎖」も",
+      "url": "https://www.travelvoice.jp/20261221-160848",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "観光で生まれた利益をどう地域へ残すのか。「旅行・観光開発指数2026」で世界1位となった日本が目指すべき地域経営について、「五方よし」や価値転換の視点を早大・池上重輔教授に聞いた。",
+      "summary": "観光で生まれた利益をどう地域へ残すのか。「旅行・観光開発指数2026」で世界1位となった日本が目指すべき地域経営について、「五方よし」や価値転換の視点を早大・池上重輔教授に聞いた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "DMO",
+        "マーケティング",
+        "ランキング",
+        "地方創生",
+        "日本観光振興協会"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "b08d1f084db7ac91",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "全国の関係人口は2151万人、二地域居住者は200万人で約8割が地域の担い手に ―国交省",
+      "url": "https://www.travelvoice.jp/20261221-161064",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "国土交通省の最新調査によると、国内の関係人口は2151万人、二地域居住者は200万人。観光・レジャーが地域との関係構築のきっかけとなるほか、二地域居住者の約8割が地域づくりや現地での就労などに従事。地域との関係を深めるための課題も明らかになった。",
+      "summary": "国土交通省の最新調査によると、国内の関係人口は2151万人、二地域居住者は200万人。観光・レジャーが地域との関係構築のきっかけとなるほか、二地域居住者の約8割が地域づくりや現地での就労などに従事。地域との関係を深めるための課題も明らかになった。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "関係人口",
+        "国土交通省",
+        "統計"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "58db4ea1a68bf79d",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "【今週の注目記事5選】11月の訪日外客数は362万人韓国が単独市場で初の累計1,000万人を突破ほか",
+      "url": "https://honichi.com/news/2026/12/22/weekmatome_20261222",
+      "published_at": "2026-12-22T08:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "訪日ラボ編集部です。本シリーズでは、この1週間に公開した記事の中から、インバウンド担当者が読んでおきたい注目の記事を厳選してお届けします。最新トレンドの把握や、マーケティング活動にぜひともご活用ください。",
+      "summary": "訪日ラボ編集部です。本シリーズでは、この1週間に公開した記事の中から、インバウンド担当者が読んでおきたい注目の記事を厳選してお届けします。最新トレンドの把握や、マーケティング活動にぜひともご活用ください。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "5cd32649ca1348f4",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "【2027年版】アメリカの祝日・連休カレンダーとインバウンド動向",
+      "url": "https://honichi.com/news/2026/12/22/2027usaholiday",
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "アメリカは、インバウンド市場において重要な国・地域の一つです。アメリカ市場に向けてプロモーションを実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まるタイミングを把握しておくことが重要です。本記事では、2027年のアメリカの祝日・連休をまとめて紹介し、最新の訪日動向についても解説します。",
+      "summary": "アメリカは、インバウンド市場において重要な国・地域の一つです。アメリカ市場に向けてプロモーションを実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まるタイミングを把握しておくことが重要です。本記事では、2027年のアメリカの祝日・連休をまとめて紹介し、最新の訪日動向についても解説します。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
     {
       "id": "a45c6c021a7f7bc4",
       "source_id": "hotelbank",
@@ -147,6 +626,75 @@
       "topics": [],
       "matched_keywords": [],
       "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "713ce209e019c9a0",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "世界の航空路線、1日平均100便以上は8路線、羽田／福岡が5位、羽田／新千歳が7位、最多は韓国の済州／ソウル線 ―OAG",
+      "url": "https://www.travelvoice.jp/20261221-161057",
+      "published_at": "2026-12-21T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "航空データ分析のOAGは、2026年に1日あたり平均100便以上（1時間あたり4便以上）運航された路線ランキングを発表。羽田/福岡（5位）と羽田/新千歳（7位）がランクイン。",
+      "summary": "航空データ分析のOAGは、2026年に1日あたり平均100便以上（1時間あたり4便以上）運航された路線ランキングを発表。羽田/福岡（5位）と羽田/新千歳（7位）がランクイン。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "データ分析"
+      ],
+      "tags": [
+        "OAG",
+        "ランキング",
+        "空港関連",
+        "調査"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "4e897bd7ee332fa1",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "旅行予約サイト「skyticket」、韓国の美容クリニック予約サービスを開始、美容皮膚科や美容外科を日本語で検索・予約可能に",
+      "url": "https://www.travelvoice.jp/20261221-161047",
+      "published_at": "2026-12-21T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "旅行予約サイト「skyticket」は、韓国の美容クリニックを日本語で検索・予約できる新サービスを開始。航空券や宿泊施設と合わせて提案するクロスセルを強化。",
+      "summary": "旅行予約サイト「skyticket」は、韓国の美容クリニックを日本語で検索・予約できる新サービスを開始。航空券や宿泊施設と合わせて提案するクロスセルを強化。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "OTA"
+      ],
+      "tags": [
+        "OTA",
+        "海外旅行"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "dafd22421e8a13fb",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "ハワイの団体旅行販売、個人旅行よりも回復が堅調、日本旅行業協会とMICE誘致機関が営業担当者24人を表彰、次回は隣島への送客評価も検討",
+      "url": "https://www.travelvoice.jp/20261221-161051",
+      "published_at": "2026-12-21T09:00:00+09:00",
+      "collected_at": "2026-12-22T12:36:24.447064+09:00",
+      "excerpt": "日本旅行業協会（JATA）とハワイのMICE誘致機関Meet Hawaiʻiは、共同開催で2回目となる「2026ハワイ団体販売セールスコンテスト」の受賞者を発表。各部門12人、計24人が受賞。",
+      "summary": "日本旅行業協会（JATA）とハワイのMICE誘致機関Meet Hawaiʻiは、共同開催で2回目となる「2026ハワイ団体販売セールスコンテスト」の受賞者を発表。各部門12人、計24人が受賞。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "JATA",
+        "アワード、認定",
+        "ハワイ州観光局",
+        "海外旅行"
+      ],
       "image_url": ""
     },
     {
@@ -6185,594 +6733,6 @@
         "推定成約ADR"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196416-auto.png"
-    },
-    {
-      "id": "437b57d3792264fc",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "神奈川県の旅館、11月三連休は箱根65軒中64軒が完売 — 45日以上前の完売はお盆の約2.8倍、湯河原は37軒すべて",
-      "url": "https://hotelbank.jp/investment/kanagawa-ryokan-sellout-november-3day-weekend-hakone-yugawara-obon-adr-2026",
-      "published_at": "2026-12-06T10:00:00+09:00",
-      "collected_at": "2026-12-06T12:35:42.450001+09:00",
-      "excerpt": "神奈川県の旅館は2026年11月の三連休初日11/21泊に、箱根町で対象65施設中64施設、湯河原町で37施設すべてが前日までに完売した。宿泊日の45日以上前から完売した箱根の旅館は44施設で、お盆8/13泊の約2.8倍。推定成約ADR・地価と合わせ、取得と改装投資の回収の論点を整理する。",
-      "summary": "神奈川県の旅館は2026年11月の三連休初日11/21泊に、箱根町で対象65施設中64施設、湯河原町で37施設すべてが前日までに完売した。宿泊日の45日以上前から完売した箱根の旅館は44施設で、お盆8/13泊の約2.8倍。推定成約ADR・地価と合わせ、取得と改装投資の回収の論点を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "三連休",
-        "湯河原",
-        "改装投資",
-        "温泉旅館",
-        "箱根"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196468-auto.png"
-    },
-    {
-      "id": "70aa757a89cd21d1",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "加賀屋の現在の状況｜休止中、再開は2028年度末目標・今泊まれる金沢茶屋は2名5.5万円〜",
-      "url": "https://hotelbank.jp/lifestyle/kagaya-current-status-reopening-2028-kanazawa-chaya",
-      "published_at": "2026-12-06T05:59:00+09:00",
-      "collected_at": "2026-12-06T12:35:42.450001+09:00",
-      "excerpt": "和倉温泉の加賀屋は2026年12月時点で営業休止中。新館は7階建て33室で2028年度末の開業が目標、あえの風は2028年度下期、虹と海は未定。今泊まれる加賀屋グループの宿「料理旅館金沢茶屋」の掲載価格（1泊2食・2名1室・税込、12月の中央値66,000円）と和倉温泉の探し方を確認日つきで整理。",
-      "summary": "和倉温泉の加賀屋は2026年12月時点で営業休止中。新館は7階建て33室で2028年度末の開業が目標、あえの風は2028年度下期、虹と海は未定。今泊まれる加賀屋グループの宿「料理旅館金沢茶屋」の掲載価格（1泊2食・2名1室・税込、12月の中央値66,000円）と和倉温泉の探し方を確認日つきで整理。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ライフスタイル",
-        "料理旅館金沢茶屋",
-        "加賀屋",
-        "復興",
-        "和倉温泉",
-        "能登半島地震"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197361-auto.png"
-    },
-    {
-      "id": "b06f6ee41ab66a6d",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "丸亀駅のホテル投資｜1km圏の客室は9年で352→724室、市ADR6,604円と新築80室の必要単価",
-      "url": "https://hotelbank.jp/investment/marugame-station-1km-hotel-investment-724-rooms-adr-6604-required-adr-2026",
-      "published_at": "2026-12-05T12:13:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "丸亀駅周辺のホテル投資を検証。JR丸亀駅1km圏の客室は2017年の352室から2026年に724室へ倍増し、丸亀市の推定成約ADRは2026年10月に6,604円（前年同月比+7.1%）。居住人口・就業・地価・浸水想定と、新築80室の必要ADR約10,300〜11,300円、既存宿再生の許容投資額を試算する。",
-      "summary": "丸亀駅周辺のホテル投資を検証。JR丸亀駅1km圏の客室は2017年の352室から2026年に724室へ倍増し、丸亀市の推定成約ADRは2026年10月に6,604円（前年同月比+7.1%）。居住人口・就業・地価・浸水想定と、新築80室の必要ADR約10,300〜11,300円、既存宿再生の許容投資額を試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "丸亀市",
-        "丸亀駅",
-        "既存ホテル再生",
-        "必要ADR",
-        "客室ストック"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196224-auto.png"
-    },
-    {
-      "id": "157b77d33031966c",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "長野県の宿お盆8/13は7日前までに36%が完売 — 旅館は41%、GW・市町村別ADRと価格帯の空白",
-      "url": "https://hotelbank.jp/investment/nagano-obon-gw-2026-sellout-timing-city-adr-price-band-whitespace",
-      "published_at": "2026-12-05T11:05:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "長野県のお盆（2026年8月13日）は351施設中35.9%が宿泊7日前までに完売し、旅館は40.8%に達した。価格帯で完売速度に差はなく、ADR2.4万円以上の客室は20.3%にとどまる。軽井沢町3.81万円など市町村別ADRと地価から投資余地を分析する。",
-      "summary": "長野県のお盆（2026年8月13日）は351施設中35.9%が宿泊7日前までに完売し、旅館は40.8%に達した。価格帯で完売速度に差はなく、ADR2.4万円以上の客室は20.3%にとどまる。軽井沢町3.81万円など市町村別ADRと地価から投資余地を分析する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "軽井沢町",
-        "ゴールデンウィーク",
-        "お盆",
-        "白馬村",
-        "推定成約ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196235-auto.png"
-    },
-    {
-      "id": "5cce3b4e79286224",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "ラマダン2027で訪日の山は3月前半か｜インドネシアは断食明け月+36.6%、泊まる県と3月ADR",
-      "url": "https://hotelbank.jp/inbound/ramadan-2027-japan-inbound-eid-march-indonesia-malaysia-prefectures-adr",
-      "published_at": "2026-12-05T10:10:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "2027年のラマダンは2月8日頃に始まり、断食明けは3月10日頃の見込み。インドネシアの訪日は断食明けの月に厚くなり、2026年3月は8万2,792人・+36.6%で過去最高だった。マレーシア・中東との違いと、泊まる都道府県、2026年3〜4月の推定成約ADR、2027年3月の在庫設計を読み解く。",
-      "summary": "2027年のラマダンは2月8日頃に始まり、断食明けは3月10日頃の見込み。インドネシアの訪日は断食明けの月に厚くなり、2026年3月は8万2,792人・+36.6%で過去最高だった。マレーシア・中東との違いと、泊まる都道府県、2026年3〜4月の推定成約ADR、2027年3月の在庫設計を読み解く。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "インバウンド",
-        "ムスリム",
-        "ラマダン",
-        "中東",
-        "断食明け",
-        "推定成約ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196372-auto.png"
-    },
-    {
-      "id": "01a5e0417b327139",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "兵庫のシティホテル、10月の推定成約ADRは¥13,940で前年並みに — 夏の前年割れから持ち直し、ビジネスは+5.0%",
-      "url": "https://hotelbank.jp/revenue-management/hyogo-city-business-settled-adr-oct-2026",
-      "published_at": "2026-12-05T10:06:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "兵庫県のシティホテル（N=47）の推定成約ADRは2026年10月に¥13,940と前年並みに戻った。8月−8.7%・9月−7.8%の前年割れの背景と、ビジネスホテル（N=167）+5.0%との温度差、12月の予約進捗をレベニューマネージャー向けに整理する。",
-      "summary": "兵庫県のシティホテル（N=47）の推定成約ADRは2026年10月に¥13,940と前年並みに戻った。8月−8.7%・9月−7.8%の前年割れの背景と、ビジネスホテル（N=167）+5.0%との温度差、12月の予約進捗をレベニューマネージャー向けに整理する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "revenue-management"
-      ],
-      "tags": [
-        "エリア・施設分析",
-        "レベニューマネジメント",
-        "神戸",
-        "推定成約ADR",
-        "前年同月比",
-        "シティホテル"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197148-auto.png"
-    },
-    {
-      "id": "8dd917d7d8c33b03",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "刈谷駅のホテル投資、1km圏915室は2018年から横ばい — 新築100室の必要ADRは1.39万〜1.52万円",
-      "url": "https://hotelbank.jp/investment/kariya-station-1km-hotel-investment-room-stock-915-required-adr-2026",
-      "published_at": "2026-12-05T10:02:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "刈谷駅のホテル投資を1km圏で検証。掲載8軒915室は2018年から横ばいで、就業者3万9,003人は居住人口の3.2倍。刈谷市の推定成約ADRは平常月6,100円、アジア競技大会の2026年9月は8,900円。新築100室でGOP利回り7%に必要なADRは1万3,900〜1万5,200円と試算した。",
-      "summary": "刈谷駅のホテル投資を1km圏で検証。掲載8軒915室は2018年から横ばいで、就業者3万9,003人は居住人口の3.2倍。刈谷市の推定成約ADRは平常月6,100円、アジア競技大会の2026年9月は8,900円。新築100室でGOP利回り7%に必要なADRは1万3,900〜1万5,200円と試算した。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "刈谷駅",
-        "西三河",
-        "刈谷市",
-        "必要ADR",
-        "用途地域"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196821-auto.png"
-    },
-    {
-      "id": "abc31ac942b6b608",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "湯村温泉とみやは廃業後に再開し営業中｜2020年廃業→2021年再オープン、荒湯1km圏は稼働9軒383室",
-      "url": "https://hotelbank.jp/area-analysis/yumura-onsen-tomiya-closed-2020-reopened-2021-arayu-1km-room-stock-2026",
-      "published_at": "2026-12-05T10:00:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "湯村温泉（兵庫県新温泉町）のとみやは営業中。旧法人は2020年3月末で廃業を決めたが、渡辺水産グループの宿として2021年10月20日にグランドオープンし、2026年11月も販売を確認。荒湯1km圏は稼働9軒383室、カニ期の旅館単価は夏の約1.8倍。",
-      "summary": "湯村温泉（兵庫県新温泉町）のとみやは営業中。旧法人は2020年3月末で廃業を決めたが、渡辺水産グループの宿として2021年10月20日にグランドオープンし、2026年11月も販売を確認。荒湯1km圏は稼働9軒383室、カニ期の旅館単価は夏の約1.8倍。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "エリア・施設分析",
-        "とみや",
-        "新温泉町",
-        "旅館承継",
-        "湯村温泉",
-        "廃業"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195264-auto.png"
-    },
-    {
-      "id": "f08e57df6c6ee850",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "館山市の1月ホテル単価は18,766円・前年比+28.7%｜房総南部5市町の冬の山を確定月で読む",
-      "url": "https://hotelbank.jp/area-analysis/boso-south-winter-adr-tateyama-january-18766-yoy-28-7-five-cities-2026",
-      "published_at": "2026-12-05T10:00:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "館山市のホテル単価（推定成約ADR）は2026年1月に18,766円と前年同月比+28.7%、8月の94%に達した。鴨川市25,161円（+29.2%）、南房総市17,625円、勝浦市、鋸南町を加えた房総南部5市町の冬の山の高さと形を、確定月どうしの比較と冬の行事日程から読み解く。",
-      "summary": "館山市のホテル単価（推定成約ADR）は2026年1月に18,766円と前年同月比+28.7%、8月の94%に達した。鴨川市25,161円（+29.2%）、南房総市17,625円、勝浦市、鋸南町を加えた房総南部5市町の冬の山の高さと形を、確定月どうしの比較と冬の行事日程から読み解く。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "エリア・施設分析",
-        "勝浦市",
-        "南房総市",
-        "房総半島",
-        "鋸南町",
-        "館山市"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196202-auto.png"
-    },
-    {
-      "id": "f3c2af9d5bdc670e",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "名鉄グランドホテルは閉館せず営業中｜名古屋駅の料金と予約できる期間【2026年12月】",
-      "url": "https://hotelbank.jp/lifestyle/meitetsu-grand-hotel-still-open-nagoya",
-      "published_at": "2026-12-05T04:00:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "名鉄グランドホテル（名古屋駅）は閉館しておらず、宿泊営業を続けている。当初の2026年3月22日の営業終了は、再開発計画の見直しで延びた。2名1室の料金は1泊14,060円から。12月・1月の曜日別料金、予約方法と予約できる期間をまとめた。",
-      "summary": "名鉄グランドホテル（名古屋駅）は閉館しておらず、宿泊営業を続けている。当初の2026年3月22日の営業終了は、再開発計画の見直しで延びた。2名1室の料金は1泊14,060円から。12月・1月の曜日別料金、予約方法と予約できる期間をまとめた。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ライフスタイル",
-        "名古屋市中村区",
-        "営業継続",
-        "閉館",
-        "名鉄グランドホテル",
-        "宿泊料金"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197067-auto.png"
-    },
-    {
-      "id": "431dc149a684b4ba",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "立山国際ホテルは閉館せず営業中｜現在の名前・冬の料金・予約先",
-      "url": "https://hotelbank.jp/lifestyle/tateyama-kokusai-hotel-closed-tetra-resort",
-      "published_at": "2026-12-05T04:00:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "立山国際ホテルは閉館しておらず、現在は「ホテルテトラリゾート立山国際（旧立山国際ホテル）」の名で同じ住所・電話番号で営業中。2026年12月〜2027年1月の2名1室の掲載価格は平日19,800円前後、土曜22,000〜23,500円。温泉、立山駅からの送迎、予約先をまとめた。",
-      "summary": "立山国際ホテルは閉館しておらず、現在は「ホテルテトラリゾート立山国際（旧立山国際ホテル）」の名で同じ住所・電話番号で営業中。2026年12月〜2027年1月の2名1室の掲載価格は平日19,800円前後、土曜22,000〜23,500円。温泉、立山駅からの送迎、予約先をまとめた。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ライフスタイル",
-        "ホテルテトラリゾート立山国際",
-        "冬の料金",
-        "立山",
-        "立山国際ホテル",
-        "立山駅"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197208-auto.png"
-    },
-    {
-      "id": "bf4f34679f0ce433",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "三井ガーデンホテル大阪堂島浜プレミア、2027年2月26日開業 — 全220室と1km圏1.7万室の需給",
-      "url": "https://hotelbank.jp/supply-pipeline/mitsui-garden-hotel-osaka-dojimahama-premier-220-rooms-opening-2027-02-26",
-      "published_at": "2026-12-04T21:00:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "三井ガーデンホテル大阪堂島浜プレミアが2027年2月26日に全220室で開業し、既存館は同日「大阪中之島プレミア」へ改称する。半径1km圏の稼働客室17,225室に対し220室は1.3%。2月が谷の北区ADRを周辺区・既存館と比べ、開業期の売上感応度を試算する。",
-      "summary": "三井ガーデンホテル大阪堂島浜プレミアが2027年2月26日に全220室で開業し、既存館は同日「大阪中之島プレミア」へ改称する。半径1km圏の稼働客室17,225室に対し220室は1.3%。2月が谷の北区ADRを周辺区・既存館と比べ、開業期の売上感応度を試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "新規開業・供給",
-        "堂島浜",
-        "大阪市北区",
-        "2027年開業",
-        "中之島",
-        "複合開発"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196065-auto.png"
-    },
-    {
-      "id": "604b25b13fb87f32",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "岐阜の旅館、お盆8/13は102軒中56軒が8日以上前に完売 — 高山・下呂のADR×完売時期",
-      "url": "https://hotelbank.jp/investment/gifu-ryokan-obon-2026-soldout-timing-adr-takayama-gero-fixed-cohort",
-      "published_at": "2026-12-04T18:12:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "岐阜県の旅館は2026年お盆8月13日、同じ102軒のうち56軒（54.9%）が宿泊日の8日以上前から完売し、平常日の18軒の3倍だった。完売時期は単価帯でほぼ変わらず、高山市の8月推定成約ADRは約18,100円、下呂市は約18,300円。ビジネスホテルやGW5月3日との違い、取得・改装の投資余地を整理する。",
-      "summary": "岐阜県の旅館は2026年お盆8月13日、同じ102軒のうち56軒（54.9%）が宿泊日の8日以上前から完売し、平常日の18軒の3倍だった。完売時期は単価帯でほぼ変わらず、高山市の8月推定成約ADRは約18,100円、下呂市は約18,300円。ビジネスホテルやGW5月3日との違い、取得・改装の投資余地を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "下呂市",
-        "岐阜県",
-        "お盆",
-        "高山市",
-        "ホテル投資"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196078-auto.png"
-    },
-    {
-      "id": "8859c2432f1cf930",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "アフタヌーンティーが口コミで語られるホテル100軒｜東京24・大阪18軒、99室以下は言及率5.05%【2026年】",
-      "url": "https://hotelbank.jp/industry-trends/afternoon-tea-review-top100-hotels-tokyo-24-osaka-18-mention-rate-room-size-city-adr-2026",
-      "published_at": "2026-12-04T18:08:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "アフタヌーンティーが口コミで多く語られる上位100軒は東京24軒・大阪18軒など4都府県に言及の64.7%が集中。言及率は99室以下5.05%、300室以上0.97%。所在市区町村の推定成約ADR、2027年いちご企画の料金と期間、午後帯の売上規模を試算する。",
-      "summary": "アフタヌーンティーが口コミで多く語られる上位100軒は東京24軒・大阪18軒など4都府県に言及の64.7%が集中。言及率は99室以下5.05%、300室以上0.97%。所在市区町村の推定成約ADR、2027年いちご企画の料金と期間、午後帯の売上規模を試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "業界トレンド",
-        "いちごフェア",
-        "ホテルF&B",
-        "ラウンジ",
-        "非宿泊売上",
-        "推定成約ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196272-auto.png"
-    },
-    {
-      "id": "924ce7eb2ba355dd",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "ホテルのウェルカムドリンク、口コミ言及18,663件を集計｜言及率最大32.6%・上位100軒の提供形式と単価",
-      "url": "https://hotelbank.jp/industry-trends/welcome-drink-review-top100-mention-rate-city-adr-cost-per-room-2026",
-      "published_at": "2026-12-04T15:18:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "ホテルのウェルカムドリンクは口コミでどれだけ語られているか。言及件数上位100軒で合計18,663件、言及率は最大32.6%だった。ラウンジ・1日1杯・スイーツセット・地元飲料の4つの提供形式、総合評価や市区町村ADRとの関係、販売1室あたり約105円の簡易試算を整理する。",
-      "summary": "ホテルのウェルカムドリンクは口コミでどれだけ語られているか。言及件数上位100軒で合計18,663件、言及率は最大32.6%だった。ラウンジ・1日1杯・スイーツセット・地元飲料の4つの提供形式、総合評価や市区町村ADRとの関係、販売1室あたり約105円の簡易試算を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "業界トレンド",
-        "シャトレーゼホテル",
-        "宿泊者ラウンジ",
-        "ウェルカムドリンク",
-        "宿泊特化型ホテル",
-        "スーパーホテル"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196269-auto.png"
-    },
-    {
-      "id": "30b770f3ebd52ea2",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "中東の訪日客は2025年25.7万人で過去最高 — 2026年10月も+26.0%、泊まる都府県と冬の単価",
-      "url": "https://hotelbank.jp/inbound/middle-east-inbound-2025-257k-record-2026-oct-prefectures-review-language-winter-adr",
-      "published_at": "2026-12-04T15:12:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "中東8か国の訪日客は2025年に25万7,197人（+54.7%）で過去最高、2026年1〜10月も+19.1%。3言語の口コミ15,872件の88.9%が東京・大阪・京都に集中し、評価軸は清潔感・広さ・立地。冬〜春のADRと2027年の暦から受け入れの機会を整理する。",
-      "summary": "中東8か国の訪日客は2025年に25万7,197人（+54.7%）で過去最高、2026年1〜10月も+19.1%。3言語の口コミ15,872件の88.9%が東京・大阪・京都に集中し、評価軸は清潔感・広さ・立地。冬〜春のADRと2027年の暦から受け入れの機会を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "インバウンド",
-        "ハラル",
-        "ラマダン",
-        "中東",
-        "訪日外客数",
-        "ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196073-auto.png"
-    },
-    {
-      "id": "bd31e63f5453927b",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "川崎駅ホテル投資｜1km圏は稼働29軒4,067室 — 2030年10月に1万人アリーナ、必要ADRは1.14万円〜",
-      "url": "https://hotelbank.jp/investment/kawasaki-station-hotel-investment-1km-4067-rooms-arena-2030-required-adr-2026",
-      "published_at": "2026-12-04T12:24:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "川崎駅1km圏の稼働は29軒4,067室で2020年以降ほぼ横ばい、川崎区の2026年10月ADRは9,783円（前年同月比+7.2%）。2030年10月開業予定の1万人アリーナの宿泊需要、新築100室の必要ADR1.14万〜1.52万円、地価と浸水想定を試算・整理する。",
-      "summary": "川崎駅1km圏の稼働は29軒4,067室で2020年以降ほぼ横ばい、川崎区の2026年10月ADRは9,783円（前年同月比+7.2%）。2030年10月開業予定の1万人アリーナの宿泊需要、新築100室の必要ADR1.14万〜1.52万円、地価と浸水想定を試算・整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "川崎区",
-        "川崎駅",
-        "浸水想定",
-        "川崎市",
-        "地価"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196081-auto.png"
-    },
-    {
-      "id": "a4fc445b32df022f",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "武雄温泉のホテル投資｜駅2km圏は稼働13軒596室、推定成約ADRは1月2.0万円・10月1.5万円",
-      "url": "https://hotelbank.jp/investment/takeo-onsen-hotel-investment-2026",
-      "published_at": "2026-12-04T11:20:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "武雄温泉のホテル投資を客室ストックと単価から検証。武雄温泉駅2km圏の稼働中は13軒596室で、開業年が分かる施設の客室は2017年485室から625室へ+28.9%。武雄市の推定成約ADRは2026年1月20,057円・10月14,844円、嬉野市は10月20,383円。30室旅館の取得で目標利回りに届く必要ADRを感度分析する。",
-      "summary": "武雄温泉のホテル投資を客室ストックと単価から検証。武雄温泉駅2km圏の稼働中は13軒596室で、開業年が分かる施設の客室は2017年485室から625室へ+28.9%。武雄市の推定成約ADRは2026年1月20,057円・10月14,844円、嬉野市は10月20,383円。30室旅館の取得で目標利回りに届く必要ADRを感度分析する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "武雄市",
-        "武雄温泉",
-        "西九州新幹線",
-        "必要ADR",
-        "佐賀県"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196084-auto.png"
-    },
-    {
-      "id": "9d6767e5d537a46a",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "広島のシティホテル推定成約ADR、10月は前年比+31.5% — 9月から加速した確定月の前年比を読む",
-      "url": "https://hotelbank.jp/revenue-management/hiroshima-settled-adr-yoy-2026-10",
-      "published_at": "2026-12-04T10:08:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "広島県の推定成約ADR（税抜相当）は2026年10月、シティホテル¥15,103（前年比+31.5%）、ビジネスホテル¥9,220（+16.5%）。1〜8月の平均で+4%前後だった伸びが9月に加速した経緯を、確定月同士の前年比と近隣県比較で読み解き、運営者向けのアクションプランを示す。",
-      "summary": "広島県の推定成約ADR（税抜相当）は2026年10月、シティホテル¥15,103（前年比+31.5%）、ビジネスホテル¥9,220（+16.5%）。1〜8月の平均で+4%前後だった伸びが9月に加速した経緯を、確定月同士の前年比と近隣県比較で読み解き、運営者向けのアクションプランを示す。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "revenue-management"
-      ],
-      "tags": [
-        "エリア・施設分析",
-        "レベニューマネジメント",
-        "推定成約ADR",
-        "前年比",
-        "岡山県",
-        "広島県"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-195562-auto.png"
-    },
-    {
-      "id": "864e75aae0007bfb",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "京都駅周辺（下京区）の年末年始、大晦日は29日前83.7% — 1/2の31日前67.1%をT-30から逆算",
-      "url": "https://hotelbank.jp/revenue-management/kyoto-shimogyo-yearend-booking-curve-2026",
-      "published_at": "2026-12-04T10:08:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "京都市下京区（京都駅周辺）の年末年始6日分の予約進捗を12月2日時点で比較。大晦日は29日前で推定OCC83.7%、1/2は31日前67.1%。中京区との差、12月土曜の直前上積み、京都府の推定成約ADRから、T-30・T-14・直前の打ち手を逆算する。",
-      "summary": "京都市下京区（京都駅周辺）の年末年始6日分の予約進捗を12月2日時点で比較。大晦日は29日前で推定OCC83.7%、1/2は31日前67.1%。中京区との差、12月土曜の直前上積み、京都府の推定成約ADRから、T-30・T-14・直前の打ち手を逆算する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "revenue-management"
-      ],
-      "tags": [
-        "レベニューマネジメント",
-        "季節・イベント",
-        "下京区",
-        "推定成約ADR",
-        "年末年始",
-        "推定OCC"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196980-auto.png"
-    },
-    {
-      "id": "07c66264dfb479f0",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "栃木県の旅館、お盆8/13は130軒中97軒が残室0 — 那須・日光の完売時期とADRで読む投資余地",
-      "url": "https://hotelbank.jp/investment/tochigi-ryokan-obon-0813-sellout-97-of-130-nasu-nikko-adr-investment-2026",
-      "published_at": "2026-12-04T10:00:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "栃木県の旅館は2026年お盆の8月13日宿泊で130軒中97軒（74.6%）が宿泊前日までに残室0、リゾートホテルは26軒中25軒。GWの5月3日は67軒中7軒だった。8月の旅館の推定ADRは前年同月比−7.4%。鬼怒川・塩原・那須の客室ストック、地価、REIT保有8物件、新築利回りの簡易試算から投資余地を読む。",
-      "summary": "栃木県の旅館は2026年お盆の8月13日宿泊で130軒中97軒（74.6%）が宿泊前日までに残室0、リゾートホテルは26軒中25軒。GWの5月3日は67軒中7軒だった。8月の旅館の推定ADRは前年同月比−7.4%。鬼怒川・塩原・那須の客室ストック、地価、REIT保有8物件、新築利回りの簡易試算から投資余地を読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "塩原温泉",
-        "那須",
-        "栃木県",
-        "鬼怒川温泉",
-        "旅館投資"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196096-auto.png"
-    },
-    {
-      "id": "d96b605ab3597fd8",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "伊東のホテル投資と津波浸水想定｜駅2km圏の客室75%が区域内、BCP改修は1泊70〜190円で10年回収",
-      "url": "https://hotelbank.jp/investment/ito-station-2km-hotel-investment-tsunami-zone-75pct-bcp-required-adr-2026",
-      "published_at": "2026-12-04T10:00:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "伊東駅2km圏で稼働中の33軒・1,884室のうち74.6%が津波浸水想定区域内、58.4%は浸水深3m以上の帯にある。受変電の上層化と非常用発電機は1室14.5万〜42.0万円、10年回収の上乗せ1泊70〜190円を3シナリオと2軸感度で試算する。",
-      "summary": "伊東駅2km圏で稼働中の33軒・1,884室のうち74.6%が津波浸水想定区域内、58.4%は浸水深3m以上の帯にある。受変電の上層化と非常用発電機は1室14.5万〜42.0万円、10年回収の上乗せ1泊70〜190円を3シナリオと2軸感度で試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "伊東温泉",
-        "相模トラフ",
-        "伊東",
-        "津波浸水想定",
-        "BCP"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196342-auto.png"
-    },
-    {
-      "id": "d6e629af0eb5bf01",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "アドベンチャー、韓国OTAとインドのBtoB旅行会社を子会社化、韓国で訪日商品の販路拡大、海外ホテルの品ぞろえも強化",
-      "url": "https://www.travelvoice.jp/20261204-160964",
-      "published_at": "2026-12-04T09:00:00+09:00",
-      "collected_at": "2026-12-05T12:55:43.665969+09:00",
-      "excerpt": "アドベンチャーは、韓国のOTAとインドのB2B旅行卸企業の株式取得を決定した。連結取扱規模は約1,800億円へと拡大し、アジア、中東、北米における流通網の強化とグローバル展開の加速を目指す。",
-      "summary": "アドベンチャーは、韓国のOTAとインドのB2B旅行卸企業の株式取得を決定した。連結取扱規模は約1,800億円へと拡大し、アジア、中東、北米における流通網の強化とグローバル展開の加速を目指す。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "OTA"
-      ],
-      "tags": [
-        "OTA",
-        "M&A"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "22a6529d5e3c6ffe",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "東京都、中高生向けに観光動画を配信、コンビニやカフェを題材に暮らしとのつながりで全4話",
-      "url": "https://www.travelvoice.jp/20261204-160947",
-      "published_at": "2026-12-04T09:00:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "東京都および東京観光財団は、次世代を担う観光人材の育成を推進する事業の一環として、中学・高校生向けに全4本の動画シリーズ「東京都さんの『それ、観光ですよ！』」の配信を開始。",
-      "summary": "東京都および東京観光財団は、次世代を担う観光人材の育成を推進する事業の一環として、中学・高校生向けに全4本の動画シリーズ「東京都さんの『それ、観光ですよ！』」の配信を開始。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "デジタル",
-        "テクノロジー"
-      ],
-      "tags": [
-        "SNS",
-        "デジタル・テクノロジー",
-        "東京都"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "d4b3e35d8e444758",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "2027年の注目旅行先に仙台が選出Booking. comが旅行動向予測を発表",
-      "url": "https://honichi.com/news/2026/12/04/bookingcom-travel2027",
-      "published_at": "2026-12-04T09:00:00+09:00",
-      "collected_at": "2026-12-04T20:21:03.655206+09:00",
-      "excerpt": "世界最大級の宿泊予約プラットフォーム「Booking.com（ブッキングドットコム）」は10月、2027年の旅行動向を予測する「Travel Predictions 2027」を発表しました。調査は2026年7～8月に、日本を含む32か国・地域で、今後12～24か月以内に旅行を予定している成人2万8,230人を対象に実施されました。今回、9つのトレンドとそれにあわせた10の注目旅行先が発表され、日本からは仙台が選ばれました。",
-      "summary": "世界最大級の宿泊予約プラットフォーム「Booking.com（ブッキングドットコム）」は10月、2027年の旅行動向を予測する「Travel Predictions 2027」を発表しました。調査は2026年7～8月に、日本を含む32か国・地域で、今後12～24か月以内に旅行を予定している成人2万8,230人を対象に実施されました。今回、9つのトレンドとそれにあわせた10の注目旅行先が発表され、日本からは仙台が選ばれました。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
     }
   ]
 }
