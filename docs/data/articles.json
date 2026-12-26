@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-25T11:49:58.487251+09:00",
+    "updated_at": "2026-12-26T11:41:30.963014+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 19,
+    "new_articles_last_run": 14,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 1,
-      "okinawa": 8,
-      "dx": 64
+      "okinawa": 7,
+      "dx": 67
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-25T11:49:58.487251+09:00"
+        "checked_at": "2026-12-26T11:41:30.963014+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-25T11:49:58.487251+09:00"
+        "checked_at": "2026-12-26T11:41:30.963014+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,247 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-25T11:49:58.487251+09:00"
+        "checked_at": "2026-12-26T11:41:30.963014+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "3baf30385dbbb05d",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "新宮駅のホテル投資｜1km圏は稼働8軒398室、熊野川の浸水想定内に6軒273室・新築90室の必要ADR9,700円〜",
+      "url": "https://hotelbank.jp/investment/shingu-station-1km-hotel-investment-398-rooms-flood-zone-273-required-adr-2026",
+      "published_at": "2026-12-26T11:07:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "新宮駅から半径1km圏のホテルは稼働8軒398室で、2022年以降は9軒415室のまま横ばい。熊野川の洪水浸水想定（想定最大規模）に6軒273室が重なる。新宮市の推定成約ADRは2026年11月6,281円（N=9施設）。新築90室の必要ADRは約9,700〜11,500円と試算した。",
+      "summary": "新宮駅から半径1km圏のホテルは稼働8軒398室で、2022年以降は9軒415室のまま横ばい。熊野川の洪水浸水想定（想定最大規模）に6軒273室が重なる。新宮市の推定成約ADRは2026年11月6,281円（N=9施設）。新築90室の必要ADRは約9,700〜11,500円と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "新宮市",
+        "新宮駅",
+        "熊野川",
+        "駅前ホテル",
+        "浸水想定区域"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199743-auto.png"
+    },
+    {
+      "id": "c038bab1a8f89c7c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "岡山・野田屋町の再開発ホテルは2028年4月着工・2031年4月竣工へ｜図面で249室、1km圏5,185室と必要ADR",
+      "url": "https://hotelbank.jp/investment/okayama-nodayacho-redevelopment-hotel-249-rooms-2028-start-2031-completion-required-adr",
+      "published_at": "2026-12-26T10:01:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "岡山市野田屋町一丁目2番3番地区の再開発は、事業計画の第1回変更（2026年5月認可）で2028年4月着工・2031年4月竣工の予定。12階の店舗・ホテル棟は図面上249室。1km圏の稼働39軒5,185室と北区ADR9,493円を重ね、必要ADRを約1.4万〜2.0万円と試算した。",
+      "summary": "岡山市野田屋町一丁目2番3番地区の再開発は、事業計画の第1回変更（2026年5月認可）で2028年4月着工・2031年4月竣工の予定。12階の店舗・ホテル棟は図面上249室。1km圏の稼働39軒5,185室と北区ADR9,493円を重ね、必要ADRを約1.4万〜2.0万円と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "野田屋町",
+        "必要ADR",
+        "市街地再開発",
+        "建築費",
+        "新規供給"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199710-auto.png"
+    },
+    {
+      "id": "dd9e46c074b28fea",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "広島県ホテルの推定成約ADR、11月はシティ+13.7%・ビジネス+8.0% — 伸びが縮む局面で冬の下限をどう置くか",
+      "url": "https://hotelbank.jp/revenue-management/hiroshima-adr-2026-11-winter-floor",
+      "published_at": "2026-12-26T10:00:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "広島県の2026年11月の推定成約ADRはシティ¥14,438（前年比+13.7%）、ビジネス¥8,602（同+8.0%）。同じ施設でそろえると+7.3%と+5.7%になる。過去3回の冬の落差と1月宿泊分の予約の進み方から、冬の下限と値下げ幅を試算する。",
+      "summary": "広島県の2026年11月の推定成約ADRはシティ¥14,438（前年比+13.7%）、ビジネス¥8,602（同+8.0%）。同じ施設でそろえると+7.3%と+5.7%になる。過去3回の冬の落差と1月宿泊分の予約の進み方から、冬の下限と値下げ幅を試算する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "冬季料金",
+        "推定成約ADR",
+        "前年比",
+        "広島県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200755-auto.png"
+    },
+    {
+      "id": "a4e36f45fda5a8e2",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ホテル閉館2026〜27年前半は主要6軒1,318室｜京都3軒694室、1km圏の客室の1.7〜15.9%が抜ける",
+      "url": "https://hotelbank.jp/supply-pipeline/hotel-closures-2026-2027h1-6-hotels-1318-rooms-kyoto-sapporo-shibuya-1km-share",
+      "published_at": "2026-12-26T10:00:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "2026〜27年前半のホテル閉館は、当社が公表情報で確認できた範囲で主要6軒1,318室。札幌パークホテル、京都新阪急ホテル、渋谷東武ホテルなどの営業終了日と再開業計画を一覧にし、1km圏の客室の1.7〜15.9%が抜ける影響を分析する。",
+      "summary": "2026〜27年前半のホテル閉館は、当社が公表情報で確認できた範囲で主要6軒1,318室。札幌パークホテル、京都新阪急ホテル、渋谷東武ホテルなどの営業終了日と再開業計画を一覧にし、1km圏の客室の1.7〜15.9%が抜ける影響を分析する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "新規開業・供給",
+        "建替え・再開発",
+        "渋谷東武ホテル",
+        "京都新阪急ホテル",
+        "営業終了",
+        "ハイアットリージェンシー京都"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200088-auto.png"
+    },
+    {
+      "id": "2dcb21a4c4cd6395",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "大江戸温泉物語あわづグランドホテル、1月は2名2.3万円前後｜土曜は3万円前後・旧湯快リゾートの宿の料金と過ごし方",
+      "url": "https://hotelbank.jp/lifestyle/ooedo-onsen-awazu-grand-hotel-price",
+      "published_at": "2026-12-26T05:59:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "大江戸温泉物語あわづグランドホテル（石川県・粟津温泉）の料金は、2027年1月の平日で1室2名23,200円前後、土曜は29,600円前後（税込）。旧湯快リゾートの宿の月別・曜日別料金と、露天風呂、バイキング、キッズパーク、送迎を整理します。",
+      "summary": "大江戸温泉物語あわづグランドホテル（石川県・粟津温泉）の料金は、2027年1月の平日で1室2名23,200円前後、土曜は29,600円前後（税込）。旧湯快リゾートの宿の月別・曜日別料金と、露天風呂、バイキング、キッズパーク、送迎を整理します。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "あわづグランドホテル",
+        "粟津温泉",
+        "大江戸温泉物語",
+        "子連れ旅行",
+        "湯快リゾート"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200880-auto.png"
+    },
+    {
+      "id": "33be04f9388e7ffe",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "宝川温泉汪泉閣は1月1室2名49,800円、無料送迎と大露天風呂の入り方",
+      "url": "https://hotelbank.jp/lifestyle/takaragawa-onsen-osenkaku-price-shuttle",
+      "published_at": "2026-12-26T04:00:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "宝川温泉汪泉閣の掲載価格は2027年1月（5〜31日）で1室2名49,800円、土曜でも53,200円（税込・2026年12月25日集計）。上毛高原駅13:00発・15:00発、水上駅15:15発の無料送迎、湯浴み着で入る470畳の大露天風呂、日帰り「宝川山荘」との違いを整理します。",
+      "summary": "宝川温泉汪泉閣の掲載価格は2027年1月（5〜31日）で1室2名49,800円、土曜でも53,200円（税込・2026年12月25日集計）。上毛高原駅13:00発・15:00発、水上駅15:15発の無料送迎、湯浴み着で入る470畳の大露天風呂、日帰り「宝川山荘」との違いを整理します。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "宝川温泉",
+        "汪泉閣",
+        "みなかみ町",
+        "日帰り入浴",
+        "群馬県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200846-1d7d2447b3f5.jpg"
+    },
+    {
+      "id": "651ab7509c799a83",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "宇都宮のスポーツ遠征とホテル｜清原のスタジアム3km圏は425室、1年で1.9倍 — 会場別の客室と試合日の料金",
+      "url": "https://hotelbank.jp/area-analysis/utsunomiya-sports-venues-hotel-room-stock-green-stadium-3km-427-rooms-event-day-rates-2026",
+      "published_at": "2026-12-25T23:15:05+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "宇都宮のスポーツ会場ごとに、周辺ホテルの客室数を集計。清原のグリーンスタジアム3km圏は2025年の224室から2026年に425室へ増えた。大会と重なる土曜の料金は基準の0.85〜1.92倍と幅がある。これからの試合日の料金と、日曜の夜の埋め方も試算する。",
+      "summary": "宇都宮のスポーツ会場ごとに、周辺ホテルの客室数を集計。清原のグリーンスタジアム3km圏は2025年の224室から2026年に425室へ増えた。大会と重なる土曜の料金は基準の0.85〜1.92倍と幅がある。これからの試合日の料金と、日曜の夜の埋め方も試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "宇都宮ブレックス",
+        "栃木SC",
+        "栃木ホンダヒート",
+        "スポーツツーリズム",
+        "客室ストック"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200531-c42959fae746.jpg"
+    },
+    {
+      "id": "0a6dbd5d9ced1ba4",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "レム六本木ビル、KDXが残り50％を102億円で取得へ｜1室約5,113万円・鑑定NOI利回り3.5％",
+      "url": "https://hotelbank.jp/investment/kdx-remm-roppongi-building-50pct-additional-acquisition-10200m-per-room-noi-yield-2026",
+      "published_at": "2026-12-25T23:00:06+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "レム六本木ビルの残る準共有持分50％を、KDX不動産投資法人が102億円で取得する予定。持分100％換算は204億円・1室約5,113万円、鑑定NOI利回りは3.5％。鑑定前提の変化と純収益×還元利回りの2軸感度、港区の推定成約ADRから価格水準を分析する。",
+      "summary": "レム六本木ビルの残る準共有持分50％を、KDX不動産投資法人が102億円で取得する予定。持分100％換算は204億円・1室約5,113万円、鑑定NOI利回りは3.5％。鑑定前提の変化と純収益×還元利回りの2軸感度、港区の推定成約ADRから価格水準を分析する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "レム六本木",
+        "鑑定評価",
+        "阪急阪神ホテルズ",
+        "KDX不動産投資法人",
+        "還元利回り"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200721-fa99b57c5309.jpg"
+    },
+    {
+      "id": "22266815692e12b8",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "京都KABIN5物件212室をNBIのファンドが取得｜価格は非開示、1室3,000万円の仮定で必要ADR1.3万円",
+      "url": "https://hotelbank.jp/investment/kyoto-kabin-5-hotels-212-rooms-nbi-fund-acquisition-required-adr-2026",
+      "published_at": "2026-12-25T22:45:06+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "京都市中心部のホテル「KABIN」5物件212室を、NBIホールディングスのファンドが取得したと2026年12月25日に発表した。取得価格は開示されていない。1室3,000万円・利回り4.5%と仮定した必要ADRは約1.3万円。下京区の推定成約ADR（12か月平均約1.7万円）と500m圏の客室数から採算の条件を読む。",
+      "summary": "京都市中心部のホテル「KABIN」5物件212室を、NBIホールディングスのファンドが取得したと2026年12月25日に発表した。取得価格は開示されていない。1室3,000万円・利回り4.5%と仮定した必要ADRは約1.3万円。下京区の推定成約ADR（12か月平均約1.7万円）と500m圏の客室数から採算の条件を読む。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "KABIN",
+        "不動産信託受益権",
+        "NBIホールディングス",
+        "下京区",
+        "GK-TK"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200917-auto.png"
+    },
+    {
+      "id": "d2dcac2b6dd40a5d",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "SHIFT HOTEL GINZAは2028年春開業予定・41室｜築41年オフィス転用の必要ADRは4.7万〜6.5万円",
+      "url": "https://hotelbank.jp/investment/shift-hotel-ginza-2028-spring-41-rooms-office-conversion-required-adr",
+      "published_at": "2026-12-25T21:00:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "SHIFT HOTEL GINZAは銀座3丁目の1985年竣工の事務所ビルを41室に転用し、2028年春頃に開業予定。500m圏の稼働客室は43軒6,678室。転用費を坪60万〜150万円と置き、事務所賃料を上回って10年で回収する必要ADRを約4.7万〜6.5万円と試算。",
+      "summary": "SHIFT HOTEL GINZAは銀座3丁目の1985年竣工の事務所ビルを41室に転用し、2028年春頃に開業予定。500m圏の稼働客室は43軒6,678室。転用費を坪60万〜150万円と置き、事務所賃料を上回って10年で回収する必要ADRを約4.7万〜6.5万円と試算。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "SHIFT HOTEL GINZA",
+        "リアルゲイト",
+        "必要ADR",
+        "コンバージョン",
+        "アパートメントホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199535-auto.png"
+    },
     {
       "id": "fcde65aeff1c8a06",
       "source_id": "hotelbank",
@@ -234,6 +470,103 @@
         "大学入学共通テスト"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199978-auto.png"
+    },
+    {
+      "id": "2ad17633d12ea36c",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "観光庁の2027年度予算が決定、過去最大の1840億円に、観光産業の強靱化に7倍超を計上、広域DMOへの支援も拡充",
+      "url": "https://www.travelvoice.jp/20261225-161104",
+      "published_at": "2026-12-25T09:00:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "観光庁の2027年度予算案は前年度比1.33倍の1840億5700万円で過去最大に。国際観光旅客税の引き上げを背景に、オーバーツーリズム対策、広域連携DMOを司令塔とする地方誘客、交通ネットワークの強化に重点配分。省人化や観光DX、共同インフラ整備など観光産業の経営力強化にも踏み込む。",
+      "summary": "観光庁の2027年度予算案は前年度比1.33倍の1840億5700万円で過去最大に。国際観光旅客税の引き上げを背景に、オーバーツーリズム対策、広域連携DMOを司令塔とする地方誘客、交通ネットワークの強化に重点配分。省人化や観光DX、共同インフラ整備など観光産業の経営力強化にも踏み込む。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "DX"
+      ],
+      "tags": [
+        "観光庁"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "f2a0fb379f82483a",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "インバウンド免税購入時の旅券確認をデジタル一本化へ、2028年度の電子渡航認証制度（JESTA）導入にあわせ ―2027年度税制改正",
+      "url": "https://www.travelvoice.jp/20261225-161107",
+      "published_at": "2026-12-25T09:00:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "2027年度税制改正で、外国人旅行者の免税購入時の旅券などの確認手続きを見直し。2028年度中に予定する電子渡航認証制度（JESTA）の導入に伴い、対象となる旅行者の確認手続きを「Visit Japan Web」に一本化する。",
+      "summary": "2027年度税制改正で、外国人旅行者の免税購入時の旅券などの確認手続きを見直し。2028年度中に予定する電子渡航認証制度（JESTA）の導入に伴い、対象となる旅行者の確認手続きを「Visit Japan Web」に一本化する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "デジタル"
+      ],
+      "tags": [
+        "訪日インバウンド",
+        "出入国管理"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "73cc95a27e02dad1",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "ホテル運営のAXは構想から実装へ、上場を経たSQUEEZEが描く次世代のホテル経営を舘林CEOに聞いた（PR）",
+      "url": "https://www.travelvoice.jp/20261225-161076",
+      "published_at": "2026-12-25T09:00:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "（PR）2026年4月の上場を経て、不動産事業者との協業や資本提携を加速するSQUEEZE社。テクノロジーで現場業務を再設計してきた同社が描く、「自律化」へ進むホテル運営のこれからとは？",
+      "summary": "（PR）2026年4月の上場を経て、不動産事業者との協業や資本提携を加速するSQUEEZE社。テクノロジーで現場業務を再設計してきた同社が描く、「自律化」へ進むホテル運営のこれからとは？",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "テクノロジー",
+        "AI"
+      ],
+      "tags": [
+        "PR",
+        "SQUEEZE",
+        "AI",
+        "インタビュー",
+        "ホテル・旅館"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "40c34846d86e00bf",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "カナダ観光局が描く次世代の観光戦略とは？ゴールドウインとの「再生型観光」からAI活用で中小事業者を支える仕組みまで、トップに聞いた（PR）",
+      "url": "https://www.travelvoice.jp/20261225-161081",
+      "published_at": "2026-12-25T09:00:00+09:00",
+      "collected_at": "2026-12-26T11:41:30.963014+09:00",
+      "excerpt": "（PR）カナダが取り組む次世代のデスティネーション戦略とは？2030年ビジョンから、ゴールドウインとの共創プロジェクト「GOLDWIN ATLAS JOURNEY」の舞台裏、中小観光事業者のAI活用まで、カナダ観光局トップに聞いた。",
+      "summary": "（PR）カナダが取り組む次世代のデスティネーション戦略とは？2030年ビジョンから、ゴールドウインとの共創プロジェクト「GOLDWIN ATLAS JOURNEY」の舞台裏、中小観光事業者のAI活用まで、カナダ観光局トップに聞いた。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "tags": [
+        "PR",
+        "カナダ観光局",
+        "海外旅行",
+        "AI"
+      ],
+      "image_url": ""
     },
     {
       "id": "7d25839a6c24e99a",
@@ -6437,312 +6770,6 @@
         "シェアリング"
       ],
       "image_url": ""
-    },
-    {
-      "id": "bf558d17c6f870c6",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "JTBとMSCクルーズ、客船を活用した教育旅行を共同開発へ、船上で国際交流やキャリア教育、2027年秋以降の展開を目指す",
-      "url": "https://www.travelvoice.jp/20261210-160992",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "JTBは、MSCクルーズジャパンと「教育事業におけるクルーズの活用に向けた連携協定」を締結。教育旅行商品・プログラムの共同開発、プロモーションを進めていく。",
-      "summary": "JTBは、MSCクルーズジャパンと「教育事業におけるクルーズの活用に向けた連携協定」を締結。教育旅行商品・プログラムの共同開発、プロモーションを進めていく。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "JTB",
-        "クルーズ",
-        "商品開発",
-        "教育旅行",
-        "業務提携"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "f359aa7e9680636b",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "HISの年末年始海外旅行予約、近場のアジアが人気で台北が初首位、平均単価は3.2%増の約27万円、三世代旅行の割合も上昇",
-      "url": "https://www.travelvoice.jp/20261210-160981",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "HISは2026／27年の年末年始の海外旅行動向を発表した。円安や燃油高の影響で台北が初の1位となり、近場のアジアへ需要が集中。平均単価は27万1300円で、出国ピークは12月26日となる見通し。",
-      "summary": "HISは2026／27年の年末年始の海外旅行動向を発表した。円安や燃油高の影響で台北が初の1位となり、近場のアジアへ需要が集中。平均単価は27万1300円で、出国ピークは12月26日となる見通し。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "HIS",
-        "年末年始"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "3d3b4bd54206be68",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "空飛ぶクルマの観光・ホスピタリティ分野での活用へ、SkyDrive社がタイのホテル大手と基本合意、まずはリゾートでの遊覧飛行を検討",
-      "url": "https://www.travelvoice.jp/20261210-160965",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "SkyDrive社は、タイを拠点に20か国でホテル事業を手がけるデュシットと、空飛ぶクルマの観光分野での活用可能性を検討する基本合意書を締結。リゾートでの遊覧飛行など想定。",
-      "summary": "SkyDrive社は、タイを拠点に20か国でホテル事業を手がけるデュシットと、空飛ぶクルマの観光分野での活用可能性を検討する基本合意書を締結。リゾートでの遊覧飛行など想定。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "BtoB",
-        "スタートアップ",
-        "マーケティング",
-        "モビリティ",
-        "業務提携",
-        "海外旅行"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "aad2c62d67229868",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "日本観光振興協会、観光地経営の「金融・投資」講座を開講、資金調達から事業収益の地域還元まで学ぶ",
-      "url": "https://www.travelvoice.jp/20261209-160970",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "日本観光振興協会は、Eラーニング「Dスタディ」に「金融・投資」講座を追加。持続可能な観光地域づくりに必要な資金調達や地域還元を、専門家の解説や実践事例で習得。",
-      "summary": "日本観光振興協会は、Eラーニング「Dスタディ」に「金融・投資」講座を追加。持続可能な観光地域づくりに必要な資金調達や地域還元を、専門家の解説や実践事例で習得。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "DMO",
-        "日本観光振興協会"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "ea929792b0c67df9",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "実態に合わせた「観光自治体」とは何か？行政のしくみとのズレ解消と、実現への取り組みの議論を聞いてきた",
-      "url": "https://www.travelvoice.jp/20261209-160985",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "日本交通公社（JTBF）が、権限・財源・執行体制を一体で整える「観光自治体」を提起。旅行動向シンポジウムでは、ニセコの住民自治や独自条例、倶知安・直島の住宅・交通問題、野沢温泉の計画づくりなどを通じ、地域の暮らしと観光を支える仕組みを議論した。",
-      "summary": "日本交通公社（JTBF）が、権限・財源・執行体制を一体で整える「観光自治体」を提起。旅行動向シンポジウムでは、ニセコの住民自治や独自条例、倶知安・直島の住宅・交通問題、野沢温泉の計画づくりなどを通じ、地域の暮らしと観光を支える仕組みを議論した。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "レポート",
-        "経営方針"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "ba652e71463668d3",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "1,800億円に拡大する旅客税財源はどう使われる？観光庁、2027年度予算の使途案と中長期の観光課題を明示",
-      "url": "https://honichi.com/news/2026/12/10/kankocho_58thbunkakai",
-      "published_at": "2026-12-10T08:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "観光庁は12月3日、第58回交通政策審議会観光分科会を実施。2026年7月1日に1,000円から3,000円に引き上げられた国際観光旅客税（旅客税）が、2027年度（令和9年度）に通年適用となることをふまえ、使途を含めた基本方針の整理と予算の方向性案が提示されました。なお、同分科会では、2028年度（令和10年度）以降の中長期的視点に立った課題についても、説明と意見交換が行われています。",
-      "summary": "観光庁は12月3日、第58回交通政策審議会観光分科会を実施。2026年7月1日に1,000円から3,000円に引き上げられた国際観光旅客税（旅客税）が、2027年度（令和9年度）に通年適用となることをふまえ、使途を含めた基本方針の整理と予算の方向性案が提示されました。なお、同分科会では、2028年度（令和10年度）以降の中長期的視点に立った課題についても、説明と意見交換が行われています。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "e2b8e45fd59965d3",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "ドンキ運営のPPIH、免税売上585億円で第1四半期として過去最高を更新（2027年6月期第1四半期決算）",
-      "url": "https://honichi.com/news/2026/12/10/ppih-202706-01",
-      "published_at": "2026-12-10T07:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "「ドン・キホーテ」などを運営する株式会社パン・パシフィック・インターナショナルホールディングス（以下、PPIH）は11月12日、2027年6月期第1四半期（2026年7月～9月）の連結決算を発表しました。売上高は増収となり、営業利益は増収などの効果による売上総利益額の伸長で増益となったほか、DS事業における免税売上高は第1四半期として過去最高を更新しています。",
-      "summary": "「ドン・キホーテ」などを運営する株式会社パン・パシフィック・インターナショナルホールディングス（以下、PPIH）は11月12日、2027年6月期第1四半期（2026年7月～9月）の連結決算を発表しました。売上高は増収となり、営業利益は増収などの効果による売上総利益額の伸長で増益となったほか、DS事業における免税売上高は第1四半期として過去最高を更新しています。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "367036ab4adc5cb7",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "宮城県の旅館完売、2026年11月3連休は57軒中55軒｜19軒は45日以上前、ADR×完売LTで読む再投資余地",
-      "url": "https://hotelbank.jp/investment/miyagi-ryokan-sellout-2026-11-three-day-weekend-adr-early-sellout-lt-reinvestment-akiu-matsushima-naruko",
-      "published_at": "2026-12-09T15:25:00+09:00",
-      "collected_at": "2026-12-09T16:16:36.173380+09:00",
-      "excerpt": "宮城県の旅館は2026年11月21日泊（3連休初日）に集計対象57軒中55軒で完売が観測され、19軒は宿泊日の45日以上前から完売していた。秋保・松島・遠刈田・鳴子の推定成約ADRと早期完売LTを重ね、30日以上前に埋まるのに単価2万円未満の17軒・383室という価格帯の空きと再投資の余地を読む。",
-      "summary": "宮城県の旅館は2026年11月21日泊（3連休初日）に集計対象57軒中55軒で完売が観測され、19軒は宿泊日の45日以上前から完売していた。秋保・松島・遠刈田・鳴子の推定成約ADRと早期完売LTを重ね、30日以上前に埋まるのに単価2万円未満の17軒・383室という価格帯の空きと再投資の余地を読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "遠刈田温泉",
-        "鳴子温泉",
-        "秋保温泉",
-        "松島",
-        "宮城県"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196798-auto.png"
-    },
-    {
-      "id": "2025e6a063f32cdd",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "長野県のホテル新規開業2026は98軒・1,016室｜100室超は4軒、白馬村は貸別荘13軒・佐久市に194室",
-      "url": "https://hotelbank.jp/supply-pipeline/nagano-new-hotel-openings-2026-98-properties-1016-rooms-hakuba-villas-saku-chino-adr",
-      "published_at": "2026-12-09T15:17:00+09:00",
-      "collected_at": "2026-12-09T16:16:36.173380+09:00",
-      "excerpt": "長野県で2026年に開業した宿泊施設は、メトロエンジンリサーチが把握する範囲で98軒・1,016室。軒数の58.2%は貸別荘・コテージ57軒で白馬村が13軒と最多、客室数の56.8%は100室超の4軒が占める。新規開業2軒315室と改称・改装2軒262室を分け、佐久市・白馬村・軽井沢町の1月・8月ADRとあわせて整理した。",
-      "summary": "長野県で2026年に開業した宿泊施設は、メトロエンジンリサーチが把握する範囲で98軒・1,016室。軒数の58.2%は貸別荘・コテージ57軒で白馬村が13軒と最多、客室数の56.8%は100室超の4軒が占める。新規開業2軒315室と改称・改装2軒262室を分け、佐久市・白馬村・軽井沢町の1月・8月ADRとあわせて整理した。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "メトロエンジン"
-      ],
-      "tags": [
-        "新規開業・供給",
-        "佐久市",
-        "茅野市",
-        "軽井沢町",
-        "ルートイン",
-        "白馬村"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-197078-4264a0adb9be.jpg"
-    },
-    {
-      "id": "de65ddc2bd0ec17e",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "外房・常陸の宿、大晦日は25日前で銚子99.2%・大洗98.6% — 元日泊は勝浦78.7%、6市町の途中経過",
-      "url": "https://hotelbank.jp/revenue-management/boso-hitachi-coast-new-years-eve-booking-curve-2026-27",
-      "published_at": "2026-12-09T15:10:00+09:00",
-      "collected_at": "2026-12-09T16:16:36.173380+09:00",
-      "excerpt": "12月6日時点の推定OCCで、大晦日泊は銚子市99.2%（13施設／488室）・大洗町98.6%（12施設／221室）。元日泊は勝浦市78.7%・日立市40.5%と段差が残る。外房・常陸沿岸5市町と東伊豆町の12/26〜1/3を日別に比べ、元日泊と12/26土曜の残室を埋める連泊・朝食付きプランを整理する。",
-      "summary": "12月6日時点の推定OCCで、大晦日泊は銚子市99.2%（13施設／488室）・大洗町98.6%（12施設／221室）。元日泊は勝浦市78.7%・日立市40.5%と段差が残る。外房・常陸沿岸5市町と東伊豆町の12/26〜1/3を日別に比べ、元日泊と12/26土曜の残室を埋める連泊・朝食付きプランを整理する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "revenue-management"
-      ],
-      "tags": [
-        "レベニューマネジメント",
-        "季節・イベント",
-        "初日の出",
-        "勝浦市",
-        "日立市",
-        "銚子市"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197811-auto.png"
-    },
-    {
-      "id": "eeb07c636649f84a",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "コンフォートホテル霧島国分が2027年3月26日開業 — 霧島の自然と神話を映す155室、予約受付中",
-      "url": "https://hotelbank.jp/new-hotels/comfort-hotel-kirishima-kokubu-155-rooms-2027-open",
-      "published_at": "2026-12-09T13:00:00+09:00",
-      "collected_at": "2026-12-09T16:16:36.173380+09:00",
-      "excerpt": "",
-      "summary": "「コンフォートホテル霧島国分が2027年3月26日開業 — 霧島の自然と神話を映す155室、予約受付中」に関する最新記事です。詳細は元記事リンクから確認できます。",
-      "summary_type": "excerpt",
-      "topics": [
-        "okinawa"
-      ],
-      "matched_keywords": [
-        "沖縄"
-      ],
-      "tags": [
-        "新規開業施設",
-        "新規ホテル情報",
-        "九州 / 沖縄"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/comfort-hotel-kirishima-kokubu-01-exterior-1.jpg"
-    },
-    {
-      "id": "ecb76211970c35e4",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "富山県のホテル新規開業2026は10軒159室｜コンテナ・トレーラー型が137室、魚津市ADRは前年比+10.1%",
-      "url": "https://hotelbank.jp/investment/toyama-new-hotel-openings-2026-10-properties-159-rooms-container-trailer-137-uozu-namerikawa-adr",
-      "published_at": "2026-12-09T12:27:00+09:00",
-      "collected_at": "2026-12-09T16:16:36.173380+09:00",
-      "excerpt": "富山県の2026年ホテル新規開業は掲載ベースで10軒159室、うち4軒137室がコンテナ・トレーラー型の新設。滑川2km圏は+42.6%、魚津は+8.3%。魚津市の10月ADRは8,278円で前年比+10.1%。客室増3シナリオと供給圧の感度を試算する。",
-      "summary": "富山県の2026年ホテル新規開業は掲載ベースで10軒159室、うち4軒137室がコンテナ・トレーラー型の新設。滑川2km圏は+42.6%、魚津は+8.3%。魚津市の10月ADRは8,278円で前年比+10.1%。客室増3シナリオと供給圧の感度を試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "トレーラーハウス",
-        "滑川市",
-        "高岡市",
-        "魚津市",
-        "HOTEL R9 The Yard"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-196805-cb42210fda80.jpg"
-    },
-    {
-      "id": "9eec02d8c2443a3b",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "新山口駅1km圏ホテル9軒1,084室、2025年に+194室｜新築100室の必要ADRは1.33万〜1.47万円",
-      "url": "https://hotelbank.jp/investment/shin-yamaguchi-station-1km-hotel-room-stock-1084-rooms-required-adr-2026",
-      "published_at": "2026-12-09T11:10:00+09:00",
-      "collected_at": "2026-12-09T16:16:36.173380+09:00",
-      "excerpt": "新山口駅1km圏のホテルは掲載9軒1,084室。2017〜2024年の890室から2025年に194室（+21.8%）が加わった。業務地型の商圏と山口市の推定成約ADR8,182円を踏まえ、新築100室の必要ADR1.33万〜1.47万円を3シナリオと感度分析で試算する。",
-      "summary": "新山口駅1km圏のホテルは掲載9軒1,084室。2017〜2024年の890室から2025年に194室（+21.8%）が加わった。業務地型の商圏と山口市の推定成約ADR8,182円を踏まえ、新築100室の必要ADR1.33万〜1.47万円を3シナリオと感度分析で試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "新山口駅",
-        "浸水想定",
-        "必要ADR",
-        "山口市",
-        "客室ストック"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196814-auto.png"
-    },
-    {
-      "id": "41477f3c9e969fa7",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "高槻駅のホテル投資｜1km圏の客室は9年で218→423室、新築100室の必要ADRは1.0万〜1.6万円",
-      "url": "https://hotelbank.jp/investment/takatsuki-station-1km-hotel-investment-218-to-423-rooms-required-adr-2026",
-      "published_at": "2026-12-09T10:11:00+09:00",
-      "collected_at": "2026-12-09T16:16:36.173380+09:00",
-      "excerpt": "高槻駅1km圏のホテル客室は9年で218室から423室へ倍増したが、就業者100人あたりでは1.37室にとどまる。高槻市10月の推定成約ADRは11,423円。地価・浸水想定・新快速の所要時間を確かめ、100室新築の必要ADRを4案で試算する。",
-      "summary": "高槻駅1km圏のホテル客室は9年で218室から423室へ倍増したが、就業者100人あたりでは1.37室にとどまる。高槻市10月の推定成約ADRは11,423円。地価・浸水想定・新快速の所要時間を確かめ、100室新築の必要ADRを4案で試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "高槻駅",
-        "高槻市",
-        "必要ADR",
-        "地価公示",
-        "客室ストック"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197018-auto.png"
     }
   ]
 }
