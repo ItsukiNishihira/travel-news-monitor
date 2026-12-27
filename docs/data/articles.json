@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-26T11:41:30.963014+09:00",
+    "updated_at": "2026-12-27T11:03:29.128148+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 14,
+    "new_articles_last_run": 10,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 1,
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-26T11:41:30.963014+09:00"
+        "checked_at": "2026-12-27T11:03:29.128148+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-26T11:41:30.963014+09:00"
+        "checked_at": "2026-12-27T11:03:29.128148+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,259 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-26T11:41:30.963014+09:00"
+        "checked_at": "2026-12-27T11:03:29.128148+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "e95a7e2b4737bafc",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "夜行新幹線は1人1.7万〜2万円、同じ夜の大阪ビジネスホテルは1室1.5万円｜年末年始の宿泊需要を読む",
+      "url": "https://hotelbank.jp/seasonal-events/overnight-shinkansen-lumiere-express-hotel-demand-2026-12-30",
+      "published_at": "2026-12-27T10:41:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "夜行新幹線は東京〜新大阪が1人1万7,000〜2万円。同じ12月30日に「のぞみ」で移動し大阪府のビジネスホテルに泊まる場合より、1人なら1万円以上、2人なら1人2,900〜5,900円小さい。減る前泊を3シナリオで試算し、早朝と夕方の宿の機会を示す。",
+      "summary": "夜行新幹線は東京〜新大阪が1人1万7,000〜2万円。同じ12月30日に「のぞみ」で移動し大阪府のビジネスホテルに泊まる場合より、1人なら1万円以上、2人なら1人2,900〜5,900円小さい。減る前泊を3シナリオで試算し、早朝と夕方の宿の機会を示す。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "季節・イベント",
+        "夜行新幹線",
+        "東海道ルミエールエクスプレス",
+        "デイユース",
+        "JR東海",
+        "年末年始"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201181-auto.png"
+    },
+    {
+      "id": "114e76496e5f6d60",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "宮城県・仙台の宿泊税は1人1泊300円｜6,000円未満は非課税、市内54%の宿に免税点未満のプラン",
+      "url": "https://hotelbank.jp/industry-trends/miyagi-sendai-lodging-tax-300yen-6000yen-threshold-adr-2026",
+      "published_at": "2026-12-27T10:03:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "宮城県の宿泊税は2026年1月13日開始で1人1泊300円、仙台市内も県100円＋市200円の計300円。素泊まり・税抜6,000円未満は非課税で、仙台市内では54.1%の宿の最安プランが線の下にある。令和7年度の税収実績と2〜10月の単価の動きを市区町村別に読み解く。",
+      "summary": "宮城県の宿泊税は2026年1月13日開始で1人1泊300円、仙台市内も県100円＋市200円の計300円。素泊まり・税抜6,000円未満は非課税で、仙台市内では54.1%の宿の最安プランが線の下にある。令和7年度の税収実績と2〜10月の単価の動きを市区町村別に読み解く。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "宿泊税収",
+        "価格設定",
+        "仙台市",
+        "松島町",
+        "免税点"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-199860-auto.png"
+    },
+    {
+      "id": "08287c0f6277aa08",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "愛知県ホテルの推定成約ADR、11月はシティ前年比−0.7%・ビジネス+2.1% — アジア競技大会後の値付け基準と1月の下げ止まりを読む",
+      "url": "https://hotelbank.jp/revenue-management/aichi-settled-adr-after-asian-games-2026-11",
+      "published_at": "2026-12-27T10:02:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "愛知県のシティ・ビジネスホテルの推定成約ADRを確定月同士で前年比較。アジア競技大会と重なった2026年9月は+53%台、11月はシティ−0.7%・ビジネス+2.1%へ戻った。大会後の値付け基準と閑散期1月の下げ止まりを、現時点推定とブッキングカーブから整理する。",
+      "summary": "愛知県のシティ・ビジネスホテルの推定成約ADRを確定月同士で前年比較。アジア競技大会と重なった2026年9月は+53%台、11月はシティ−0.7%・ビジネス+2.1%へ戻った。大会後の値付け基準と閑散期1月の下げ止まりを、現時点推定とブッキングカーブから整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "季節・イベント",
+        "アジア競技大会",
+        "推定成約ADR",
+        "シティホテル",
+        "推定OCC"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200949-auto.png"
+    },
+    {
+      "id": "b3aac8b8cd9fadab",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "指宿のホテル単価は推定ADR1.2万円・鹿児島県の1.7倍｜2026年11月、市内22軒の月別推移と5km圏1,503室",
+      "url": "https://hotelbank.jp/area-analysis/ibusuki-hotel-adr-settled-2026-11-monthly-trend-kagoshima-cities-5km-room-stock",
+      "published_at": "2026-12-27T10:00:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "指宿市のホテル・旅館の単価は2026年11月の推定成約ADRで約12,000円（N=22軒）、鹿児島県全体の1.7倍。直近12か月平均は約13,900円で霧島市と並ぶ水準にある。月別の山谷、県内9市町との位置関係、指宿駅5km圏24軒・1,503室の業態構成を投資家・運営者向けに整理する。",
+      "summary": "指宿市のホテル・旅館の単価は2026年11月の推定成約ADRで約12,000円（N=22軒）、鹿児島県全体の1.7倍。直近12か月平均は約13,900円で霧島市と並ぶ水準にある。月別の山谷、県内9市町との位置関係、指宿駅5km圏24軒・1,503室の業態構成を投資家・運営者向けに整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "指宿",
+        "指宿温泉",
+        "鹿児島県",
+        "客室ストック",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200138-auto.png"
+    },
+    {
+      "id": "d6b2aad5ca70458c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "J-REITのホテル取得利回りは中央値5.6%、10年債との差2.8pt｜政策金利1.5%下の感応度【2026年】",
+      "url": "https://hotelbank.jp/investment/jreit-hotel-acquisition-noi-yield-jgb-spread-policy-rate-sensitivity-2026",
+      "published_at": "2026-12-27T10:00:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "J-REIT等19法人のホテル取得90物件の鑑定NOI利回りは中央値5.6%。10年国債との差は2025年末までの公表分4.2pt、2026年分2.8pt。政策金利1.5%の2026年12月時点で、還元利回り+0.25〜0.5ptの価格とRevPARへの影響を業態別に試算する。",
+      "summary": "J-REIT等19法人のホテル取得90物件の鑑定NOI利回りは中央値5.6%。10年国債との差は2025年末までの公表分4.2pt、2026年分2.8pt。政策金利1.5%の2026年12月時点で、還元利回り+0.25〜0.5ptの価格とRevPARへの影響を業態別に試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "10年国債",
+        "還元利回り",
+        "ホテル取得",
+        "政策金利",
+        "RevPAR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200294-auto.png"
+    },
+    {
+      "id": "2a238edabfc00b97",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "有馬ビューホテルうららは今「有馬きらり」｜1月は1室2名5.4万円",
+      "url": "https://hotelbank.jp/lifestyle/arima-view-hotel-urara-now-arima-kirari",
+      "published_at": "2026-12-27T05:59:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "有馬ビューホテルうららは2019年4月1日に「有馬きらり」へ改称してリニューアル開業し、今も営業中。2027年1月の料金目安は1室2名で1泊54,300円（税込・OTA掲載価格の中央値、2026年12月26日時点。期間限定の約10%割引後）、月〜木曜泊は47,100円。金泉・銀泉の大浴場、太閤の湯、駅からの無料送迎もまとめた。",
+      "summary": "有馬ビューホテルうららは2019年4月1日に「有馬きらり」へ改称してリニューアル開業し、今も営業中。2027年1月の料金目安は1室2名で1泊54,300円（税込・OTA掲載価格の中央値、2026年12月26日時点。期間限定の約10%割引後）、月〜木曜泊は47,100円。金泉・銀泉の大浴場、太閤の湯、駅からの無料送迎もまとめた。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "OTA"
+      ],
+      "tags": [
+        "ライフスタイル",
+        "ホテル料金",
+        "太閤の湯",
+        "有馬きらり",
+        "有馬ビューホテルうらら",
+        "金泉・銀泉"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201067-126b436a835f.jpg"
+    },
+    {
+      "id": "b1c2bf5c4a687059",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "HOTEL NID福岡の料金は1室2名4.7万円前後｜1月の目安と春吉への行き方",
+      "url": "https://hotelbank.jp/lifestyle/hotel-nid-fukuoka-price-access",
+      "published_at": "2026-12-27T04:00:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "福岡・春吉のHOTEL NID（ホテルニド）は、2027年1月の掲載価格で1室2名・1泊46,900円前後が目安。2月は43,400円、3月は40,800円。天神南駅から徒歩約7分の場所、36㎡以上の客室3タイプ、朝7時半から開く1階のNID CAFE、公式サイトの開業記念プランまで整理しました。",
+      "summary": "福岡・春吉のHOTEL NID（ホテルニド）は、2027年1月の掲載価格で1室2名・1泊46,900円前後が目安。2月は43,400円、3月は40,800円。天神南駅から徒歩約7分の場所、36㎡以上の客室3タイプ、朝7時半から開く1階のNID CAFE、公式サイトの開業記念プランまで整理しました。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "HOTEL NID",
+        "NID CAFE",
+        "ホテル料金",
+        "天神南駅",
+        "福岡ホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201032-cbc16e807895.jpg"
+    },
+    {
+      "id": "42f96f7009f0d744",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "土肥温泉の旅館取得・リブランド2軒103室｜2km圏495室の2割、改装費の回収単価を試算【2026】",
+      "url": "https://hotelbank.jp/investment/toi-onsen-ryokan-acquisition-rebrand-2026-103-rooms-renovation-payback-adr",
+      "published_at": "2026-12-26T21:00:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "土肥温泉では2026年に旅館の取得・リブランドで2軒103室が再開業し、半径2km圏の稼働16軒495室の20.8%を占める。伊豆市の推定成約ADRは直近12か月平均で約21,400円。1室600万円の改装を10年で回収する必要ADRは約9,100〜18,300円と試算した。",
+      "summary": "土肥温泉では2026年に旅館の取得・リブランドで2軒103室が再開業し、半径2km圏の稼働16軒495室の20.8%を占める。伊豆市の推定成約ADRは直近12か月平均で約21,400円。1室600万円の改装を10年で回収する必要ADRは約9,100〜18,300円と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "リロバケーションズ",
+        "伊豆市",
+        "土肥温泉",
+        "西伊豆",
+        "旅館再生"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-199715-d37b3d43b2f4.jpg"
+    },
+    {
+      "id": "901fc5bc73a101c1",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "広島ビジネスホテルの曜日別稼働、11月は木曜97.5%・日曜87.2% — 祝日の夜が月の底、三連休中日の日曜は96.3%",
+      "url": "https://hotelbank.jp/revenue-management/hiroshima-business-hotel-weekday-occ-2026-11",
+      "published_at": "2026-12-26T20:57:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "広島県ビジネスホテルの2026年11月の推定OCCは木曜97.5%、日曜87.2%。三連休中日の日曜は96.3%に上がり、祝日の夜は81.0〜82.5%に沈んだ。13都道府県比較とブッキングカーブから、1月の成人の日連休の着地を3シナリオで試算する。",
+      "summary": "広島県ビジネスホテルの2026年11月の推定OCCは木曜97.5%、日曜87.2%。三連休中日の日曜は96.3%に上がり、祝日の夜は81.0〜82.5%に沈んだ。13都道府県比較とブッキングカーブから、1月の成人の日連休の着地を3シナリオで試算する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "成人の日",
+        "三連休",
+        "曜日別稼働",
+        "広島県",
+        "推定OCC"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200859-auto.png"
+    },
+    {
+      "id": "54c63eaeead67ba8",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "日銀短観12月、宿泊・飲食サービスの業況DIは大企業+33（−5pt）— 中小は+24、先行きと年末年始の予約進捗",
+      "url": "https://hotelbank.jp/trends/boj-tankan-dec-2026-accommodation-food-service-di-year-end-booking",
+      "published_at": "2026-12-26T20:53:00+09:00",
+      "collected_at": "2026-12-27T11:03:29.128148+09:00",
+      "excerpt": "日銀短観2026年12月調査で宿泊・飲食サービスの業況判断DIは大企業+33（9月比−5）、中堅+34、中小+24。先行きは3規模とも低下。11月の推定成約ADR・推定OCC（東京95.1%）と年末年始の予約進捗を並べ、景況感と予約の動きが重なる点・重ならない点を整理する。",
+      "summary": "日銀短観2026年12月調査で宿泊・飲食サービスの業況判断DIは大企業+33（9月比−5）、中堅+34、中小+24。先行きは3規模とも低下。11月の推定成約ADR・推定OCC（東京95.1%）と年末年始の予約進捗を並べ、景況感と予約の動きが重なる点・重ならない点を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "宿泊市場動向",
+        "日銀短観",
+        "業況判断DI",
+        "宿泊・飲食サービス",
+        "販売価格判断DI",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200122-auto.png"
+    },
     {
       "id": "3baf30385dbbb05d",
       "source_id": "hotelbank",
@@ -6540,236 +6788,6 @@
         "福岡"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197241-auto.png"
-    },
-    {
-      "id": "1fa4de27f7eb964d",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "北海道ビジネスホテル、金曜の推定OCCは木曜より4.4pt低い — 2026年10月の曜日別とブッキングカーブで読む「週の継ぎ目」",
-      "url": "https://hotelbank.jp/revenue-management/hokkaido-business-hotel-friday-occ-dip-2026-10",
-      "published_at": "2026-12-10T15:07:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "北海道のビジネスホテル（N=217〜233施設）の2026年10月の推定OCCを曜日別に集計。金曜は88.4%と木曜を4.4pt、土曜を3.2pt下回った。45日前には木曜より先行する金曜が21日前に逆転される過程をブッキングカーブで読み解き、運営者向けのアクションプランを示す。",
-      "summary": "北海道のビジネスホテル（N=217〜233施設）の2026年10月の推定OCCを曜日別に集計。金曜は88.4%と木曜を4.4pt、土曜を3.2pt下回った。45日前には木曜より先行する金曜が21日前に逆転される過程をブッキングカーブで読み解き、運営者向けのアクションプランを示す。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "ブッキングカーブ",
-        "revenue-management"
-      ],
-      "tags": [
-        "エリア・施設分析",
-        "レベニューマネジメント",
-        "金曜",
-        "完売施設率",
-        "曜日別稼働",
-        "推定OCC"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198016-auto.png"
-    },
-    {
-      "id": "c06a7adfa03e2ff3",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "全国高校駅伝2026は12/20京都、前夜12/19の宿は16日前80.3% — 下京区・中京区の在庫と12月ADR",
-      "url": "https://hotelbank.jp/seasonal-events/national-high-school-ekiden-2026-kyoto-race-eve-dec19-booking-pace-shimogyo-nakagyo-ukyo",
-      "published_at": "2026-12-10T15:07:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "全国高校駅伝2026は12月20日（日）に京都・たけびしスタジアム京都発着で開催。前夜12/19泊の京都府は16日前で稼働率（推定）80.3%と前週土曜を3.4pt下回る。会場5km圏の稼働客室40,922室、下京区・中京区の進捗、前年12月の推定成約ADRと前夜の掲載価格から、団体・連泊の受け方を整理する。",
-      "summary": "全国高校駅伝2026は12月20日（日）に京都・たけびしスタジアム京都発着で開催。前夜12/19泊の京都府は16日前で稼働率（推定）80.3%と前週土曜を3.4pt下回る。会場5km圏の稼働客室40,922室、下京区・中京区の進捗、前年12月の推定成約ADRと前夜の掲載価格から、団体・連泊の受け方を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "季節・イベント",
-        "たけびしスタジアム京都",
-        "全国高校駅伝",
-        "右京区",
-        "中京区",
-        "下京区"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197354-auto.png"
-    },
-    {
-      "id": "688e2f0283806b5e",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "熱海パールスターホテル1室2億円、温泉REIT資産の約5倍 — 取得178億円の価格構造",
-      "url": "https://hotelbank.jp/investment/atami-pearl-star-hotel-reit-acquisition-17-8bn-price-per-room-onsen-2026",
-      "published_at": "2026-12-10T12:07:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "ユナイテッド・アーバン投資法人が取得する熱海パールスターホテルは178億円・1室約2.05億円で、温泉地のREIT保有30物件の中央値の約5倍。鑑定評価額を10.1%下回りNCF利回り約5.3%で取得した構造を、熱海市ADR前年比+7.0%・地価・客室ストックとあわせて読み解く。",
-      "summary": "ユナイテッド・アーバン投資法人が取得する熱海パールスターホテルは178億円・1室約2.05億円で、温泉地のREIT保有30物件の中央値の約5倍。鑑定評価額を10.1%下回りNCF利回り約5.3%で取得した構造を、熱海市ADR前年比+7.0%・地価・客室ストックとあわせて読み解く。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "熱海パールスターホテル",
-        "ユナイテッド・アーバン投資法人",
-        "還元利回り",
-        "大江戸温泉物語",
-        "温泉リゾート"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-197005-d157187a90b9.jpg"
-    },
-    {
-      "id": "ad9f89e6085b21a8",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "名駅四丁目に117室の新ホテル、2028年5月竣工へ｜1km圏1.6万室の供給と必要ADRを検証",
-      "url": "https://hotelbank.jp/investment/meieki-4chome-hotel-117-rooms-2028-supply-pipeline-required-adr",
-      "published_at": "2026-12-10T11:21:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "名鉄都市開発が名古屋市中村区名駅四丁目で着工した117室（予定）のホテル計画は、2028年5月末竣工予定で名鉄インが運営する。計画地付近1km圏の稼働客室は84軒16,273室で2022年以降横ばい、中村区の推定成約ADRは1〜8月に前年比+7.9%。地価・容積率・必要ADRまで検証する。",
-      "summary": "名鉄都市開発が名古屋市中村区名駅四丁目で着工した117室（予定）のホテル計画は、2028年5月末竣工予定で名鉄インが運営する。計画地付近1km圏の稼働客室は84軒16,273室で2022年以降横ばい、中村区の推定成約ADRは1〜8月に前年比+7.9%。地価・容積率・必要ADRまで検証する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "名鉄都市開発",
-        "中村区",
-        "必要ADR",
-        "アジア競技大会",
-        "名駅"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197001-auto.png"
-    },
-    {
-      "id": "02a2d77da28d1004",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "全国高校駅伝2026、京都のホテルは前夜12/19が16日前80.3% — 前週土曜より3.4pt低く右京区は72.9%",
-      "url": "https://hotelbank.jp/seasonal-events/national-high-school-ekiden-2026-kyoto-eve-booking-curve-dec19-vs-dec12",
-      "published_at": "2026-12-10T10:27:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "全国高校駅伝2026（12月20日・京都）の前夜、12月19日（土）の京都府のホテル稼働率（推定）は16日前で80.3%と、前週土曜の83.7%を3.4pt下回った。発着点の右京区は11日前72.9%。業態別・区別のブッキングカーブと、直前期の在庫・単価の置き方を運営者向けに整理する。",
-      "summary": "全国高校駅伝2026（12月20日・京都）の前夜、12月19日（土）の京都府のホテル稼働率（推定）は16日前で80.3%と、前週土曜の83.7%を3.4pt下回った。発着点の右京区は11日前72.9%。業態別・区別のブッキングカーブと、直前期の在庫・単価の置き方を運営者向けに整理する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "ブッキングカーブ"
-      ],
-      "tags": [
-        "季節・イベント",
-        "全国高校駅伝",
-        "右京区",
-        "スポーツイベント",
-        "団体需要",
-        "直前予約"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198198-auto.png"
-    },
-    {
-      "id": "cd55aed54ff17e48",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "弘前駅のホテル客室数は1km圏1,256室・9年で−5.9%｜投資の必要ADRは新築1.15万円〜、市の4月1.19万円",
-      "url": "https://hotelbank.jp/investment/hirosaki-station-1km-hotel-rooms-1256-investment-required-adr-seasonal-sakura-neputa-2026",
-      "published_at": "2026-12-10T10:07:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "弘前駅から半径1km圏のホテル客室数は17軒・1,256室で、9年で79室（−5.9%）減った。弘前市の推定成約ADRは4月11,858円・3月6,034円と約2倍の開きがある。新築100室の必要ADRは1.15万〜1.35万円、既存再生は1室1,330万円までが目安となる条件を月別に検証する。",
-      "summary": "弘前駅から半径1km圏のホテル客室数は17軒・1,256室で、9年で79室（−5.9%）減った。弘前市の推定成約ADRは4月11,858円・3月6,034円と約2倍の開きがある。新築100室の必要ADRは1.15万〜1.35万円、既存再生は1室1,330万円までが目安となる条件を月別に検証する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "弘前",
-        "弘前さくらまつり",
-        "弘前駅",
-        "浸水想定区域",
-        "必要ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197323-auto.png"
-    },
-    {
-      "id": "f066960b8507f6b2",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "BRACKETS京都四条282室の必要ADRは約1.5万〜1.7万円｜1km圏客室は9年で1.8倍",
-      "url": "https://hotelbank.jp/investment/brackets-kyoto-shijo-282-rooms-rebrand-required-adr-1km-supply-2027",
-      "published_at": "2026-12-10T10:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "2027年2月1日にリブランド開業するBRACKETS edited by Kyoto Shijo（282室）。改装費を1室300万〜900万円と置くと必要ADRは約15,000〜17,300円。計画地から半径1km圏の客室は2017年末8,455室から約1.8倍、下京区のADRは2月10,932円が年間の谷にあたる。",
-      "summary": "2027年2月1日にリブランド開業するBRACKETS edited by Kyoto Shijo（282室）。改装費を1室300万〜900万円と置くと必要ADRは約15,000〜17,300円。計画地から半径1km圏の客室は2017年末8,455室から約1.8倍、下京区のADRは2月10,932円が年間の谷にあたる。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "BRACKETS",
-        "ソラーレホテルズ",
-        "四条烏丸",
-        "下京区",
-        "必要ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-196961-a11f7f96177b.jpg"
-    },
-    {
-      "id": "80e2649009ee50d7",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "京都市、AIアバターによる多言語観光案内サービスのテスト運用を開始、代替スポットの提案や観光マナー啓発も",
-      "url": "https://www.travelvoice.jp/20261210-160988",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "京都市および京都市観光協会は、AIを活用したアバターによる多言語観光案内サービス「Ask Kyoto」のテスト運用を開始。代替スポットの提案や観光マナー啓発なども提供。",
-      "summary": "京都市および京都市観光協会は、AIを活用したアバターによる多言語観光案内サービス「Ask Kyoto」のテスト運用を開始。代替スポットの提案や観光マナー啓発なども提供。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "AI"
-      ],
-      "tags": [
-        "AI",
-        "京都",
-        "訪日インバウンド"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "9dd1ec1db3f89e00",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "奈良県の2025年外国人延べ宿泊者数、前年比4割増に世界遺産「飛鳥・藤原の宮都」登録で周遊観光に期待",
-      "url": "https://honichi.com/news/2026/12/10/nara-asuka",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "2025年、奈良県の延べ宿泊者数は360万5,000人となり、過去最高を記録しました。そのうち外国人延べ宿泊者数は70万6,000人で、前年比38.7％増と大きく伸長しています。奈良県は、大阪府や京都府といった他の関西地方の府県と比べて外国人宿泊者数が少ないことが課題となっていますが、着実な伸びを見せています。また2026年7月に「飛鳥・藤原の宮都」が世界文化遺産に登録されたことで、飛鳥エリアへの注目も高まっています。本記事では、奈良県のインバウンド動向と今後の観光戦略、世界遺...",
-      "summary": "2025年、奈良県の延べ宿泊者数は360万5,000人となり、過去最高を記録しました。そのうち外国人延べ宿泊者数は70万6,000人で、前年比38.7％増と大きく伸長しています。奈良県は、大阪府や京都府といった他の関西地方の府県と比べて外国人宿泊者数が少ないことが課題となっていますが、着実な伸びを見せています。また2026年7月に「飛鳥・藤原の宮都」が世界文化遺産に登録されたことで、飛鳥エリアへの注目も高まっています。本記事では、奈良県のインバウンド動向と今後の観光戦略、世界遺...",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "e05f9666ba74a173",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "ウーバー、日本国内のインバウンド利用動向を初公表、訪日客の利用割合は富士河口湖町、伸びは長野県小谷村が首位、人気スポット1位は清水寺",
-      "url": "https://www.travelvoice.jp/20261210-160989",
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "ウーバーが国内移動・旅行トレンドを初公表。訪日客の利用割合は富士河口湖町、前年からの伸びは小谷村が首位。人気観光スポットは清水寺が1位で、トップ10の半数を京都が占めた。国・地域別の利用動向や、白馬村などとの交通課題への取り組みも紹介。",
-      "summary": "ウーバーが国内移動・旅行トレンドを初公表。訪日客の利用割合は富士河口湖町、前年からの伸びは小谷村が首位。人気観光スポットは清水寺が1位で、トップ10の半数を京都が占めた。国・地域別の利用動向や、白馬村などとの交通課題への取り組みも紹介。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "シェアリング"
-      ],
-      "image_url": ""
     }
   ]
 }
