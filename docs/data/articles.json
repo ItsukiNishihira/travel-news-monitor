@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-27T11:03:29.128148+09:00",
+    "updated_at": "2026-12-28T11:28:54.809599+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 10,
+    "new_articles_last_run": 13,
     "ai_summaries_last_run": 0,
     "topic_counts": {
-      "miyako_ishigaki": 1,
+      "miyako_ishigaki": 0,
       "okinawa": 7,
-      "dx": 67
+      "dx": 69
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-27T11:03:29.128148+09:00"
+        "checked_at": "2026-12-28T11:28:54.809599+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-27T11:03:29.128148+09:00"
+        "checked_at": "2026-12-28T11:28:54.809599+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,311 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-27T11:03:29.128148+09:00"
+        "checked_at": "2026-12-28T11:28:54.809599+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "76c60ec91b744414",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ビジネスホテルの稼働率は11月中央値89.5%｜東京95.4%・47都道府県の推定OCCと観光庁統計80.0%",
+      "url": "https://hotelbank.jp/trends/business-hotel-occupancy-rate-november-2026-47-prefectures",
+      "published_at": "2026-12-28T11:20:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "ビジネスホテルの稼働率は2026年11月の推定OCCで47都道府県の中央値89.5%、東京都95.4%。観光庁統計は10月80.0%・9月77.4%で、9月で月をそろえた差の中央値は10.6pt。差を定義・母集団・調査方法に分け、推定成約ADRとの4象限で県別の伸びしろを示す。",
+      "summary": "ビジネスホテルの稼働率は2026年11月の推定OCCで47都道府県の中央値89.5%、東京都95.4%。観光庁統計は10月80.0%・9月77.4%で、9月で月をそろえた差の中央値は10.6pt。差を定義・母集団・調査方法に分け、推定成約ADRとの4象限で県別の伸びしろを示す。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "宿泊市場動向",
+        "2026年11月",
+        "都道府県別",
+        "推定成約ADR",
+        "宿泊旅行統計調査",
+        "推定OCC"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200060-auto.png"
+    },
+    {
+      "id": "0c13d635cbcc9b2e",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "箱根駅伝2027直前、箱根町の1月3日泊は8日前で79.2% — 往路の夜92.8%との13.6pt差と残り1週間の売り方",
+      "url": "https://hotelbank.jp/revenue-management/hakone-ekiden-2027-final-week-jan3-jan4-booking",
+      "published_at": "2026-12-28T10:40:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "箱根駅伝2027の復路当日、箱根町の1月3日泊は8日前で推定OCC79.2%（N=170施設）、往路の夜とは13.6pt差。温泉地20市町との比較と日曜泊14回の実績から、前日の着地を中位85.7%と試算し、延泊と直前販売の打ち手を整理する。",
+      "summary": "箱根駅伝2027の復路当日、箱根町の1月3日泊は8日前で推定OCC79.2%（N=170施設）、往路の夜とは13.6pt差。温泉地20市町との比較と日曜泊14回の実績から、前日の着地を中位85.7%と試算し、延泊と直前販売の打ち手を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "季節・イベント",
+        "箱根駅伝",
+        "年末年始",
+        "イベント需要",
+        "推定OCC"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201384-auto.png"
+    },
+    {
+      "id": "f894b014124932c0",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "熊本のホテル稼働率は2026年11月89.2%｜OTA掲載在庫ベースの日別・曜日別と阿蘇の読み方",
+      "url": "https://hotelbank.jp/trends/kumamoto-hotel-occupancy-2026-11-ota-stock-basis-aso",
+      "published_at": "2026-12-28T10:08:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "熊本県のホテル稼働率はOTA掲載在庫ベースの推定で2026年11月平均89.2%（日別75.9〜99.3%、対象320〜356施設）。観光庁の56.0%（9月）と水準が違う理由を定義から整理し、曜日差、阿蘇市92.8%と南阿蘇村82.1%、自館のペース比較への使い方を運営者向けにまとめる。",
+      "summary": "熊本県のホテル稼働率はOTA掲載在庫ベースの推定で2026年11月平均89.2%（日別75.9〜99.3%、対象320〜356施設）。観光庁の56.0%（9月）と水準が違う理由を定義から整理し、曜日差、阿蘇市92.8%と南阿蘇村82.1%、自館のペース比較への使い方を運営者向けにまとめる。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "OTA"
+      ],
+      "tags": [
+        "宿泊市場動向",
+        "南阿蘇村",
+        "阿蘇",
+        "熊本県",
+        "推定成約ADR",
+        "客室稼働率"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200325-auto-2.png"
+    },
+    {
+      "id": "9bcb6106a370861c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "GREEN×EXPO 2027のホテル、会場5km圏は稼働783室 — 横浜駅1km圏3,373室との差と4月の単価",
+      "url": "https://hotelbank.jp/seasonal-events/green-expo-2027-hotel-rooms-venue-5km-783-yokohama-station-1km-april-adr",
+      "published_at": "2026-12-28T10:05:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "GREEN×EXPO 2027（2027年3月19日開幕）の会場中心から半径5km圏で稼働中のホテルは6軒・783室、3km圏は1軒・66室。直行バス予定の横浜駅・新横浜駅1km圏は計6,643室。町田市の2027年4月の推定ADRは約1.0万円、横浜市西区は約2.2万円と、調査時点の水準を確定値と分けて整理する。",
+      "summary": "GREEN×EXPO 2027（2027年3月19日開幕）の会場中心から半径5km圏で稼働中のホテルは6軒・783室、3km圏は1軒・66室。直行バス予定の横浜駅・新横浜駅1km圏は計6,643室。町田市の2027年4月の推定ADRは約1.0万円、横浜市西区は約2.2万円と、調査時点の水準を確定値と分けて整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "季節・イベント",
+        "国際園芸博覧会",
+        "新横浜",
+        "ホテル客室数",
+        "町田",
+        "GREEN×EXPO 2027"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200472-auto.png"
+    },
+    {
+      "id": "e3f2171fa0b9bac5",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "奈良県ビジネスホテルの確定11月、推定成約ADRは14,019円で前年比+26.6% — 冬の下限レートは2月の7,345円・+3.3%を起点に決める",
+      "url": "https://hotelbank.jp/revenue-management/nara-business-hotel-november-adr-yoy-winter-floor-rate",
+      "published_at": "2026-12-28T10:02:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "奈良県ビジネスホテルの2026年11月の推定成約ADRは14,019円で前年同月比+26.6%。一方、冬の2月は7,345円・+3.3%と横ばい圏にある。施設別の分布、隣接4府県との比較、1月のブッキングカーブから、冬の下限レートの置き方を整理する。",
+      "summary": "奈良県ビジネスホテルの2026年11月の推定成約ADRは14,019円で前年同月比+26.6%。一方、冬の2月は7,345円・+3.3%と横ばい圏にある。施設別の分布、隣接4府県との比較、1月のブッキングカーブから、冬の下限レートの置き方を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "季節・イベント",
+        "若草山焼き",
+        "下限レート",
+        "奈良県",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201172-auto.png"
+    },
+    {
+      "id": "469ac8ca4b841f8e",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "旧岐阜県庁舎のホテル化は約50室・約50億円、2029年10月開業目標 — 岐阜市11月推定成約9,569円との距離",
+      "url": "https://hotelbank.jp/investment/former-gifu-prefectural-office-hotel-conversion-50-rooms-5-billion-yen-2029-required-adr",
+      "published_at": "2026-12-28T10:00:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "旧岐阜県庁舎（岐阜市司町）のホテル化は約50室・投資約50億円、2029年10月開業目標。土地は無償貸付、建物は無償譲渡。ホテル配分30〜70%の必要ADRは約1.9万〜4.4万円（編集部試算）で、岐阜市の2026年11月の推定成約ADR9,569円の2.0〜4.6倍。半径2km圏は30軒2,573室。",
+      "summary": "旧岐阜県庁舎（岐阜市司町）のホテル化は約50室・投資約50億円、2029年10月開業目標。土地は無償貸付、建物は無償譲渡。ホテル配分30〜70%の必要ADRは約1.9万〜4.4万円（編集部試算）で、岐阜市の2026年11月の推定成約ADR9,569円の2.0〜4.6倍。半径2km圏は30軒2,573室。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "旧岐阜県庁舎",
+        "歴史的建築物",
+        "必要ADR",
+        "岐阜県",
+        "岐阜市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200005-b4d53d3e4f2e.jpg"
+    },
+    {
+      "id": "fb2e8ff2e14b27d6",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "【取材】六本木に「BASE LAYER HOTEL ROPPONGI」開業、アートが彩る宿泊体験",
+      "url": "https://hotelbank.jp/new-hotels/tokyo-base-layer-hotel-roppongi-2612open",
+      "published_at": "2026-12-28T09:05:40+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "霞ヶ関キャピタルグループのFHG hotels株式会社は、株式会社GREENINGとともに、2026年12月28日、東京都港区六本木に「BASE LAYER HOTEL ROPPONGI（ベースレイヤーホテル六本木）」を開業する。街のカルチャーと宿泊体験をつなぐ「カルチャービジネスホテル」を掲げる同ブランドにとって、初の東京進出となる。東京メトロ日比谷線・六本木駅から徒歩2分の立地に、全6タイプ […]",
+      "summary": "霞ヶ関キャピタルグループのFHG hotels株式会社は、株式会社GREENINGとともに、2026年12月28日、東京都港区六本木に「BASE LAYER HOTEL ROPPONGI（ベースレイヤーホテル六本木）」を開業する。街のカルチャーと宿泊体験をつなぐ「カルチャービジネスホテル」を掲げる同ブランドにとって、初の東京進出となる。東京メトロ日比谷線・六本木駅から徒歩2分の立地に、全6タイプ […]",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "取材",
+        "新規ホテル情報",
+        "関東"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/fas夜.jpg"
+    },
+    {
+      "id": "ad93cc1980f9017e",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "AIがおすすめする関東近郊の温泉旅館は？ほか：インバウンド対策に役立つマーケティング資料まとめ（12月後半公開分）",
+      "url": "https://honichi.com/news/2026/12/28/whitepapermatome_20261228",
+      "published_at": "2026-12-28T09:00:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "訪日ラボでは、インバウンドマーケティングに役立つ資料を公開しています。この記事では、【2026年12月後半】に公開したおすすめ資料をご紹介します。ぜひ、日々の業務にお役立てください。 ※訪日ラボ会員にご登録いただくと、レポートの全容を無料にてご覧いただけます。",
+      "summary": "訪日ラボでは、インバウンドマーケティングに役立つ資料を公開しています。この記事では、【2026年12月後半】に公開したおすすめ資料をご紹介します。ぜひ、日々の業務にお役立てください。 ※訪日ラボ会員にご登録いただくと、レポートの全容を無料にてご覧いただけます。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "AI"
+      ],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "f4d3ed03ae0dbe22",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "民泊の夜間・休日コールセンターを設置2027年に向けた地方誘客にも言及【観光庁長官会見】 / 中国市場の動向をファーウェイジャパンに聞くほか：インバウンド情報まとめ【2026年12月後編】",
+      "url": "https://honichi.com/news/2026/12/28/202612_inbound-2",
+      "published_at": "2026-12-28T08:00:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "訪日ラボを運営する株式会社movでは、観光業界やインバウンドの動向をまとめたレポート【インバウンド情報まとめ】を毎月発行しています。この記事では、主に12月後半のインバウンド最新ニュースを厳選してお届けします。最新情報の把握やマーケティングのヒントに、本レポートをぜひご活用ください。レポートをくわしく見る（無料） ※本レポートの内容は、原則当時の情報です。最新情報とは異なる場合もございますので、ご了承ください。",
+      "summary": "訪日ラボを運営する株式会社movでは、観光業界やインバウンドの動向をまとめたレポート【インバウンド情報まとめ】を毎月発行しています。この記事では、主に12月後半のインバウンド最新ニュースを厳選してお届けします。最新情報の把握やマーケティングのヒントに、本レポートをぜひご活用ください。レポートをくわしく見る（無料） ※本レポートの内容は、原則当時の情報です。最新情報とは異なる場合もございますので、ご了承ください。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "c7cc0cae683f33c0",
+      "source_id": "honichi",
+      "source_name": "訪日ラボ",
+      "title": "大阪インバウンド、11月は146.5万人で2か月連続プラス中国減・韓国や台湾など増【大阪観光局】",
+      "url": "https://honichi.com/news/2026/12/28/osaka-inbound202611",
+      "published_at": "2026-12-28T07:00:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "公益財団法人大阪観光局は12月18日、2026年11月および1～11月累計における大阪府のインバウンド訪問者数（推計）を発表しました。11月に大阪府を訪れた訪日客数は146.5万人（前年同月比3.0％増）と推計され、2か月連続で前年を上回りました。一方、1～11月累計では1,476.4万人（前年同期比8.8％減）と前年を下回っています。",
+      "summary": "公益財団法人大阪観光局は12月18日、2026年11月および1～11月累計における大阪府のインバウンド訪問者数（推計）を発表しました。11月に大阪府を訪れた訪日客数は146.5万人（前年同月比3.0％増）と推計され、2か月連続で前年を上回りました。一方、1～11月累計では1,476.4万人（前年同期比8.8％減）と前年を下回っています。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [],
+      "image_url": ""
+    },
+    {
+      "id": "302e4af09af95cf9",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "鳥羽の宿は1月2名1室28,600円が目安｜土曜と平日の差・場所の選び方",
+      "url": "https://hotelbank.jp/lifestyle/toba-hotel-price-guide-january-2027",
+      "published_at": "2026-12-28T05:59:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "鳥羽市の宿は2027年1月（5〜31日）の2名1室・1泊の掲載価格で中央値28,600円、土曜泊は35,200円（N=95軒、2026年12月27日時点）。月別・曜日別の目安、旅館とリゾートホテルの違い、鳥羽駅周辺・海沿い・離島の選び方、安い日と高い日、1人1泊200円の宿泊税までまとめた。",
+      "summary": "鳥羽市の宿は2027年1月（5〜31日）の2名1室・1泊の掲載価格で中央値28,600円、土曜泊は35,200円（N=95軒、2026年12月27日時点）。月別・曜日別の目安、旅館とリゾートホテルの違い、鳥羽駅周辺・海沿い・離島の選び方、安い日と高い日、1人1泊200円の宿泊税までまとめた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "相差",
+        "答志島",
+        "鳥羽市",
+        "鳥羽",
+        "宿泊料金"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201290-2be6be1c88ce.jpg"
+    },
+    {
+      "id": "40249569bec44689",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "亀の井ホテル草津リゾート、1月は1室2名2.8万円｜土曜5.3万円・温泉と行き方",
+      "url": "https://hotelbank.jp/lifestyle/kamenoi-hotel-kusatsu-resort-price-onsen-access-2027",
+      "published_at": "2026-12-28T04:00:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "亀の井ホテル草津リゾートの料金は、2027年1月の1室2名・1泊で28,200円が目安（掲載価格の中央値・税込）。日〜木曜泊27,500円、土曜泊52,700円。2〜4月の料金、2025年12月のリニューアル、万代鉱源泉の大浴場、草津温泉バスターミナルからの行き方をまとめた。",
+      "summary": "亀の井ホテル草津リゾートの料金は、2027年1月の1室2名・1泊で28,200円が目安（掲載価格の中央値・税込）。日〜木曜泊27,500円、土曜泊52,700円。2〜4月の料金、2025年12月のリニューアル、万代鉱源泉の大浴場、草津温泉バスターミナルからの行き方をまとめた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "ホテル料金",
+        "万代鉱源泉",
+        "亀の井ホテル草津リゾート",
+        "温泉ホテル",
+        "草津町"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201253-abca0f2f6e3b.jpg"
+    },
+    {
+      "id": "109a29d4c0ab4226",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "香港の旧正月2027は2月6日、連休は2/6〜9の4日間｜香港客が寄る北海道・長野・新潟と2月の単価",
+      "url": "https://hotelbank.jp/inbound/hong-kong-lunar-new-year-2027-feb6-9-holiday-hokkaido-nagano-niigata-february-adr",
+      "published_at": "2026-12-27T21:00:00+09:00",
+      "collected_at": "2026-12-28T11:28:54.809599+09:00",
+      "excerpt": "香港の旧正月2027は2月6日（土）が初日で、連休は2月9日（火）までの4日間。2日目が日曜のため9日が振替の休日になる。旧正月の月に香港客の宿泊シェアが上がる北海道・長野・新潟と、2026年2月の推定成約ADR（沖縄+27.7%、北海道+12.0%）、2027年の連休の掲載価格を整理する。",
+      "summary": "香港の旧正月2027は2月6日（土）が初日で、連休は2月9日（火）までの4日間。2日目が日曜のため9日が振替の休日になる。旧正月の月に香港客の宿泊シェアが上がる北海道・長野・新潟と、2026年2月の推定成約ADR（沖縄+27.7%、北海道+12.0%）、2027年の連休の掲載価格を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "okinawa"
+      ],
+      "matched_keywords": [
+        "沖縄"
+      ],
+      "tags": [
+        "インバウンド",
+        "旧正月",
+        "春節2027",
+        "訪日香港人",
+        "推定成約ADR",
+        "香港"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200319-auto.png"
+    },
     {
       "id": "e95a7e2b4737bafc",
       "source_id": "hotelbank",
@@ -6511,283 +6811,6 @@
         "海外旅行"
       ],
       "image_url": ""
-    },
-    {
-      "id": "20948f2b48297f01",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "AIエージェント時代のOTAの存在意義とは？ホッパーCEOが見通す流通構造の変化、手数料モデルの限界、代替されない価値",
-      "url": "https://www.travelvoice.jp/20261211-161000",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "OTAホッパー（Hopper）のCEO兼共同創業者フレデリック・ラロンド氏は、「The Phocuswright Conference 2026」のインタビューで自律型AIエージェントの台頭やこれからのOTAの役割などについて語った。",
-      "summary": "OTAホッパー（Hopper）のCEO兼共同創業者フレデリック・ラロンド氏は、「The Phocuswright Conference 2026」のインタビューで自律型AIエージェントの台頭やこれからのOTAの役割などについて語った。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "AI",
-        "OTA"
-      ],
-      "tags": [
-        "AI",
-        "OTA",
-        "フォーカスライト",
-        "経営戦略、事業計画"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "4bb5f63e77992610",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "世界ホテル大手アコー、メタ社のAIエージェント「Muse」と連携、会話で希望に合う宿泊先を提案、直接予約につなぐ",
-      "url": "https://www.travelvoice.jp/20261211-160997",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "アコーの予約プラットフォーム兼ロイヤリティプログラム「ALL Accor」は、Metaが提供するAI「Muse」と連携。",
-      "summary": "アコーの予約プラットフォーム兼ロイヤリティプログラム「ALL Accor」は、Metaが提供するAI「Muse」と連携。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "AI"
-      ],
-      "tags": [
-        "AI",
-        "ホテル・旅館",
-        "ロイヤリティプログラム"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "32074db9d494e9ff",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "【2027年版】台湾の祝日・連休カレンダーとインバウンド動向",
-      "url": "https://honichi.com/news/2026/12/11/2027taiwanholiday",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "台湾は、訪日外客数・訪日外国人消費額いずれも毎年上位にランクインしており、インバウンド市場において重要な国・地域の一つです。台湾市場に向けてプロモーションを実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まるタイミングを把握しておくことが重要です。本記事では、2027年の台湾の祝日・連休をまとめて紹介し、最新の訪日動向についても解説します。",
-      "summary": "台湾は、訪日外客数・訪日外国人消費額いずれも毎年上位にランクインしており、インバウンド市場において重要な国・地域の一つです。台湾市場に向けてプロモーションを実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まるタイミングを把握しておくことが重要です。本記事では、2027年の台湾の祝日・連休をまとめて紹介し、最新の訪日動向についても解説します。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "c8dff99e38bb5255",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "ドバイ、有料・招待制の観光会員プログラムを開始、5年間有効な複数回入国ビザ、民間企業から各種特典を付与",
-      "url": "https://www.travelvoice.jp/20261211-160996",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "ドバイ経済観光局（DET）は、新たに招待制の観光会員プログラム「ドバイ・アクセス・クラブ（Dubai Access Club）」を立ち上げた。ドバイへの再訪を促す取り組みとして。",
-      "summary": "ドバイ経済観光局（DET）は、新たに招待制の観光会員プログラム「ドバイ・アクセス・クラブ（Dubai Access Club）」を立ち上げた。ドバイへの再訪を促す取り組みとして。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ロイヤリティプログラム",
-        "海外旅行"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "1fb43d8657089318",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "アブダビ、文化観光の促進へ新たな近現代美術館、ルーヴル美術館と同地区に「グッゲンハイム・アブダビ」が開館",
-      "url": "https://www.travelvoice.jp/20261211-161006",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "アブダビ文化観光局が2026年12月11日、フランク・ゲーリー設計の近現代美術館「グッゲンハイム・アブダビ」を開館した。1960年代以降の美術品を展示し、開館記念の展覧会や特別プログラムも実施する。",
-      "summary": "アブダビ文化観光局が2026年12月11日、フランク・ゲーリー設計の近現代美術館「グッゲンハイム・アブダビ」を開館した。1960年代以降の美術品を展示し、開館記念の展覧会や特別プログラムも実施する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "現地情報"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "d7d8d09144309071",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "イタリア・ローマに新名所、コロッセオ隣に「剣闘士養成所の遺跡」一般公開、入場料は12ユーロ",
-      "url": "https://www.travelvoice.jp/20261211-160979",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "ロイター通信によると、ローマのコロッセオの新たな見どころとして、かつての剣闘士養成所「ルードゥス・マグヌス（Ludus Magnus）」の一般公開が始まった。",
-      "summary": "ロイター通信によると、ローマのコロッセオの新たな見どころとして、かつての剣闘士養成所「ルードゥス・マグヌス（Ludus Magnus）」の一般公開が始まった。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ロイター通信",
-        "海外旅行",
-        "現地情報"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "37b0ebf5ef0b783c",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "福島県・スパリゾートハワイアンズ、温泉旅館の運営開始、宿泊施設5施設・総客室数536室に拡大",
-      "url": "https://www.travelvoice.jp/20261211-161005",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "常磐興産は2026年12月11日より、スパリゾートハワイアンズ隣接の温泉旅館「ときわの宿浜とく」の運営を開始した。全60室が加わり宿泊規模は5施設536室に拡大。",
-      "summary": "常磐興産は2026年12月11日より、スパリゾートハワイアンズ隣接の温泉旅館「ときわの宿浜とく」の運営を開始した。全60室が加わり宿泊規模は5施設536室に拡大。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "新規開業"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "60675b3d56933435",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "観光消費の増加だけでは限界、EYが新たな財源確保の仕組みを提言、「訪問地域貢献税」も選択肢に、地域貢献の仕組み不在に一石",
-      "url": "https://www.travelvoice.jp/20261210-160995",
-      "published_at": "2026-12-11T09:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "EYストラテジー・アンド・コンサルティングが地域への再投資を促す新提言を発表。消費頼みの限界を指摘し、訪問者をゲストから「地域の担い手」へ転換する仕組みを訴えた。",
-      "summary": "EYストラテジー・アンド・コンサルティングが地域への再投資を促す新提言を発表。消費頼みの限界を指摘し、訪問者をゲストから「地域の担い手」へ転換する仕組みを訴えた。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "DMO",
-        "オーバーツーリズム",
-        "ホテル・旅館",
-        "自治体",
-        "訪日インバウンド",
-        "EY"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "602d380fccb1dd2c",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "【12月2週人気記事】主要観光地107か所の4割で訪日客が減少台湾が6割超の地点で首位にほか｜インバウンドニュース週間アクセスTOP5",
-      "url": "https://honichi.com/news/2026/12/11/accessranking_20261211",
-      "published_at": "2026-12-11T08:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "この1週間でアクセス数が多かった、インバウンドニュースのランキングを発表します！見逃している記事があれば、この機会にぜひご覧ください。",
-      "summary": "この1週間でアクセス数が多かった、インバウンドニュースのランキングを発表します！見逃している記事があれば、この機会にぜひご覧ください。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "778e2052ea42fb44",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "ベトナム航空、年末年始にハノイ〜長崎線で初のチャーター便運航へ",
-      "url": "https://honichi.com/news/2026/12/11/taipei-nagasaki",
-      "published_at": "2026-12-11T07:00:00+09:00",
-      "collected_at": "2026-12-11T20:51:08.385861+09:00",
-      "excerpt": "長崎県は11月25日、ベトナム航空が年末年始にハノイ〜長崎線にて初のチャーター便を運航すると発表しました。1往復2便での運航が予定されており、現地旅行会社によると、運航スケジュールは次のとおりです。行き：ハノイ（12月29日*1時50分）出発→長崎（7時30分）到着帰り：長崎（1月2日12時）出発→ハノイ（14時50分）到着 *ツアー出発日は12月28日チャーター便が含まれるツアーでは、長崎だけでなく福岡や熊本にも立ち寄る予定...",
-      "summary": "長崎県は11月25日、ベトナム航空が年末年始にハノイ〜長崎線にて初のチャーター便を運航すると発表しました。1往復2便での運航が予定されており、現地旅行会社によると、運航スケジュールは次のとおりです。行き：ハノイ（12月29日*1時50分）出発→長崎（7時30分）到着帰り：長崎（1月2日12時）出発→ハノイ（14時50分）到着 *ツアー出発日は12月28日チャーター便が含まれるツアーでは、長崎だけでなく福岡や熊本にも立ち寄る予定...",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "9e258dc7388e4844",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "長崎の旅館、2026年11/21泊は36軒中34軒が完売 — 45日以上前の完売はお盆の2倍、雲仙・壱岐・平戸のADR帯",
-      "url": "https://hotelbank.jp/investment/nagasaki-ryokan-sellout-2026-1121-obon-gw-unzen-iki-hirado-adr",
-      "published_at": "2026-12-10T18:12:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "長崎県の旅館は2026年11月21日（3連休初日）泊で36軒中34軒が前日までに完売し、宿泊日の45日以上前から完売は16軒とお盆8/13泊の8軒の2倍だった。固定コホート44軒の再集計、雲仙・壱岐・平戸・南島原の推定成約ADR帯、2026年新規開業との関係を整理する。",
-      "summary": "長崎県の旅館は2026年11月21日（3連休初日）泊で36軒中34軒が前日までに完売し、宿泊日の45日以上前から完売は16軒とお盆8/13泊の8軒の2倍だった。固定コホート44軒の再集計、雲仙・壱岐・平戸・南島原の推定成約ADR帯、2026年新規開業との関係を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "南島原市",
-        "平戸市",
-        "壱岐市",
-        "雲仙市",
-        "長崎県"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196997-auto.png"
-    },
-    {
-      "id": "5ccb06072584a337",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "沖縄リゾート完売2026、お盆は51%・11/21泊30%が1週間前に — 今帰仁・宮古島のADR×完売時期",
-      "url": "https://hotelbank.jp/investment/okinawa-resort-sellout-2026-obon-november-3day-weekend-nakijin-miyakojima-adr",
-      "published_at": "2026-12-10T15:24:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "沖縄県のリゾートホテル119軒を固定して追うと、宿泊日の1週間以上前に完売した施設はお盆8/13泊で50.9%、11月3連休初日11/21泊で30.3%、平日11/11泊は13.4%。完売の早い今帰仁村は11月の推定成約ADRが前年同月比−19.2%。市町村別に完売時期と単価、2026年開業を重ねて読む。",
-      "summary": "沖縄県のリゾートホテル119軒を固定して追うと、宿泊日の1週間以上前に完売した施設はお盆8/13泊で50.9%、11月3連休初日11/21泊で30.3%、平日11/11泊は13.4%。完売の早い今帰仁村は11月の推定成約ADRが前年同月比−19.2%。市町村別に完売時期と単価、2026年開業を重ねて読む。",
-      "summary_type": "excerpt",
-      "topics": [
-        "miyako_ishigaki",
-        "okinawa"
-      ],
-      "matched_keywords": [
-        "宮古島",
-        "miyakojima",
-        "沖縄",
-        "恩納村",
-        "恩納",
-        "本部町",
-        "今帰仁",
-        "okinawa"
-      ],
-      "tags": [
-        "投資・開発",
-        "完売時期",
-        "今帰仁村",
-        "推定成約ADR",
-        "恩納村",
-        "本部町"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-196992-auto.png"
-    },
-    {
-      "id": "d7d661fd8b3c95d0",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "春節2027は2月5〜13日の9連休｜2月の掲載価格は北海道+26%・福岡+21%、韓国語口コミは福岡11.8%",
-      "url": "https://hotelbank.jp/inbound/lunar-new-year-2027-china-9day-holiday-february-listed-price-prefecture-review-language-share",
-      "published_at": "2026-12-10T15:11:00+09:00",
-      "collected_at": "2026-12-10T19:55:00.305829+09:00",
-      "excerpt": "春節2027の連休は中国が2月5〜13日の9連休、台湾が2月4〜10日の7連休。2027年2月の掲載価格は46都道府県で前年同月を上回り、北海道+26.3%・福岡+20.5%。繁体字・韓国語の口コミ比率が高い県と合わせて、旧正月週の受け皿を都道府県別に整理する。",
-      "summary": "春節2027の連休は中国が2月5〜13日の9連休、台湾が2月4〜10日の7連休。2027年2月の掲載価格は46都道府県で前年同月を上回り、北海道+26.3%・福岡+20.5%。繁体字・韓国語の口コミ比率が高い県と合わせて、旧正月週の受け皿を都道府県別に整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "インバウンド",
-        "旧正月",
-        "春節2027",
-        "台湾",
-        "韓国",
-        "福岡"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197241-auto.png"
     }
   ]
 }
