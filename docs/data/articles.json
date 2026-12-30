@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-29T13:30:04.294719+09:00",
+    "updated_at": "2026-12-30T12:06:58.787734+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 13,
+    "new_articles_last_run": 12,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 0,
       "okinawa": 6,
-      "dx": 70
+      "dx": 71
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-29T13:30:04.294719+09:00"
+        "checked_at": "2026-12-30T12:06:58.787734+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-29T13:30:04.294719+09:00"
+        "checked_at": "2026-12-30T12:06:58.787734+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,281 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-29T13:30:04.294719+09:00"
+        "checked_at": "2026-12-30T12:06:58.787734+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "a354b727a887c206",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "東京都の宿泊税、2027年4月から3%｜免税点1万3,000円と23区の単価分布・税額早見表",
+      "url": "https://hotelbank.jp/industry-trends/tokyo-lodging-tax-2027-april-3pct-13000yen-threshold-23-wards-adr-distribution",
+      "published_at": "2026-12-30T11:00:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "東京都の宿泊税は2027年4月1日の宿泊分から宿泊料金の3%となり、1人1泊1万3,000円未満は課税されない。主税局の資料で課税標準と端数処理を確認し、23区1,099施設の推定成約ADRから、2名利用で課税ラインを超える施設は29.0%、1名利用では78.1%と試算した。税額早見表と事業者の準備も整理する。",
+      "summary": "東京都の宿泊税は2027年4月1日の宿泊分から宿泊料金の3%となり、1人1泊1万3,000円未満は課税されない。主税局の資料で課税標準と端数処理を確認し、23区1,099施設の推定成約ADRから、2名利用で課税ラインを超える施設は29.0%、1名利用では78.1%と試算した。税額早見表と事業者の準備も整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "2027年4月",
+        "定率制",
+        "特別徴収義務者",
+        "免税点",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200452-auto.png"
+    },
+    {
+      "id": "439d18f35cc85ccd",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "北海道ビジネスホテルの推定成約ADR、11月は前年比−0.1％ ― 秋の+8％から前年並みへ、冬の値付けの論点",
+      "url": "https://hotelbank.jp/revenue-management/hokkaido-business-city-settled-adr-2026-11-yoy",
+      "published_at": "2026-12-30T10:02:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "北海道の推定成約ADRは2026年11月、ビジネスホテルが7,899円で前年比−0.1％、シティホテルが11,517円で−3.9％。ビジネスホテルは秋の+8％前後から前年並みに戻り、札幌市中央区など主要都市の多くが前年割れ。1月の予約進捗と2月の推定から冬の値付けを整理する。",
+      "summary": "北海道の推定成約ADRは2026年11月、ビジネスホテルが7,899円で前年比−0.1％、シティホテルが11,517円で−3.9％。ビジネスホテルは秋の+8％前後から前年並みに戻り、札幌市中央区など主要都市の多くが前年割れ。1月の予約進捗と2月の推定から冬の値付けを整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "さっぽろ雪まつり",
+        "価格戦略",
+        "推定成約ADR",
+        "シティホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201579-auto.png"
+    },
+    {
+      "id": "fede759939ee4903",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "埼玉県のホテル投資マップ｜市町村別ADRは長瀞町2.68万円・大宮区1.00万円、観光帯と業務帯の2層【2026】",
+      "url": "https://hotelbank.jp/investment/saitama-hotel-investment-map-municipal-adr-nagatoro-omiya-2026",
+      "published_at": "2026-12-30T10:00:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "埼玉県のホテル投資を市町村別ADRで見ると、2026年11月は長瀞町26,772円・秩父市14,008円の秩父観光帯と、大宮区10,029円・川越市9,159円の県南業務帯の2層構造。季節性、2026年の新規1,432室、居住・就業、地価公示、新築100室の必要ADR試算まで整理する。",
+      "summary": "埼玉県のホテル投資を市町村別ADRで見ると、2026年11月は長瀞町26,772円・秩父市14,008円の秩父観光帯と、大宮区10,029円・川越市9,159円の県南業務帯の2層構造。季節性、2026年の新規1,432室、居住・就業、地価公示、新築100室の必要ADR試算まで整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "さいたま市大宮区",
+        "秩父市",
+        "川越市",
+        "必要ADR",
+        "地価公示"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200210-auto.png"
+    },
+    {
+      "id": "f99a9ede9f0a79fa",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "税制改正大綱2027・ホテル投資の要点｜土地の固定資産税は下限25%へ、設備特例は賃上げ3%が条件",
+      "url": "https://hotelbank.jp/investment/fy2027-tax-reform-outline-hotel-investment-land-tax-floor-25pct-equipment-relief-wage-3pct",
+      "published_at": "2026-12-30T10:00:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "令和9年度（2027年度）税制改正大綱のうちホテル投資に関わる項目は、土地の固定資産税の下限20%→25%（令和10年度）、不動産取得税の土地の特例3年延長、設備投資の固定資産税特例の賃上げ要件3%など15項目。100室モデルでは土地の税額増は必要ADRにして3〜80円。要望時点との差分と適用時期を整理する。",
+      "summary": "令和9年度（2027年度）税制改正大綱のうちホテル投資に関わる項目は、土地の固定資産税の下限20%→25%（令和10年度）、不動産取得税の土地の特例3年延長、設備投資の固定資産税特例の賃上げ要件3%など15項目。100室モデルでは土地の税額増は必要ADRにして3〜80円。要望時点との差分と適用時期を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "税制改正大綱",
+        "令和9年度税制改正",
+        "賃上げ促進税制",
+        "負担調整措置",
+        "中小企業経営強化税制"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200391-auto.png"
+    },
+    {
+      "id": "0bd78a84fec242d5",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "韓国の訪日客、2026年は1〜11月で1,026万人｜単独市場初の1,000万人超、延べ宿泊は広島+91%・大阪+34%",
+      "url": "https://hotelbank.jp/inbound/korea-visitors-2026-jan-nov-10-27m-first-10m-single-market-guest-nights-prefecture-growth-adr",
+      "published_at": "2026-12-30T10:00:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "韓国からの訪日客は2026年1〜11月で1,026万6,200人（前年同期比+21.0%）となり、単独市場で初めて1,000万人を超えた。年間着地は1,124万〜1,144万人と試算。延べ宿泊が伸びた広島・静岡・愛媛・大阪などの客室単価と稼働を分析する。",
+      "summary": "韓国からの訪日客は2026年1〜11月で1,026万6,200人（前年同期比+21.0%）となり、単独市場で初めて1,000万人を超えた。年間着地は1,124万〜1,144万人と試算。延べ宿泊が伸びた広島・静岡・愛媛・大阪などの客室単価と稼働を分析する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "インバウンド",
+        "訪日韓国人",
+        "広島県",
+        "延べ宿泊者数",
+        "大阪府",
+        "訪日外客数"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200655-auto.png"
+    },
+    {
+      "id": "55f77321a92b7da4",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "イタリア、2027年から人気の美術館・文化施設で相次ぐ値上げ、収益を地方誘客や文化遺産保全に",
+      "url": "https://www.travelvoice.jp/20261229-161058",
+      "published_at": "2026-12-30T09:00:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "ロイター通信によると、イタリア文化省は2026年12月16日、国内の主要な美術館や文化施設の一部で入場料を引き上げると発表。「最後の晩餐」の入場料は25ユーロ（約4300円）に。",
+      "summary": "ロイター通信によると、イタリア文化省は2026年12月16日、国内の主要な美術館や文化施設の一部で入場料を引き上げると発表。「最後の晩餐」の入場料は25ユーロ（約4300円）に。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ロイター通信",
+        "海外旅行",
+        "行政、政策",
+        "外電"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "53ee8c7508f32133",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "東横INNアプリは無料、できること7つ｜予約・QRチェックイン・デジタル会員証",
+      "url": "https://hotelbank.jp/lifestyle/toyoko-inn-official-app-guide",
+      "published_at": "2026-12-30T05:59:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "東横INN公式アプリは無料で、予約・ホテル検索（マップ）・予約の確認・QRコードでのチェックイン・お得な情報・ポイント確認・デジタル会員証の7つができます。入れてから泊まるまでの流れと、クラブカードの代わりに会員証をアプリで出すと便利な場面を、公式掲載（2026年12月28日確認）をもとに整理しました。",
+      "summary": "東横INN公式アプリは無料で、予約・ホテル検索（マップ）・予約の確認・QRコードでのチェックイン・お得な情報・ポイント確認・デジタル会員証の7つができます。入れてから泊まるまでの流れと、クラブカードの代わりに会員証をアプリで出すと便利な場面を、公式掲載（2026年12月28日確認）をもとに整理しました。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "デジタル",
+        "アプリ",
+        "QR"
+      ],
+      "tags": [
+        "ライフスタイル",
+        "QRチェックイン",
+        "公式アプリ",
+        "東横INNアプリ",
+        "東横INNクラブカード",
+        "デジタル会員証"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201704-75722c37295e.jpg"
+    },
+    {
+      "id": "f6ea059ed950099b",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ホテルトレンド岡山駅前は1月1.19万円前後｜東口3分・土曜1.5万円",
+      "url": "https://hotelbank.jp/lifestyle/hotel-trend-okayama-ekimae-price",
+      "published_at": "2026-12-30T04:00:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "ホテルトレンド岡山駅前の料金は、2027年1月の1室2名・1泊で11,900円前後（税込）が目安。土曜泊は15,000円、日曜泊は11,300円です。岡山駅の後楽園口（東口）から徒歩約3分。月別・曜日別の掲載価格、新幹線や空港バスからの行き方、客室タイプ、朝食と駐車場、安く泊まれる日の選び方をまとめました。",
+      "summary": "ホテルトレンド岡山駅前の料金は、2027年1月の1室2名・1泊で11,900円前後（税込）が目安。土曜泊は15,000円、日曜泊は11,300円です。岡山駅の後楽園口（東口）から徒歩約3分。月別・曜日別の掲載価格、新幹線や空港バスからの行き方、客室タイプ、朝食と駐車場、安く泊まれる日の選び方をまとめました。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "ホテルトレンド",
+        "ホテルトレンド岡山駅前",
+        "岡山観光",
+        "宿泊料金",
+        "岡山駅"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201675-auto.png"
+    },
+    {
+      "id": "1622f484f9717f46",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "訪日外国人の予測2027年｜試算は4,720万〜4,983万人、中国+60%の前提と県別の振れ幅【2026年11月実績】",
+      "url": "https://hotelbank.jp/inbound/inbound-forecast-2027-scenarios-china-plus-60pct-prefecture-guest-nights-range",
+      "published_at": "2026-12-29T20:57:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "訪日外国人の2027年予測は、政府・JNTOの公式値がなく、民間予測は世界+約8%・中国→日本+約60%という伸び率と前提が中心。JNTOの2026年1〜11月実績に当てはめた試算では4,720万〜4,983万人。中国比率39.7%の静岡県など、県別の外国人延べ宿泊の振れ幅と推定成約ADRも整理した。",
+      "summary": "訪日外国人の2027年予測は、政府・JNTOの公式値がなく、民間予測は世界+約8%・中国→日本+約60%という伸び率と前提が中心。JNTOの2026年1〜11月実績に当てはめた試算では4,720万〜4,983万人。中国比率39.7%の静岡県など、県別の外国人延べ宿泊の振れ幅と推定成約ADRも整理した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "インバウンド",
+        "2027年",
+        "推定成約ADR",
+        "外国人延べ宿泊者数",
+        "訪日中国人",
+        "訪日外客数"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200507-auto.png"
+    },
+    {
+      "id": "34ce39a01c997b59",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "博多駅2km圏の客室は1年で1,071室増、福岡のADRは前年比2桁増 — ビジネス・シティホテルの価格の決め方を点検する",
+      "url": "https://hotelbank.jp/revenue-management/fukuoka-hakata-room-supply-adr-pricing-2026-12",
+      "published_at": "2026-12-29T20:55:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "博多駅2km圏の客室は2026年に+1,071室（+3.5%）増えたが、駅周辺のビジネスホテルのADRは同一施設で11か月すべて前年を上回った。区別の単価、主要13地点との比較、予約の積み上がり方から、競合セットと月別の料金下限の決め方を整理する。",
+      "summary": "博多駅2km圏の客室は2026年に+1,071室（+3.5%）増えたが、駅周辺のビジネスホテルのADRは同一施設で11か月すべて前年を上回った。区別の単価、主要13地点との比較、予約の積み上がり方から、競合セットと月別の料金下限の決め方を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "推定成約ADR",
+        "客室供給",
+        "シティホテル",
+        "ブッキングカーブ"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201470-auto.png"
+    },
+    {
+      "id": "3c370c2954ea2ada",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "HOTEL R9 The Yard安中は2027年1月25日開業・43室｜3km圏の稼働客室+15%と必要ADR試算",
+      "url": "https://hotelbank.jp/investment/hotel-r9-the-yard-annaka-43-rooms-opening-2027-01-25-3km-room-stock-required-adr",
+      "published_at": "2026-12-29T20:54:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "HOTEL R9 The Yard安中は2027年1月25日に43室で開業し、予約は1月18日15時から。予定地3km圏の稼働客室は291室から334室へ+14.8%。県内コンテナホテルの推定成約ADR約6,500円に対し、1室800万円の開発で必要ADRは約5,500円と試算した。",
+      "summary": "HOTEL R9 The Yard安中は2027年1月25日に43室で開業し、予約は1月18日15時から。予定地3km圏の稼働客室は291室から334室へ+14.8%。県内コンテナホテルの推定成約ADR約6,500円に対し、1室800万円の開発で必要ADRは約5,500円と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "安中市",
+        "デベロップ",
+        "HOTEL R9 The Yard",
+        "コンテナホテル",
+        "必要ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200219-af516f5d8fa1.jpg"
+    },
     {
       "id": "9a5541021b135f0d",
       "source_id": "hotelbank",
@@ -181,6 +451,28 @@
         "客室供給"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200485-auto.png"
+    },
+    {
+      "id": "2accf90ff7d98bef",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "2028年ロサンゼルス、初のパラリンピック開催で目指す社会変革、アクセシビリティの課題も、交通・施設整備から情報発信まで",
+      "url": "https://www.travelvoice.jp/20261229-160722",
+      "published_at": "2026-12-29T09:00:00+09:00",
+      "collected_at": "2026-12-30T12:06:58.787734+09:00",
+      "excerpt": "ロイター通信は、2028年ロサンゼルス大会組織委員会（LA28）が2028年8月15日に開幕するパラリンピックでもムーブメントを起こし、そのレベルをさらに上げることを目指していると伝えている。",
+      "summary": "ロイター通信は、2028年ロサンゼルス大会組織委員会（LA28）が2028年8月15日に開幕するパラリンピックでもムーブメントを起こし、そのレベルをさらに上げることを目指していると伝えている。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "オリンピック関連",
+        "スポーツ",
+        "ロイター通信",
+        "海外旅行",
+        "外電"
+      ],
+      "image_url": ""
     },
     {
       "id": "4a9169bb7471ff50",
@@ -6516,297 +6808,6 @@
         "ホテル投資"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197473-auto.png"
-    },
-    {
-      "id": "44778e218ab5854b",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "東京の土曜、ビジネスとシティの予約進捗差は45日前14.7pt→前日0.9pt — 12/19はビジネス7日前88.9%・シティ95.5%",
-      "url": "https://hotelbank.jp/revenue-management/tokyo-business-city-booking-curve-saturday-gap-20261212",
-      "published_at": "2026-12-13T10:27:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "東京都のビジネスホテルとシティホテルの推定OCC（OTA掲載在庫ベース）を45日前・30日前・直前の3定点で比較。12/12土曜は45日前14.7ptの差が前日0.9ptに縮小。12/19・12/26の現在地と、推定成約ADRの前年同月比、ビジネスホテルの直前期の打ち手を整理する。",
-      "summary": "東京都のビジネスホテルとシティホテルの推定OCC（OTA掲載在庫ベース）を45日前・30日前・直前の3定点で比較。12/12土曜は45日前14.7ptの差が前日0.9ptに縮小。12/19・12/26の現在地と、推定成約ADRの前年同月比、ビジネスホテルの直前期の打ち手を整理する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "ブッキングカーブ",
-        "revenue-management",
-        "OTA"
-      ],
-      "tags": [
-        "レベニューマネジメント",
-        "直前販売",
-        "推定成約ADR",
-        "シティホテル",
-        "推定OCC",
-        "ブッキングカーブ"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198579-auto.png"
-    },
-    {
-      "id": "dee60c0dee789f6c",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "白浜町の宿泊税、2027年3月施行予定で1人1泊200〜1,000円｜4区分の早見表と町の推定成約ADR",
-      "url": "https://hotelbank.jp/industry-trends/shirahama-lodging-tax-2027-03-200-1000yen-rate-table-settled-adr",
-      "published_at": "2026-12-13T10:00:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "和歌山県白浜町の宿泊税は1人1泊200〜1,000円の4区分で、2027年3月1日施行予定。区分は食事代・消費税・入湯税等を除く素泊まり料金で判定する。税額早見表と計算例、町の推定成約ADR（2026年10月13,700円・N=55）と区分の関係、事業者の準備を整理する。",
-      "summary": "和歌山県白浜町の宿泊税は1人1泊200〜1,000円の4区分で、2027年3月1日施行予定。区分は食事代・消費税・入湯税等を除く素泊まり料金で判定する。税額早見表と計算例、町の推定成約ADR（2026年10月13,700円・N=55）と区分の関係、事業者の準備を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "業界トレンド",
-        "白浜町",
-        "特別徴収",
-        "法定外目的税",
-        "和歌山県",
-        "推定成約ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197451-auto.png"
-    },
-    {
-      "id": "dbef12c60b6a1ed7",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "東横INN京都長岡京、2027年1月22日開業・182室 — 3km圏の稼働客室は16室から198室へ",
-      "url": "https://hotelbank.jp/supply-pipeline/toyoko-inn-kyoto-nagaokakyo-182-rooms-opening-2027-01-22-3km-room-stock-adr",
-      "published_at": "2026-12-13T10:00:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "東横INN京都長岡京は2027年1月22日に182室で開業し、半径3km圏の稼働客室は16室から198室へ広がる。2026年11月の推定成約ADRは下京区2.6万円（前年同月比+10.7%）、高槻市1.15万円。単価差と京都市の宿泊税から乙訓エリアの受け皿としての機会を読む。",
-      "summary": "東横INN京都長岡京は2027年1月22日に182室で開業し、半径3km圏の稼働客室は16室から198室へ広がる。2026年11月の推定成約ADRは下京区2.6万円（前年同月比+10.7%）、高槻市1.15万円。単価差と京都市の宿泊税から乙訓エリアの受け皿としての機会を読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "新規開業・供給",
-        "乙訓",
-        "長岡京市",
-        "東横イン",
-        "推定成約ADR",
-        "宿泊税"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197739-auto.png"
-    },
-    {
-      "id": "fff5e2a66c4f9157",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "札幌のOTA掲載順位、上位10の口コミ件数は中央値1,947件 — 予約サイトごとに違う上位の条件",
-      "url": "https://hotelbank.jp/revenue-management/sapporo-ota-rank-top10-review-count-2026-12",
-      "published_at": "2026-12-12T21:00:00+09:00",
-      "collected_at": "2026-12-12T21:00:44.508085+09:00",
-      "excerpt": "札幌を対象とする4つのOTAの掲載順位（おすすめ順）を2026年11月6日〜12月3日で集計。上位10の口コミ件数・客室数の目安、順位と連動する指標、順位の動きやすさの違いから、販路ごとの打ち手を整理する。",
-      "summary": "札幌を対象とする4つのOTAの掲載順位（おすすめ順）を2026年11月6日〜12月3日で集計。上位10の口コミ件数・客室数の目安、順位と連動する指標、順位の動きやすさの違いから、販路ごとの打ち手を整理する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "revenue-management",
-        "OTA"
-      ],
-      "tags": [
-        "エリア・施設分析",
-        "レベニューマネジメント",
-        "Booking.com",
-        "OTA掲載順位",
-        "じゃらん",
-        "楽天トラベル"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198316-auto.png"
-    },
-    {
-      "id": "825a9bc913c84361",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "カップル利用の口コミ上位100軒、言及率は50室以下6.15%・201室以上1.83% — 2名向け客室と食事の設計",
-      "url": "https://hotelbank.jp/travel-style/couple-stay-review-top100-room-size-design-2026",
-      "published_at": "2026-12-12T21:00:00+09:00",
-      "collected_at": "2026-12-12T21:00:44.508085+09:00",
-      "excerpt": "カップル利用の口コミが多い宿は、件数では大型リゾート、割合では50室以下の宿が上位に並ぶ。上位100軒の言及7,158件を客室規模別に集計すると言及率は50室以下6.15%、201室以上1.83%。同じ口コミで語られた眺望・露天風呂付客室・個室の夕食から2名利用の商品設計を読み解く。",
-      "summary": "カップル利用の口コミが多い宿は、件数では大型リゾート、割合では50室以下の宿が上位に並ぶ。上位100軒の言及7,158件を客室規模別に集計すると言及率は50室以下6.15%、201室以上1.83%。同じ口コミで語られた眺望・露天風呂付客室・個室の夕食から2名利用の商品設計を読み解く。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "客層・セグメント分析",
-        "2名利用",
-        "カップル",
-        "記念日",
-        "推定成約ADR",
-        "貸切風呂"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197523-auto.png"
-    },
-    {
-      "id": "af5a301cada907bc",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "福井県のホテル新規開業2026は22軒348室 — 勝山100室はリブランド、既存施設を除く新設は18軒228室",
-      "url": "https://hotelbank.jp/investment/fukui-hotel-new-openings-2026-23-properties-350-rooms-net-new-238-katsuyama-rebrand",
-      "published_at": "2026-12-12T20:53:00+09:00",
-      "collected_at": "2026-12-12T21:00:44.508085+09:00",
-      "excerpt": "福井県のホテル新規開業2026は22軒348室。勝山の100室と民宿8室は既存施設のリブランド、旅館2軒12室も既存施設で、新設は18軒228室だった。福井駅1km圏は+152室でも福井市の10月推定成約ADRは前年比+11.9%。勝山・あわらの客室ストックと50室・100室の必要ADR試算から開発余地を読む。",
-      "summary": "福井県のホテル新規開業2026は22軒348室。勝山の100室と民宿8室は既存施設のリブランド、旅館2軒12室も既存施設で、新設は18軒228室だった。福井駅1km圏は+152室でも福井市の10月推定成約ADRは前年比+11.9%。勝山・あわらの客室ストックと50室・100室の必要ADR試算から開発余地を読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "福井駅",
-        "必要ADR",
-        "客室ストック",
-        "あわら温泉",
-        "勝山市"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-196465-46164952fec8.jpg"
-    },
-    {
-      "id": "4992ee8161c65b53",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "夕食ステーキが口コミで好評の宿100軒｜北海道12軒・栃木11軒、提供形式を公式情報で3分類【2026年】",
-      "url": "https://hotelbank.jp/investigation/dinner-steak-review-top100-serving-format-live-kitchen-teppanyaki-yearend-2026",
-      "published_at": "2026-12-12T20:49:00+09:00",
-      "collected_at": "2026-12-12T21:00:44.508085+09:00",
-      "excerpt": "夕食のステーキを肯定的に語る口コミが多い宿の上位100軒は北海道12軒・栃木県11軒・静岡県10軒に集まり、肯定言及は計9,071件。公式情報で確認できた11軒中10軒がビュッフェ形式だった。和牛の上位100軒との違いと、年末年始の夕食単価を高める設計を分析する。",
-      "summary": "夕食のステーキを肯定的に語る口コミが多い宿の上位100軒は北海道12軒・栃木県11軒・静岡県10軒に集まり、肯定言及は計9,071件。公式情報で確認できた11軒中10軒がビュッフェ形式だった。和牛の上位100軒との違いと、年末年始の夕食単価を高める設計を分析する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "調査",
-        "ステーキ",
-        "夕食ビュッフェ",
-        "鉄板焼",
-        "栃木県",
-        "年末年始"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197718-auto.png"
-    },
-    {
-      "id": "9967b71e470bac76",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "ワーケーション補助金2026年度｜千葉県は上限120万円・福岡県100万円、要件と受付状況",
-      "url": "https://hotelbank.jp/industry-trends/workation-subsidy-2026-chiba-fukuoka-requirements",
-      "published_at": "2026-12-12T18:12:00+09:00",
-      "collected_at": "2026-12-12T21:00:44.508085+09:00",
-      "excerpt": "ワーケーション補助金は2026年度、千葉県が上限120万円（宿泊1人1泊2.5万円まで・補助率1/2・延べ30人泊以上）、福岡県が上限100万円。上田市・富良野市を含む4制度の要件・申請期限・受付状況を12月5日時点で整理し、受け入れる宿のプラン設計も解説。",
-      "summary": "ワーケーション補助金は2026年度、千葉県が上限120万円（宿泊1人1泊2.5万円まで・補助率1/2・延べ30人泊以上）、福岡県が上限100万円。上田市・富良野市を含む4制度の要件・申請期限・受付状況を12月5日時点で整理し、受け入れる宿のプラン設計も解説。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "業界トレンド",
-        "ワーケーション補助金",
-        "合宿",
-        "富良野市",
-        "補助金・助成金",
-        "上田市"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197554-auto.png"
-    },
-    {
-      "id": "6f8b5c230b79df69",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "松竹が中洲のホテルを東急に譲渡、価額は約45億円 — 譲渡益37億円・1室約1,460万円を読む",
-      "url": "https://hotelbank.jp/investment/shochiku-hakata-st-building-tokyu-acquisition-4-5bn-308-rooms-2026",
-      "published_at": "2026-12-12T18:09:00+09:00",
-      "collected_at": "2026-12-12T21:00:44.508085+09:00",
-      "excerpt": "松竹が中洲のホテル（博多STビル）を譲渡した相手は東急株式会社で、譲渡価額は約45億円、譲渡益は約37億円。2026年11月26日の適時開示をもとに、1室約1,460万円の水準、半径1km圏17,327室の供給、博多区の推定成約ADR前年比+20.6%、運営会社が建物を持つ意味を整理する。",
-      "summary": "松竹が中洲のホテル（博多STビル）を譲渡した相手は東急株式会社で、譲渡価額は約45億円、譲渡益は約37億円。2026年11月26日の適時開示をもとに、1室約1,460万円の水準、半径1km圏17,327室の供給、博多区の推定成約ADR前年比+20.6%、運営会社が建物を持つ意味を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "1室単価",
-        "博多STビル",
-        "博多エクセルホテル東急",
-        "松竹",
-        "東急"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197308-auto.png"
-    },
-    {
-      "id": "18a7bddc2b6d4175",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "神戸・小野柄通のホテル計画は223室・12階、2027年7月竣工予定｜1km圏+3.3%・必要ADR1.7万円〜",
-      "url": "https://hotelbank.jp/investment/kobe-onoedori-5chome-hotel-plan-223-rooms-2027-sannomiya-1km-stock-required-adr",
-      "published_at": "2026-12-12T15:17:00+09:00",
-      "collected_at": "2026-12-12T21:00:44.508085+09:00",
-      "excerpt": "神戸・小野柄通5丁目のホテル計画は建築計画データで223室・2027年7月竣工予定。三宮1km圏6,742室に+3.3%で、同年3月の225室の営業終了とほぼ相殺される。建築費3シナリオの必要ADRは1.7万〜2.3万円と中央区平均の1.5〜2.0倍で、他都市との比較も示す。",
-      "summary": "神戸・小野柄通5丁目のホテル計画は建築計画データで223室・2027年7月竣工予定。三宮1km圏6,742室に+3.3%で、同年3月の225室の営業終了とほぼ相殺される。建築費3シナリオの必要ADRは1.7万〜2.3万円と中央区平均の1.5〜2.0倍で、他都市との比較も示す。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "ホテル開発計画",
-        "大和ハウスリアルティマネジメント",
-        "三宮",
-        "神戸市中央区",
-        "必要ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197305-auto.png"
-    },
-    {
-      "id": "56381fe5018f42bb",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "パシフィコ横浜のケータリング手配先 — ノースは指定9社から1社、他4施設はインターコンチネンタル",
-      "url": "https://hotelbank.jp/area-analysis/pacifico-yokohama-catering-north-9-partners-intercontinental-1km-rooms-2026",
-      "published_at": "2026-12-12T15:01:00+09:00",
-      "collected_at": "2026-12-12T21:00:44.508085+09:00",
-      "excerpt": "パシフィコ横浜のケータリングは会場で窓口が分かれる。国立大ホール・会議センター・展示ホール・アネックスホールはヨコハマグランドインターコンチネンタルホテル1社、ノースは指定9社から1催事1社を選ぶ。各社の最大人数・注文期限と、会場1km圏14軒6,197室の客室データを整理した。",
-      "summary": "パシフィコ横浜のケータリングは会場で窓口が分かれる。国立大ホール・会議センター・展示ホール・アネックスホールはヨコハマグランドインターコンチネンタルホテル1社、ノースは指定9社から1催事1社を選ぶ。各社の最大人数・注文期限と、会場1km圏14軒6,197室の客室データを整理した。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "エリア・施設分析",
-        "ケータリング",
-        "ヨコハマグランドインターコンチネンタルホテル",
-        "宴会営業",
-        "横浜市西区",
-        "パシフィコ横浜"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-197544-2bf7409c0c60.jpg"
-    },
-    {
-      "id": "67aaf71a21b7f901",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "佐賀県のホテル新規開業2026は18軒242室 — 看板替え126室を除くと17軒116室、唐津に10軒",
-      "url": "https://hotelbank.jp/investment/saga-hotel-new-openings-2026-18-hotels-242-rooms-excluding-rebrand-17-hotels-116-rooms",
-      "published_at": "2026-12-12T12:23:00+09:00",
-      "collected_at": "2026-12-12T21:00:44.508085+09:00",
-      "excerpt": "佐賀県で2026年に新規開業したホテル・宿は18軒242室。鳥栖市の126室は既存ホテルの看板替えで、これを除くと17軒116室、全軒が30室未満だった。唐津市に10軒、嬉野・唐津の高単価帯に116室の6割が入った。市町別の推定成約ADR、地価、建築着工統計と重ねて供給の中身を読む。",
-      "summary": "佐賀県で2026年に新規開業したホテル・宿は18軒242室。鳥栖市の126室は既存ホテルの看板替えで、これを除くと17軒116室、全軒が30室未満だった。唐津市に10軒、嬉野・唐津の高単価帯に116室の6割が入った。市町別の推定成約ADR、地価、建築着工統計と重ねて供給の中身を読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "伊万里市",
-        "嬉野市",
-        "唐津市",
-        "佐賀県",
-        "供給パイプライン"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-197311-fcd12c9d17fc.jpg"
     }
   ]
 }
