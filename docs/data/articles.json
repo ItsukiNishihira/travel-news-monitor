@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T12:06:58.787734+09:00",
+    "updated_at": "2026-12-31T12:13:39.032631+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 12,
+    "new_articles_last_run": 10,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 0,
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-30T12:06:58.787734+09:00"
+        "checked_at": "2026-12-31T12:13:39.032631+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-30T12:06:58.787734+09:00"
+        "checked_at": "2026-12-31T12:13:39.032631+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,243 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-30T12:06:58.787734+09:00"
+        "checked_at": "2026-12-31T12:13:39.032631+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "4daa1bb84fcd985f",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "大曲駅のホテル投資｜新築の必要ADRは1.0万円〜、市の実勢6,700円と花火当日の売上寄与2%",
+      "url": "https://hotelbank.jp/investment/omagari-station-1km-hotel-investment-440-rooms-required-adr-fireworks-day-revenue-share-2026",
+      "published_at": "2026-12-31T12:09:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "大曲駅のホテル投資を試算すると、新築100室の必要ADRは約1万100円で、大仙市の推定成約ADR約6,700円の1.5倍。駅1km圏は稼働7軒440室で、花火当日を平常の5倍で満室にしても年間客室売上の約2%にとどまる。改装の上積み額と浸水想定も整理する。",
+      "summary": "大曲駅のホテル投資を試算すると、新築100室の必要ADRは約1万100円で、大仙市の推定成約ADR約6,700円の1.5倍。駅1km圏は稼働7軒440室で、花火当日を平常の5倍で満室にしても年間客室売上の約2%にとどまる。改装の上積み額と浸水想定も整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "大曲",
+        "浸水想定",
+        "ホテル改装",
+        "必要ADR",
+        "大仙市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200606-auto.png"
+    },
+    {
+      "id": "823eb66d1a874fd6",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "旅館業法の許可の取り方｜要件・申請の流れ・手数料と期間、2025年度の営業許可は10,012件【2026】",
+      "url": "https://hotelbank.jp/industry-trends/ryokangyoho-kyoka-permit-requirements-procedure-fee-zoning-2026",
+      "published_at": "2026-12-31T10:58:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "旅館業法の許可は保健所に申請し、構造設備・設置場所・申請者の欠格事由が審査される。旅館・ホテルは1客室7㎡以上、簡易宿所は客室延床33㎡以上。手数料は東京都の保健所30,600円・大阪市22,000円・京都市52,800円、京都市の標準処理期間は30日。用途地域、事業譲渡の承継、2025年度の許可10,012件を整理。",
+      "summary": "旅館業法の許可は保健所に申請し、構造設備・設置場所・申請者の欠格事由が審査される。旅館・ホテルは1客室7㎡以上、簡易宿所は客室延床33㎡以上。手数料は東京都の保健所30,600円・大阪市22,000円・京都市52,800円、京都市の標準処理期間は30日。用途地域、事業譲渡の承継、2025年度の許可10,012件を整理。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200629-auto.png"
+    },
+    {
+      "id": "98b8ec90cd308e20",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "宇都宮・池上町にホテル300室計画、2028年10月竣工予定｜1km圏1,115室の27%・必要ADRは約1.44万円",
+      "url": "https://hotelbank.jp/supply-pipeline/utsunomiya-ikegamicho-hotel-300-rooms-2028-10-completion-1km-room-stock-1115-required-adr",
+      "published_at": "2026-12-31T10:09:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "宇都宮市池上町2-2で客室300室・地上14階のホテル計画が進み、竣工は2028年10月の予定（開業時期・ブランドは未公表）。半径1km圏は8軒1,115室が2017年から同数で、300室は約27%に当たる。宇都宮市の推定成約ADR8,201円と推定OCC、建設費から逆算した必要ADR約1.44万円を試算した。",
+      "summary": "宇都宮市池上町2-2で客室300室・地上14階のホテル計画が進み、竣工は2028年10月の予定（開業時期・ブランドは未公表）。半径1km圏は8軒1,115室が2017年から同数で、300室は約27%に当たる。宇都宮市の推定成約ADR8,201円と推定OCC、建設費から逆算した必要ADR約1.44万円を試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "新規開業・供給",
+        "池上町",
+        "宇都宮ライトレール",
+        "必要ADR",
+        "宇都宮市",
+        "客室ストック"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201687-auto.png"
+    },
+    {
+      "id": "61967611c3d3a161",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "山の上ホテルは2027年8月20日に再開業・24室｜明治大・竹中・PDSの三者スキームと駿河台1km圏4,480室",
+      "url": "https://hotelbank.jp/investment/yamanoue-hotel-tokyo-2027-08-reopening-24-rooms-meiji-takenaka-pds-scheme-surugadai-1km-supply",
+      "published_at": "2026-12-31T10:05:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "山の上ホテルは「山の上ホテル東京」として2027年8月20日に24室で再開業する予定だ。所有は明治大学、賃借と改修は竹中工務店、運営はPlan・Do・Seeという役割分担と、駿河台1km圏38軒4,480室の供給推移、千代田区の推定成約ADR（2026年11月19,960円）から価格の位置を読み解く。",
+      "summary": "山の上ホテルは「山の上ホテル東京」として2027年8月20日に24室で再開業する予定だ。所有は明治大学、賃借と改修は竹中工務店、運営はPlan・Do・Seeという役割分担と、駿河台1km圏38軒4,480室の供給推移、千代田区の推定成約ADR（2026年11月19,960円）から価格の位置を読み解く。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "山の上ホテル",
+        "明治大学",
+        "神田駿河台",
+        "竹中工務店",
+        "Plan・Do・See"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201048-8dc431d8943b.jpg"
+    },
+    {
+      "id": "4693b595325edf99",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "福岡の2026年11月確定ADR、シティ+13.2%・ビジネス+12.6% — 伸び率縮小の中身は前年11月の高いハードル",
+      "url": "https://hotelbank.jp/revenue-management/fukuoka-city-business-settled-adr-2026-11",
+      "published_at": "2026-12-31T10:04:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "福岡県の2026年11月の推定成約ADRは、シティホテル¥23,584（前年同月比+13.2%）、ビジネスホテル¥14,073（同+12.6%）。10月から伸び率が縮んだ理由を2年前同月比と前年差で切り分け、12月・1月の現時点推定と1月のブッキングカーブをRM目線で整理する。",
+      "summary": "福岡県の2026年11月の推定成約ADRは、シティホテル¥23,584（前年同月比+13.2%）、ビジネスホテル¥14,073（同+12.6%）。10月から伸び率が縮んだ理由を2年前同月比と前年差で切り分け、12月・1月の現時点推定と1月のブッキングカーブをRM目線で整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "2026年11月",
+        "価格戦略",
+        "推定成約ADR",
+        "前年同月比"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201741-auto.png"
+    },
+    {
+      "id": "2a64736aeab911a3",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "吉祥寺駅のホテル投資｜1km圏は稼働2軒333室、新築100室の必要ADRは1.65万円〜【2026】",
+      "url": "https://hotelbank.jp/investment/kichijoji-station-1km-hotel-investment-333-rooms-required-adr-2026",
+      "published_at": "2026-12-31T10:00:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "吉祥寺駅1km圏で稼働するホテルは2軒333室、9年間の増加は38室。武蔵野市の推定成約ADRは11月19,046円（対象5軒）で立川市の1.43倍、新宿区と並ぶ。ホテルを建てられる用途地域は圏内の26.8%で、新築100室の必要ADRは地価と容積率から逆算して約1.65万〜2.37万円。",
+      "summary": "吉祥寺駅1km圏で稼働するホテルは2軒333室、9年間の増加は38室。武蔵野市の推定成約ADRは11月19,046円（対象5軒）で立川市の1.43倍、新宿区と並ぶ。ホテルを建てられる用途地域は圏内の26.8%で、新築100室の必要ADRは地価と容積率から逆算して約1.65万〜2.37万円。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "吉祥寺",
+        "武蔵野市",
+        "必要ADR",
+        "地価公示",
+        "用途地域"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200578-auto.png"
+    },
+    {
+      "id": "3f07856bb5c5d6ce",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "周辺の飲食店が口コミで評価される宿100軒｜東京35・大阪20軒、駅から156m・単価は市区の1.21倍【泊食分離】",
+      "url": "https://hotelbank.jp/industry-trends/nearby-dining-review-top100-hakushoku-bunri-station-distance-hotel-cluster-adr-ratio-2026",
+      "published_at": "2026-12-31T10:00:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "周辺の飲食店が口コミで評価される宿の上位100軒は東京都35軒・大阪府20軒、ビジネスホテルが70軒。最寄り駅まで中央値156m、半径500m圏に宿泊施設18軒が集まり、推定成約ADRは市区町村の中央値の1.21倍だった。近畿運輸局の泊食分離実証とあわせ、館内飲食を絞る際の周辺集積の水準を整理する。",
+      "summary": "周辺の飲食店が口コミで評価される宿の上位100軒は東京都35軒・大阪府20軒、ビジネスホテルが70軒。最寄り駅まで中央値156m、半径500m圏に宿泊施設18軒が集まり、推定成約ADRは市区町村の中央値の1.21倍だった。近畿運輸局の泊食分離実証とあわせ、館内飲食を絞る際の周辺集積の水準を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "吉野町",
+        "ホテル立地",
+        "料飲部門",
+        "泊食分離",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200871-82cbf32b2c08.jpg"
+    },
+    {
+      "id": "ac2a6f65475b93d8",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "金沢市の宿泊料金は1月1室2名15,000円｜エリアと宿タイプの選び方",
+      "url": "https://hotelbank.jp/lifestyle/kanazawa-city-hotel-price-guide",
+      "published_at": "2026-12-31T05:59:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "金沢市に泊まる料金の目安は、1月の2名1室・1泊で15,000円（税込・掲載価格の中央値、193軒）。ビジネスホテルは9,000円、旅館は34,100円が中心。月別・曜日別の料金、安い日と高い日、金沢駅周辺・香林坊・ひがし茶屋街・湯涌温泉の選び方、宿泊税をまとめました。",
+      "summary": "金沢市に泊まる料金の目安は、1月の2名1室・1泊で15,000円（税込・掲載価格の中央値、193軒）。ビジネスホテルは9,000円、旅館は34,100円が中心。月別・曜日別の料金、安い日と高い日、金沢駅周辺・香林坊・ひがし茶屋街・湯涌温泉の選び方、宿泊税をまとめました。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "ひがし茶屋街",
+        "湯涌温泉",
+        "香林坊",
+        "宿泊費の相場",
+        "金沢市"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201834-auto.png"
+    },
+    {
+      "id": "3e6f68c6f2e18029",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "霧島市の宿は1泊2名20,700円が目安｜1月の旅館・ホテル別料金と選び方",
+      "url": "https://hotelbank.jp/lifestyle/kirishima-city-hotel-price-january",
+      "published_at": "2026-12-31T04:00:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "霧島市の宿泊料金は、2027年1月の掲載価格で1泊・2名1室あたり20,700円が中央値（税込、75軒）。旅館は39,200円、ビジネスホテルは10,500円と価格帯が分かれます。曜日別の料金、安い日・高い日、霧島温泉郷・妙見温泉・国分の選び方、空港からのバスをまとめました。",
+      "summary": "霧島市の宿泊料金は、2027年1月の掲載価格で1泊・2名1室あたり20,700円が中央値（税込、75軒）。旅館は39,200円、ビジネスホテルは10,500円と価格帯が分かれます。曜日別の料金、安い日・高い日、霧島温泉郷・妙見温泉・国分の選び方、空港からのバスをまとめました。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "妙見温泉",
+        "鹿児島空港",
+        "霧島温泉郷",
+        "霧島市",
+        "鹿児島県"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201806-57fefb471fad.jpg"
+    },
+    {
+      "id": "31128668154f5a42",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "京都マリオットホテル214室の改装回収、必要なADR上昇は1泊2,100〜16,300円｜岡崎1km圏の価格階層",
+      "url": "https://hotelbank.jp/investment/kyoto-marriott-hotel-214-rooms-rebrand-renovation-payback-required-adr-okazaki-1km-2026",
+      "published_at": "2026-12-30T21:00:00+09:00",
+      "collected_at": "2026-12-31T12:13:39.032631+09:00",
+      "excerpt": "京都マリオットホテル（左京区岡崎・214室）の改装回収に必要なADR上昇は1泊2,100〜16,300円。1室300万〜1,500万円の改装費を仮定し、5〜10年回収を逆算した。岡崎1km圏の価格階層、市内7区との比較、3シナリオの回収年数を分析する。",
+      "summary": "京都マリオットホテル（左京区岡崎・214室）の改装回収に必要なADR上昇は1泊2,100〜16,300円。1室300万〜1,500万円の改装費を仮定し、5〜10年回収を逆算した。岡崎1km圏の価格階層、市内7区との比較、3シナリオの回収年数を分析する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "京都マリオットホテル",
+        "京都市左京区",
+        "岡崎",
+        "改装回収",
+        "必要ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200400-93ae5f2307f6.jpg"
+    },
     {
       "id": "a354b727a887c206",
       "source_id": "hotelbank",
@@ -6587,227 +6819,6 @@
         "新規路線"
       ],
       "image_url": ""
-    },
-    {
-      "id": "aecbc14e933cae5d",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "HIS、大韓航空と地方発着需要の創出で協力、アシアナ航空との統合を機に、ソウル経由の国際線利用を促進",
-      "url": "https://www.travelvoice.jp/20261214-161009",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "エイチ・アイ・エス（HIS）と大韓航空は、日本発韓国行きおよびソウル（仁川）を経由するグローバル路線の利用促進に向けた業務協力に関する覚書を締結。",
-      "summary": "エイチ・アイ・エス（HIS）と大韓航空は、日本発韓国行きおよびソウル（仁川）を経由するグローバル路線の利用促進に向けた業務協力に関する覚書を締結。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "HIS",
-        "大韓航空",
-        "業務提携",
-        "海外旅行"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "c0325ab943a00078",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "訪日数半減も、全市場では依然3位中国市場の現在地をファーウェイジャパンに聞く",
-      "url": "https://honichi.com/news/2026/12/14/huawei-japan",
-      "published_at": "2026-12-14T08:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "韓国、台湾に次いで、訪日客数3位の市場である中国。中国政府による日本への渡航自粛要請以降、訪日中国人数は減少する一方で、平均泊数や訪日中国人の1人当たり消費額は増加しており、注目すべき市場の一つであることに変わりはありません。今回は、今の中国人の消費動向や情報との付き合い方、中国人向けマーケティングに対する理解を深めるべく、訪日インバウンド向け広告「Petal Ads」を提供する華為技術日本株式会社（以下、ファーウェイジャパン）の魚住潤一氏に話を聞きました。",
-      "summary": "韓国、台湾に次いで、訪日客数3位の市場である中国。中国政府による日本への渡航自粛要請以降、訪日中国人数は減少する一方で、平均泊数や訪日中国人の1人当たり消費額は増加しており、注目すべき市場の一つであることに変わりはありません。今回は、今の中国人の消費動向や情報との付き合い方、中国人向けマーケティングに対する理解を深めるべく、訪日インバウンド向け広告「Petal Ads」を提供する華為技術日本株式会社（以下、ファーウェイジャパン）の魚住潤一氏に話を聞きました。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "2f899fb4c03353e8",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "大阪インバウンド、3か月ぶりプラスに／ショッピングツーリズム推進に向け情報プラットフォーム設立【大阪観光局会見】",
-      "url": "https://honichi.com/news/2026/12/14/osaka202611",
-      "published_at": "2026-12-14T07:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "公益財団法人大阪観光局は12月1日、定例会見を実施。大阪府の観光の概況や、ショッピングツーリズムに関する取り組み、グローバル戦略分野の推進に向けたエグゼクティブアドバイザーの就任などについて報告しました。",
-      "summary": "公益財団法人大阪観光局は12月1日、定例会見を実施。大阪府の観光の概況や、ショッピングツーリズムに関する取り組み、グローバル戦略分野の推進に向けたエグゼクティブアドバイザーの就任などについて報告しました。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "79efb1f219d0dbb4",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "日立駅のホテル投資・立地評価｜1km圏8軒721室、平日稼働9割・ADR6,568円",
-      "url": "https://hotelbank.jp/investment/hitachi-station-hotel-investment-location-2026",
-      "published_at": "2026-12-13T18:03:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "日立駅1km圏のホテルは8軒721室で9年間+2室。火〜木の推定稼働率93.4%に対し日曜60.9%の業務需要型で、日立市の推定成約ADRは6,568円（2026年10月）。新築100室の必要ADR約14,200円と改装の必要上げ幅、地価・津波浸水想定を合わせて立地を評価する。",
-      "summary": "日立駅1km圏のホテルは8軒721室で9年間+2室。火〜木の推定稼働率93.4%に対し日曜60.9%の業務需要型で、日立市の推定成約ADRは6,568円（2026年10月）。新築100室の必要ADR約14,200円と改装の必要上げ幅、地価・津波浸水想定を合わせて立地を評価する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "改装・再投資",
-        "日立市",
-        "日立駅",
-        "必要ADR",
-        "茨城県"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197465-auto.png"
-    },
-    {
-      "id": "420bef4175c70076",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "三原駅のホテル投資｜1km圏客室は9年で545→746室、三原市ADR6,108円は尾道の43%",
-      "url": "https://hotelbank.jp/investment/mihara-station-1km-hotel-investment-758-rooms-adr-6108-onomichi-flood-required-adr-2026",
-      "published_at": "2026-12-13T16:17:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "三原駅1km圏の客室は2017年545室→2026年746室（+36.9%）。三原市の推定成約ADRは2026年10月6,108円（前年比+11.0%）で尾道市の42.9%。浸水想定と居住人口−25.6%を踏まえ、新築100室の必要ADR約8,600〜15,500円と改装の上乗せ幅を試算する。",
-      "summary": "三原駅1km圏の客室は2017年545室→2026年746室（+36.9%）。三原市の推定成約ADRは2026年10月6,108円（前年比+11.0%）で尾道市の42.9%。浸水想定と居住人口−25.6%を踏まえ、新築100室の必要ADR約8,600〜15,500円と改装の上乗せ幅を試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "三原市",
-        "三原駅",
-        "駅前ホテル",
-        "浸水想定",
-        "尾道市"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197497-auto-1.png"
-    },
-    {
-      "id": "28f7d59df221b431",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "富山県の旅館、2026年11月21日泊は24軒中20軒が完売｜13軒は45日以上前から、南砺・氷見のADR",
-      "url": "https://hotelbank.jp/investment/toyama-ryokan-sellout-leadtime-2026-11-21-nanto-himi-adr",
-      "published_at": "2026-12-13T15:24:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "富山県の旅館は2026年11月21日（3連休初日）泊を公開枠30%以上の24軒中20軒が完売し、13軒は45日以上前に初めて完売した。お盆との比較、市町村別の分布、10月推定成約ADR（南砺+33.5%・氷見+17.1%）と地価公示を重ねてポジショニングを読む。",
-      "summary": "富山県の旅館は2026年11月21日（3連休初日）泊を公開枠30%以上の24軒中20軒が完売し、13軒は45日以上前に初めて完売した。お盆との比較、市町村別の分布、10月推定成約ADR（南砺+33.5%・氷見+17.1%）と地価公示を重ねてポジショニングを読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "南砺市",
-        "氷見市",
-        "完売",
-        "富山県",
-        "推定成約ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197461-auto.png"
-    },
-    {
-      "id": "8e73f19e65f1ca01",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "北海道のビジネスホテル、2026年開業16軒1,529室の内訳 — 純増は千歳に集中、確定11月の推定成約ADRは前年並み",
-      "url": "https://hotelbank.jp/revenue-management/hokkaido-business-hotel-new-supply-settled-adr-2026-12",
-      "published_at": "2026-12-13T15:10:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "北海道で2026年に開業したビジネスホテルは16軒1,529室。札幌市中央区の3軒はリブランドで、新築の純増は千歳市の552室に集中した。推定成約ADRの確定月前年比とブッキングカーブから、供給増の局面での値付けを整理する。",
-      "summary": "北海道で2026年に開業したビジネスホテルは16軒1,529室。札幌市中央区の3軒はリブランドで、新築の純増は千歳市の552室に集中した。推定成約ADRの確定月前年比とブッキングカーブから、供給増の局面での値付けを整理する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "ブッキングカーブ",
-        "revenue-management"
-      ],
-      "tags": [
-        "エリア・施設分析",
-        "レベニューマネジメント",
-        "千歳市",
-        "札幌市中央区",
-        "推定成約ADR",
-        "リブランド"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198484-auto.png"
-    },
-    {
-      "id": "160c918947771361",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "ホテル寧奈良は約100室・2030年度開業予定 — 1室延床86㎡、必要ADRを3シナリオで試算",
-      "url": "https://hotelbank.jp/investment/hotel-nei-nara-100-rooms-2030-kintetsu-nara-1km-required-adr-2026",
-      "published_at": "2026-12-13T13:34:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "ホテル寧奈良は約100室で2030年度の開業予定（JR東海グループ発表）。延床約8,630㎡は1室86㎡に当たる。近鉄奈良駅前の計画地1km圏は稼働中36軒2,076室で上乗せは+4.8%、推定ADR2.5万円以上は5軒157室。建設費と利回りの3シナリオで必要ADRは約3.0万〜6.7万円と試算した。",
-      "summary": "ホテル寧奈良は約100室で2030年度の開業予定（JR東海グループ発表）。延床約8,630㎡は1室86㎡に当たる。近鉄奈良駅前の計画地1km圏は稼働中36軒2,076室で上乗せは+4.8%、推定ADR2.5万円以上は5軒157室。建設費と利回りの3シナリオで必要ADRは約3.0万〜6.7万円と試算した。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "アンバウンドコレクションby Hyatt",
-        "ホテル寧奈良",
-        "開業予定",
-        "近鉄奈良駅",
-        "必要ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197486-auto.png"
-    },
-    {
-      "id": "1fd3d62309f59585",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "合志市・御代志にスーパーホテル221室、2028年夏 — 駅3km圏86室が3.6倍、成立ADR試算は9,700円〜",
-      "url": "https://hotelbank.jp/investment/koshi-miyoshi-super-hotel-221-rooms-2028-supply-impact-required-adr",
-      "published_at": "2026-12-13T12:31:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "合志市・御代志駅北側にスーパーホテル221室が2028年夏に開業予定。駅3km圏の客室は86室から307室へ3.6倍になる。大津町の推定成約ADR9,058円（2026年10月）を基準に、建物投資額37〜53億円の3ケースで成立ADRを9,700〜13,800円と試算する。",
-      "summary": "合志市・御代志駅北側にスーパーホテル221室が2028年夏に開業予定。駅3km圏の客室は86室から307室へ3.6倍になる。大津町の推定成約ADR9,058円（2026年10月）を基準に、建物投資額37〜53億円の3ケースで成立ADRを9,700〜13,800円と試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "御代志",
-        "成立ADR",
-        "熊本県",
-        "大津町",
-        "合志市"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197477-auto.png"
-    },
-    {
-      "id": "6fabd07efcbc0f14",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "山形県のホテル新規開業2026は12軒203室｜新規確認は66室、駅前72室は旧ホテルの再開業",
-      "url": "https://hotelbank.jp/investment/yamagata-new-hotel-openings-2026-12-properties-203-rooms-net-new-66-reopen-111",
-      "published_at": "2026-12-13T11:02:00+09:00",
-      "collected_at": "2026-12-13T18:50:40.001992+09:00",
-      "excerpt": "山形県で2026年に開業計上された宿泊施設は12軒・203室。前身を1軒ずつ確認すると新規は7軒66室で、山形駅前72室を含む3軒111室は既存建物の再開業だった。市町村別の推定成約ADRと、鶴岡・酒田・山形の駅周辺に控える2027〜28年の建築計画5件1,104室も整理する。",
-      "summary": "山形県で2026年に開業計上された宿泊施設は12軒・203室。前身を1軒ずつ確認すると新規は7軒66室で、山形駅前72室を含む3軒111室は既存建物の再開業だった。市町村別の推定成約ADRと、鶴岡・酒田・山形の駅周辺に控える2027〜28年の建築計画5件1,104室も整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "酒田市",
-        "鶴岡市",
-        "供給パイプライン",
-        "蔵王温泉",
-        "ホテル投資"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197473-auto.png"
     }
   ]
 }
