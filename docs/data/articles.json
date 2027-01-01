@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T12:13:39.032631+09:00",
+    "updated_at": "2027-01-01T12:22:06.298207+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 10,
+    "new_articles_last_run": 13,
     "ai_summaries_last_run": 0,
     "topic_counts": {
-      "miyako_ishigaki": 0,
-      "okinawa": 6,
-      "dx": 71
+      "miyako_ishigaki": 1,
+      "okinawa": 7,
+      "dx": 70
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2026-12-31T12:13:39.032631+09:00"
+        "checked_at": "2027-01-01T12:22:06.298207+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2026-12-31T12:13:39.032631+09:00"
+        "checked_at": "2027-01-01T12:22:06.298207+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,318 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2026-12-31T12:13:39.032631+09:00"
+        "checked_at": "2027-01-01T12:22:06.298207+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "c678d67ee7f23222",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ホテルのスキンケアアメニティ原価は1室1泊19〜113円｜口コミ上位100軒の66軒はビジネスホテル【2026】",
+      "url": "https://hotelbank.jp/travel-style/skincare-amenity-review-top100-business-hotel-cost-per-room-city-adr-2026",
+      "published_at": "2027-01-01T11:00:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "ホテルのスキンケアアメニティは1人分3点で42〜75円、1室1泊では選択式19〜68円、客室配置型63〜113円。口コミ上位100軒は66軒がビジネスホテルで、単価は市区町村の1.31倍（2026年11月）。費用の幅と、見合う稼働率の上積みを試算する。",
+      "summary": "ホテルのスキンケアアメニティは1人分3点で42〜75円、1室1泊では選択式19〜68円、客室配置型63〜113円。口コミ上位100軒は66軒がビジネスホテルで、単価は市区町村の1.31倍（2026年11月）。費用の幅と、見合う稼働率の上積みを試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "客層・セグメント分析",
+        "原価試算",
+        "女性客",
+        "推定成約ADR",
+        "スキンケア",
+        "アメニティバイキング"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-200865-auto.png"
+    },
+    {
+      "id": "be3970503ee4d284",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "沖縄の確定11月、リゾート+9.1%・ビジネス+7.2% — 推定成約ADRの前年比と、高い前年水準に臨む冬の値付け",
+      "url": "https://hotelbank.jp/revenue-management/okinawa-resort-business-settled-adr-2026-11",
+      "published_at": "2027-01-01T10:11:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "沖縄県の2026年11月の推定成約ADRは、リゾートホテルが¥14,992（N=264）で前年同月比+9.1%、ビジネスホテルが¥8,948（N=200）で+7.2%。10月の+13.8%・+13.0%から伸びを縮めた背景を市町村別に確かめ、前年に+7〜29%伸びた12月〜2月の値付けの考え方を整理する。",
+      "summary": "沖縄県の2026年11月の推定成約ADRは、リゾートホテルが¥14,992（N=264）で前年同月比+9.1%、ビジネスホテルが¥8,948（N=200）で+7.2%。10月の+13.8%・+13.0%から伸びを縮めた背景を市町村別に確かめ、前年に+7〜29%伸びた12月〜2月の値付けの考え方を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "miyako_ishigaki",
+        "okinawa",
+        "dx"
+      ],
+      "matched_keywords": [
+        "宮古島",
+        "沖縄",
+        "okinawa",
+        "レベニューマネジメント",
+        "レベニュー",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "冬季の値付け",
+        "宮古島市",
+        "推定成約ADR",
+        "前年同月比"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201908-auto.png"
+    },
+    {
+      "id": "d406a084533bcbb1",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "台東区・墨田区のホテル単価、2026年11月は前年比+18.6%・+20.7%｜同一施設は台東+8.3%・新宿+8.7%",
+      "url": "https://hotelbank.jp/area-analysis/tokyo-23-wards-hotel-adr-2026-11-yoy-taito-sumida-shinjuku-shibuya-same-hotel-basis",
+      "published_at": "2027-01-01T10:07:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "台東区・墨田区のホテル単価（推定成約ADR）は2026年11月に前年比+18.6%・+20.7%、新宿区は+3.7%。ただし同じ施設で比べると台東区+8.3%・新宿区+8.7%で並ぶ。東京23区15区の区別データ、月別推移、稼働率、客室供給から、東西の差の中身を運営者・投資家向けに整理する。",
+      "summary": "台東区・墨田区のホテル単価（推定成約ADR）は2026年11月に前年比+18.6%・+20.7%、新宿区は+3.7%。ただし同じ施設で比べると台東区+8.3%・新宿区+8.7%で並ぶ。東京23区15区の区別データ、月別推移、稼働率、客室供給から、東西の差の中身を運営者・投資家向けに整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "アパートホテル",
+        "推定成約ADR",
+        "墨田区",
+        "ホテル単価",
+        "エリア分析"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201690-auto.png"
+    },
+    {
+      "id": "0491828fa81b3e65",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "多治見駅のホテル客室数は1km圏400室｜2023年の161室開業で1.7倍、ビジネスADR6,248円と必要ADR",
+      "url": "https://hotelbank.jp/investment/tajimi-station-1km-hotel-rooms-239-to-400-kuretake-161-rooms-2023-business-adr-required-adr-2026",
+      "published_at": "2027-01-01T10:06:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "多治見駅1km圏のホテル客室数は2023年の161室開業で239室から400室に増えた。既存4施設のADRは2022年比+10.8%と保たれたが、伸びは岐阜県全体を下回る。新築100室の必要ADR約10,600〜19,000円と、改装の3シナリオを試算する。",
+      "summary": "多治見駅1km圏のホテル客室数は2023年の161室開業で239室から400室に増えた。既存4施設のADRは2022年比+10.8%と保たれたが、伸びは岐阜県全体を下回る。新築100室の必要ADR約10,600〜19,000円と、改装の3シナリオを試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "くれたけインプレミアム",
+        "多治見市",
+        "必要ADR",
+        "岐阜県",
+        "客室ストック"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201228-1464d3557bca.jpg"
+    },
+    {
+      "id": "91e3b354b81f2f23",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "帯広のホテル十勝屋185室、純増は118室｜1km圏+4.0%・成立ADR試算1.14万〜1.51万円",
+      "url": "https://hotelbank.jp/investment/obihiro-hotel-tokachiya-185-rooms-net-118-rebuild-required-adr-2026",
+      "published_at": "2027-01-01T10:02:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "帯広市でホテル十勝屋が建設中の185室は、同社のホテル十勝イン67室を差し引くと純増118室で、建設地1km圏2,961室の+4.0%にあたる。推定成約ADRは9月約1.01万円・4月約5,400円。新築185室の成立ADRを1.14万〜1.51万円と試算する。",
+      "summary": "帯広市でホテル十勝屋が建設中の185室は、同社のホテル十勝イン67室を差し引くと純増118室で、建設地1km圏2,961室の+4.0%にあたる。推定成約ADRは9月約1.01万円・4月約5,400円。新築185室の成立ADRを1.14万〜1.51万円と試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "ホテル十勝屋",
+        "建て替え",
+        "帯広市",
+        "十勝川温泉",
+        "音更町"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201052-b8a7b15e4208.jpg"
+    },
+    {
+      "id": "84daa53181ab6b95",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "三重県のホテル新規開業2026は32軒265室｜貸別荘21軒・伊勢市9軒、四日市駅1km圏は客室+10.2%",
+      "url": "https://hotelbank.jp/supply-pipeline/mie-new-hotel-openings-2026-32-properties-265-rooms-ise-shima-villas-yokkaichi-station-stock",
+      "published_at": "2027-01-01T10:00:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "三重県で2026年に開業し主要予約サイトへの掲載が確認できた宿泊施設は32軒・265室。貸別荘が21軒、伊勢志摩4市町に17軒が集まり、客室の74.3%は四日市市の197室1軒が占めた。近鉄四日市駅1km圏の客室は1,932室から2,129室へ+10.2%。市町別の推定成約ADRと2027年以降の計画も整理する。",
+      "summary": "三重県で2026年に開業し主要予約サイトへの掲載が確認できた宿泊施設は32軒・265室。貸別荘が21軒、伊勢志摩4市町に17軒が集まり、客室の74.3%は四日市市の197室1軒が占めた。近鉄四日市駅1km圏の客室は1,932室から2,129室へ+10.2%。市町別の推定成約ADRと2027年以降の計画も整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "新規開業・供給",
+        "志摩市",
+        "伊勢市",
+        "四日市市",
+        "客室ストック",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200766-711d6661f017.jpg"
+    },
+    {
+      "id": "acc15c23f249d008",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "春闘2027はいつ？ヤマ場は3月16〜18日｜賃上げ6%は宿の1室1泊で131円、必要なADRの伸びは1.3%",
+      "url": "https://hotelbank.jp/industry-trends/shunto-2027-schedule-march-16-18-wage-hike-6pct-hotel-labor-cost-per-room-night-required-adr",
+      "published_at": "2027-01-01T10:00:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "春闘2027は要求提出が2027年2月末まで、回答のヤマ場が3月16〜18日。連合の要求は定昇込み「6%中心、5%以上」である。宿泊業の人件費率21.8%から試算すると、賃上げ6%は100室モデルで1室1泊131円、必要なADRの伸びは1.31%。2026年のADR前年比・宿泊料CPIと比べる。",
+      "summary": "春闘2027は要求提出が2027年2月末まで、回答のヤマ場が3月16〜18日。連合の要求は定昇込み「6%中心、5%以上」である。宿泊業の人件費率21.8%から試算すると、賃上げ6%は100室モデルで1室1泊131円、必要なADRの伸びは1.31%。2026年のADR前年比・宿泊料CPIと比べる。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "UAゼンセン",
+        "人件費率",
+        "春闘2027",
+        "連合",
+        "価格転嫁"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201080-auto.png"
+    },
+    {
+      "id": "43496d2152abf1b1",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "世界の旅行流通の最新勢力図2027、直販とOTAの競争構造、ホテルはOTA優勢、タビナカはOTA比率10%に拡大へ",
+      "url": "https://www.travelvoice.jp/20270101-161099",
+      "published_at": "2027-01-01T09:00:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "フォーカスライトが2027年の世界の旅行市場を展望。旅行総予約高は前年比5%増の約296兆円、オンライン予約比率は66%に達する見通しだ。航空券ではサプライヤー直販、ホテルではOTAが優勢な一方、タビナカ体験ではオフライン販売が依然として主流。旅行商品別、地域別の流通構造と今後の変化を読み解く。",
+      "summary": "フォーカスライトが2027年の世界の旅行市場を展望。旅行総予約高は前年比5%増の約296兆円、オンライン予約比率は66%に達する見通しだ。航空券ではサプライヤー直販、ホテルではOTAが優勢な一方、タビナカ体験ではオフライン販売が依然として主流。旅行商品別、地域別の流通構造と今後の変化を読み解く。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "OTA"
+      ],
+      "tags": [
+        "フォーカスライト",
+        "外電",
+        "マーケティング",
+        "統計"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "a43b83f0ac414296",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "2027年に起きること、GWは11連休も、横浜で国際園芸博覧会、ホテル開業や日本発着クルーズ拡大、海外の動きも",
+      "url": "https://www.travelvoice.jp/20270101-161098",
+      "published_at": "2027-01-01T09:00:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "2027年の観光・旅行産業を展望。最大11連休も可能なGWや横浜の国際園芸博覧会、ホテル新規開業、クルーズ拡大、東京都の宿泊税改正（3％）など、注目の動向をまとめた。",
+      "summary": "2027年の観光・旅行産業を展望。最大11連休も可能なGWや横浜の国際園芸博覧会、ホテル新規開業、クルーズ拡大、東京都の宿泊税改正（3％）など、注目の動向をまとめた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "マーケティング",
+        "訪日インバウンド",
+        "海外旅行",
+        "MICE",
+        "ふるさと住民登録制度"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "4dec50b010366be0",
+      "source_id": "travelvoice",
+      "source_name": "トラベルボイス",
+      "title": "世界の富裕層旅行トレンド2027、日本が初めて人気旅行先1位、都市別では東京・京都がツートップ、多世代の家族旅行が主流に ―ヴァーチュオソ調査",
+      "url": "https://www.travelvoice.jp/20270101-161074",
+      "published_at": "2027-01-01T09:00:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "世界のラグジュアリー旅行会社ネットワーク「Virtuoso」が2027年の富裕層旅行を展望。旅行アドバイザーの75％が需要の増加を予測。人気旅行先は日本が世界1位、都市別では東京と京都がトップ2に。多世代の家族旅行や最高級の旅行体験、探検クルーズ、ウェルネスなどの最新トレンドを紹介する。",
+      "summary": "世界のラグジュアリー旅行会社ネットワーク「Virtuoso」が2027年の富裕層旅行を展望。旅行アドバイザーの75％が需要の増加を予測。人気旅行先は日本が世界1位、都市別では東京と京都がトップ2に。多世代の家族旅行や最高級の旅行体験、探検クルーズ、ウェルネスなどの最新トレンドを紹介する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "富裕層旅行",
+        "調査"
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "1744dc0110753412",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "メルパルクで今泊まれるのは名古屋・広島・熊本の3館｜1〜3月の料金と行き方",
+      "url": "https://hotelbank.jp/lifestyle/mielparque-3-hotels-nagoya-hiroshima-kumamoto",
+      "published_at": "2027-01-01T05:59:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "メルパルクで今泊まれるのは名古屋・広島・熊本の3館。3館とも公式サイトで宿泊予約を受付中（2026年12月31日確認）。最寄り駅、チェックイン時刻、朝食、駐車場と、2027年1〜3月の月別・曜日別の掲載料金（2名1室・税込）、公式サイトでの予約の取り方をまとめた。",
+      "summary": "メルパルクで今泊まれるのは名古屋・広島・熊本の3館。3館とも公式サイトで宿泊予約を受付中（2026年12月31日確認）。最寄り駅、チェックイン時刻、朝食、駐車場と、2027年1〜3月の月別・曜日別の掲載料金（2名1室・税込）、公式サイトでの予約の取り方をまとめた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "ホテルメルパルク名古屋",
+        "ホテルメルパルク広島",
+        "ホテルメルパルク熊本",
+        "千種駅",
+        "広島バスセンター"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-202014-auto.png"
+    },
+    {
+      "id": "d262e5d3618426df",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "富士吉田市の宿泊料金、1月は1室2名25,400円｜駅別の選び方",
+      "url": "https://hotelbank.jp/lifestyle/fujiyoshida-hotel-price-guide-january",
+      "published_at": "2027-01-01T04:00:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "富士吉田市の宿は、2027年1月の掲載価格で1室2名・1泊25,400円が目安（中央値・税込、36軒、2026年12月31日時点）。月別・曜日別の料金、ビジネスホテルと眺望の宿の違い、富士山駅・下吉田駅・富士急ハイランド駅の選び方、安い日と高い日、4月からの宿泊税をまとめた。",
+      "summary": "富士吉田市の宿は、2027年1月の掲載価格で1室2名・1泊25,400円が目安（中央値・税込、36軒、2026年12月31日時点）。月別・曜日別の料金、ビジネスホテルと眺望の宿の違い、富士山駅・下吉田駅・富士急ハイランド駅の選び方、安い日と高い日、4月からの宿泊税をまとめた。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "下吉田駅",
+        "富士山駅",
+        "富士急ハイランド",
+        "新倉山浅間公園",
+        "宿泊費の相場"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201980-ced9b94b18c3.jpg"
+    },
+    {
+      "id": "75006818c65b8109",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ホテルのラウンジ口コミ上位100軒｜飲食込み型38軒は言及率20.0%、飲料と人員は1室1泊151〜1,088円",
+      "url": "https://hotelbank.jp/industry-trends/lounge-free-drink-review-top100-all-inclusive-mention-rate-cost-per-room-2026",
+      "published_at": "2026-12-31T20:56:00+09:00",
+      "collected_at": "2027-01-01T12:22:06.298207+09:00",
+      "excerpt": "館内ラウンジが口コミで好意的に語られる上位100軒を集計。言及率は飲食込み型38軒が20.0%、その他が13.6%。推定成約ADRは市区町村中央値の1.38倍で、飲料と人員の費用は1室1泊151〜1,088円。改装費を含む3シナリオで回収の目安を試算する。",
+      "summary": "館内ラウンジが口コミで好意的に語られる上位100軒を集計。言及率は飲食込み型38軒が20.0%、その他が13.6%。推定成約ADRは市区町村中央値の1.38倍で、飲料と人員の費用は1室1泊151〜1,088円。改装費を含む3シナリオで回収の目安を試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "業界トレンド",
+        "フリードリンク",
+        "ホテルラウンジ",
+        "原価試算",
+        "オールインクルーシブ",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200894-30686e077c23.jpg"
+    },
     {
       "id": "4daa1bb84fcd985f",
       "source_id": "hotelbank",
@@ -6540,285 +6847,6 @@
         "岩手県"
       ],
       "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-197659-84578cffb0a3.jpg"
-    },
-    {
-      "id": "13685b727f78d9a7",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "熱海の年末年始ブッキングカーブ — 大晦日は45日前に推定OCC98.4%、伸びしろはクリスマス前の平日と1月5日以降",
-      "url": "https://hotelbank.jp/revenue-management/atami-year-end-booking-curve-2026",
-      "published_at": "2026-12-14T10:32:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "熱海市の年末年始を宿泊日別に分析。大晦日は宿泊45日前の時点で推定OCC98.4%（N=127施設）に達し、12月21〜23日は63.8〜65.4%にとどまる。花火開催日の進み方、曜日別の直前7日の上積み、静岡県の推定成約ADRの季節形状から、残り3週間の打ち手を整理する。",
-      "summary": "熱海市の年末年始を宿泊日別に分析。大晦日は宿泊45日前の時点で推定OCC98.4%（N=127施設）に達し、12月21〜23日は63.8〜65.4%にとどまる。花火開催日の進み方、曜日別の直前7日の上積み、静岡県の推定成約ADRの季節形状から、残り3週間の打ち手を整理する。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "レベニューマネジメント",
-        "レベニュー",
-        "ブッキングカーブ",
-        "revenue-management"
-      ],
-      "tags": [
-        "レベニューマネジメント",
-        "季節・イベント",
-        "熱海海上花火大会",
-        "大晦日",
-        "年末年始",
-        "ブッキングカーブ"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198765-auto.png"
-    },
-    {
-      "id": "fa58c617bbb0c5cc",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "最低賃金2026は全国平均1,177円・+56円｜ホテル清掃1室あたり19〜42円、ADRは44都道府県で上昇",
-      "url": "https://hotelbank.jp/industry-trends/minimum-wage-2026-1177-yen-hotel-room-cleaning-cost-per-room-adr-47-prefectures",
-      "published_at": "2026-12-14T10:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "2026年度の最低賃金は全国加重平均1,177円（+56円・+5.0%）で、発効日は10月1日〜12月2日に分散し10府県は11月以降。時給+56円は客室清掃1室あたりビジネスホテル19〜28円、シティホテル28〜42円（編集部試算）。推定成約ADRは44都道府県で前年同月を上回り、中央値は+570円だった。",
-      "summary": "2026年度の最低賃金は全国加重平均1,177円（+56円・+5.0%）で、発効日は10月1日〜12月2日に分散し10府県は11月以降。時給+56円は客室清掃1室あたりビジネスホテル19〜28円、シティホテル28〜42円（編集部試算）。推定成約ADRは44都道府県で前年同月を上回り、中央値は+570円だった。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "省力化"
-      ],
-      "tags": [
-        "業界トレンド",
-        "省力化投資",
-        "最低賃金2026",
-        "人件費",
-        "推定成約ADR",
-        "客室清掃"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-198019-auto.png"
-    },
-    {
-      "id": "3a0b8f9b566018b2",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "富士河口湖町・富士吉田市の宿泊税は1人200円、2027年4月開始予定｜2名400円は単価の1.9〜4.0%",
-      "url": "https://hotelbank.jp/industry-trends/fujikawaguchiko-fujiyoshida-accommodation-tax-200yen-2027-04-adr-share",
-      "published_at": "2026-12-14T10:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "富士河口湖町と富士吉田市の宿泊税は1人1泊200円で、2027年4月1日施行予定。2名400円は推定成約ADRの1.9〜2.9%と2.5〜4.0%にあたる。収入見込額約6.1億円・約1.4億円の規模と、料金表示・予約客への案内・特別徴収の準備を整理する。",
-      "summary": "富士河口湖町と富士吉田市の宿泊税は1人1泊200円で、2027年4月1日施行予定。2名400円は推定成約ADRの1.9〜2.9%と2.5〜4.0%にあたる。収入見込額約6.1億円・約1.4億円の規模と、料金表示・予約客への案内・特別徴収の準備を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "業界トレンド",
-        "富士河口湖町",
-        "富士吉田市",
-        "特別徴収",
-        "法定外目的税",
-        "河口湖"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197635-auto.png"
-    },
-    {
-      "id": "a81069efd31eb00f",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "ホテルのper key（パーキー）とは — 計算式と目安、REIT299物件の中央値2,414万円",
-      "url": "https://hotelbank.jp/investment/hotel-per-key-meaning-calculation-reit-benchmark-2026",
-      "published_at": "2026-12-14T10:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "ホテルのper key（パーキー）とは、取得価格（または開発費）を客室数で割った1室あたり価格のこと。上場ホテルREIT7法人の国内299物件では中央値2,414万円、業態別ではビジネスホテル1,743万円〜デラックスホテル6,346万円。per keyから必要ADRを逆算する手順と、比較の注意点も解説する。",
-      "summary": "ホテルのper key（パーキー）とは、取得価格（または開発費）を客室数で割った1室あたり価格のこと。上場ホテルREIT7法人の国内299物件では中央値2,414万円、業態別ではビジネスホテル1,743万円〜デラックスホテル6,346万円。per keyから必要ADRを逆算する手順と、比較の注意点も解説する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "1室あたり価格",
-        "per key",
-        "ホテル売買",
-        "必要ADR",
-        "取得価格"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197894-auto.png"
-    },
-    {
-      "id": "b1852fcea8721300",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "【2027年版】韓国の祝日・連休カレンダーとインバウンド動向",
-      "url": "https://honichi.com/news/2026/12/14/2027koreaholiday",
-      "published_at": "2026-12-14T10:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "韓国は、インバウンド市場において重要な国・地域の一つです。韓国市場に向けてプロモーションを実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まるタイミングを把握しておくことが重要です。本記事では、2027年の韓国の祝日・連休をまとめて紹介し、最新の訪日動向についても解説します。",
-      "summary": "韓国は、インバウンド市場において重要な国・地域の一つです。韓国市場に向けてプロモーションを実施するためには、祝日や連休、訪日のピーク時期など、訪日需要が高まるタイミングを把握しておくことが重要です。本記事では、2027年の韓国の祝日・連休をまとめて紹介し、最新の訪日動向についても解説します。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "32a1970da7927769",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "台湾のスターラックス航空、全39機に高速Wi-Fiを導入、A350型機では機内でスポーツ中継のライブ視聴も可能に",
-      "url": "https://www.travelvoice.jp/20261214-161010",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "台湾のスターラックス航空は、保有する全39機への機内高速Wi-Fi「Viasat AMARA」の搭載を完了。台湾の航空会社として初めて機内でのライブテレビ放送を提供。",
-      "summary": "台湾のスターラックス航空は、保有する全39機への機内高速Wi-Fi「Viasat AMARA」の搭載を完了。台湾の航空会社として初めて機内でのライブテレビ放送を提供。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "デジタル",
-        "テクノロジー"
-      ],
-      "tags": [
-        "デジタル・テクノロジー",
-        "機内サービス",
-        "航空会社"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "265e6f382692830e",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "光のページェントやボロ市などが開催インバウンド観光客も訪れる日本国内の注目イベントまとめ【2026年12月】",
-      "url": "https://honichi.com/news/2026/12/14/japan-event-202612",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "12月は、各地でクリスマスのイルミネーションや年の瀬ならではの行事が開かれる時期です。本記事では、日本各地で12月に開催される訪日外国人も訪れるイベントを、訪日ラボコンサルタントが紹介します。",
-      "summary": "12月は、各地でクリスマスのイルミネーションや年の瀬ならではの行事が開かれる時期です。本記事では、日本各地で12月に開催される訪日外国人も訪れるイベントを、訪日ラボコンサルタントが紹介します。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "b8bc9feb12d4a39f",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "調査レポート「オーバーツーリズム2027」を発表、国際機関の最新提言から世界の規制強化、日本の予算・対策まで（ダウンロード無料） ―トラベルボイスREPORT",
-      "url": "https://www.travelvoice.jp/20261214-160968",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "トラベルボイスは調査レポート「オーバーツーリズム2027」を発表。WTTCなど国際機関の最新提言、欧州や米国、アジアの規制・課税強化、日本の対策や予算動向をまとめた。",
-      "summary": "トラベルボイスは調査レポート「オーバーツーリズム2027」を発表。WTTCなど国際機関の最新提言、欧州や米国、アジアの規制・課税強化、日本の対策や予算動向をまとめた。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "オーバーツーリズム",
-        "トラベルボイスREPORT",
-        "行政、政策",
-        "観光庁",
-        "調査"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "7ca7c0b932e69436",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "ベストツーリズムビレッジ2026、日本から北海道・上士幌町、野沢温泉村、与論町など7地域、国内の認定は累計19地域に",
-      "url": "https://www.travelvoice.jp/20261215-161011",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "UNツーリズム「ベストツーリズムビレッジ2026」では、26カ国49地域が認定され、日本からは7地域が選ばれた。日本の認定地域は累計19地域に。",
-      "summary": "UNツーリズム「ベストツーリズムビレッジ2026」では、26カ国49地域が認定され、日本からは7地域が選ばれた。日本の認定地域は累計19地域に。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "UNツーリズム",
-        "アワード、認定",
-        "サステナブル"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "b226adfc6c859bb3",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "カナダ観光局、スポーツアパレル大手ゴールドウインとアドベンチャー旅行事業を始動、第1弾は先住民文化が息づくハイダ・グワイへ",
-      "url": "https://www.travelvoice.jp/20261214-161015",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "カナダ観光局とゴールドウインは、アドベンチャートラベル事業「GOLDWIN ATLAS JOURNEY」を始動。第1弾として、2027年8月に「ハイダ・グアイ」への旅を企画・催行する。",
-      "summary": "カナダ観光局とゴールドウインは、アドベンチャートラベル事業「GOLDWIN ATLAS JOURNEY」を始動。第1弾として、2027年8月に「ハイダ・グアイ」への旅を企画・催行する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "アドベンチャー・ツーリズム",
-        "カナダ観光局",
-        "商品開発",
-        "海外旅行"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "b6ca24de55bcd2c6",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "世界の都市総合力ランキング2026、東京は総合・観光客の視点ともに2年連続2位、ハイクラスホテル客室数は12位から5位に上昇",
-      "url": "https://www.travelvoice.jp/20261214-161017",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "森記念財団都市戦略研究所が世界の都市総合力ランキング2026を発表。東京はロンドンに次いで2年連続2位。観光分野ではハイクラスホテル客室数が5位に上昇。",
-      "summary": "森記念財団都市戦略研究所が世界の都市総合力ランキング2026を発表。東京はロンドンに次いで2年連続2位。観光分野ではハイクラスホテル客室数が5位に上昇。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "東京都",
-        "ランキング"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "390d64538cd3f6ec",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "エア・カナダ、札幌／バンクーバー線を12月18日開設、北米需要は堅調、2027年夏は新機材でサービス刷新",
-      "url": "https://www.travelvoice.jp/20261214-160991",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "エア・カナダが年末の感謝の集いで日本路線の拡充を説明。今冬開設する札幌／バンクーバー線は、北米で北海道の雪や食を訴求し、訪日需要の予約が進む。関西線は2027年2月から運航し、同年夏には787-10型機を日本路線に投入する。",
-      "summary": "エア・カナダが年末の感謝の集いで日本路線の拡充を説明。今冬開設する札幌／バンクーバー線は、北米で北海道の雪や食を訴求し、訪日需要の予約が進む。関西線は2027年2月から運航し、同年夏には787-10型機を日本路線に投入する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "エア・カナダ"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "3280075e88243619",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "ユナイテッド航空、札幌／サンフランシスコ線に就航、北海道と米国本土を直行便で結ぶ、冬季限定で週3往復",
-      "url": "https://www.travelvoice.jp/20261214-161014",
-      "published_at": "2026-12-14T09:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "ユナイテッド航空は1月12日、新千歳／サンフランシスコ間の直行便を就航した。北海道と米国本土を結ぶ初の直行便で、2027年3月までの冬季限定で週3便を運航し、渡米の利便性向上を図る。",
-      "summary": "ユナイテッド航空は1月12日、新千歳／サンフランシスコ間の直行便を就航した。北海道と米国本土を結ぶ初の直行便で、2027年3月までの冬季限定で週3便を運航し、渡米の利便性向上を図る。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "ユナイテッド航空",
-        "新規路線"
-      ],
-      "image_url": ""
     }
   ]
 }
