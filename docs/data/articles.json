@@ -1,13 +1,13 @@
 {
   "meta": {
-    "updated_at": "2027-01-01T12:22:06.298207+09:00",
+    "updated_at": "2027-01-02T11:58:24.086517+09:00",
     "total_articles": 300,
-    "new_articles_last_run": 13,
+    "new_articles_last_run": 10,
     "ai_summaries_last_run": 0,
     "topic_counts": {
       "miyako_ishigaki": 1,
       "okinawa": 7,
-      "dx": 70
+      "dx": 71
     },
     "topics": [
       {
@@ -37,7 +37,7 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://hotelbank.jp/feed/",
-        "checked_at": "2027-01-01T12:22:06.298207+09:00"
+        "checked_at": "2027-01-02T11:58:24.086517+09:00"
       },
       {
         "id": "honichi",
@@ -46,7 +46,7 @@
         "status": "ok",
         "fetched_count": 11,
         "method": "rss:https://honichi.com/feed",
-        "checked_at": "2027-01-01T12:22:06.298207+09:00"
+        "checked_at": "2027-01-02T11:58:24.086517+09:00"
       },
       {
         "id": "travelvoice",
@@ -55,11 +55,255 @@
         "status": "ok",
         "fetched_count": 10,
         "method": "rss:https://www.travelvoice.jp/feed",
-        "checked_at": "2027-01-01T12:22:06.298207+09:00"
+        "checked_at": "2027-01-02T11:58:24.086517+09:00"
       }
     ]
   },
   "articles": [
+    {
+      "id": "9ccdba9136207804",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "津山駅のホテル投資｜1km圏は稼働6軒737室、文化財7室の必要ADRは2.6万〜4.4万円の試算",
+      "url": "https://hotelbank.jp/investment/tsuyama-station-1km-hotel-investment-737-rooms-heritage-7-rooms-required-adr-2027",
+      "published_at": "2027-01-02T11:06:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "津山駅1km圏のホテルは稼働6軒737室で、津山市の推定成約ADRは2026年11月に6,392円（前年同月比+3.2%）。2027年3月19日開業の文化財ホテル「風の津山」全7室を題材に、文化財・町家の転用と駅前型の採算を分け、1室単価・稼働率・GOP率別の必要ADRを感度表で試算する。",
+      "summary": "津山駅1km圏のホテルは稼働6軒737室で、津山市の推定成約ADRは2026年11月に6,392円（前年同月比+3.2%）。2027年3月19日開業の文化財ホテル「風の津山」全7室を題材に、文化財・町家の転用と駅前型の採算を分け、1室単価・稼働率・GOP率別の必要ADRを感度表で試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "コンセッション",
+        "津山市",
+        "津山駅",
+        "風の津山",
+        "風のヘリテージ"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200976-9739efe358d2.jpg"
+    },
+    {
+      "id": "c8041b8e6268ebe3",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "福岡・清流公園が1月9日全面供用｜周辺1km圏の宿は182軒22,699室、博多区ADR約18,500円",
+      "url": "https://hotelbank.jp/area-analysis/fukuoka-seiryu-park-full-opening-hotels-1km-hakata-chuo-adr-booking-2027-01",
+      "published_at": "2027-01-02T11:00:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "福岡・中洲の清流公園は2027年1月9日に南端エリアを供用し全面開園する。周辺1km圏の宿泊施設は掲載182軒22,699室。2026年11月の推定成約ADRは福岡市博多区が約18,500円、中央区が約20,500円で、博多区の1月9日泊の稼働率（推定）は8日前時点84.9%。館内案内と連泊提案への生かし方を整理した。",
+      "summary": "福岡・中洲の清流公園は2027年1月9日に南端エリアを供用し全面開園する。周辺1km圏の宿泊施設は掲載182軒22,699室。2026年11月の推定成約ADRは福岡市博多区が約18,500円、中央区が約20,500円で、博多区の1月9日泊の稼働率（推定）は8日前時点84.9%。館内案内と連泊提案への生かし方を整理した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "成人の日3連休",
+        "清流公園",
+        "福岡市博多区",
+        "福岡市中央区",
+        "Park-PFI"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-202372-auto.png"
+    },
+    {
+      "id": "1a06da9e02f9571c",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "初場所2027の墨田区ホテル、土曜と平日の差は30日前で19.3pt｜1/16土82.0%・1/13水62.7%、12月実績は前日に2.5ptへ縮小",
+      "url": "https://hotelbank.jp/revenue-management/sumida-hatsubasho-2027-saturday-weekday-gap-booking-curve-t30-t14",
+      "published_at": "2027-01-02T10:45:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "大相撲初場所（2027年1月10日〜24日）期間の墨田区ホテルをブッキングカーブで分析。30日前の推定OCCは1月16日（土）82.0%に対し1月13日（水）62.7%。12月実績では土曜と平日の差が前日に2.5ptまで縮小しており、平日の上積みを取りにいく時点と打ち手を整理する。",
+      "summary": "大相撲初場所（2027年1月10日〜24日）期間の墨田区ホテルをブッキングカーブで分析。30日前の推定OCCは1月16日（土）82.0%に対し1月13日（水）62.7%。12月実績では土曜と平日の差が前日に2.5ptまで縮小しており、平日の上積みを取りにいく時点と打ち手を整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "レベニューマネジメント",
+        "季節・イベント",
+        "両国国技館",
+        "大相撲初場所",
+        "両国",
+        "推定成約ADR"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-202287-auto.png"
+    },
+    {
+      "id": "f60bd6b902e47024",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "スキー地の宿泊予約2026-27｜12/19泊は10市町村中7つが85%以上、1/9連休は15日前で6つが90%以上",
+      "url": "https://hotelbank.jp/seasonal-events/ski-towns-booking-curve-dec-19-landing-10-municipalities-jan-9-holiday-2026-27",
+      "published_at": "2027-01-02T10:12:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "スキー場を抱える10市町村の2026年12月19日泊は、7市町村が前日時点で稼働率（推定）85%以上、湯沢町は58.0%で着地した。28日前から8日前に残室が増えた地域と積み上がった地域の違い、12月26日泊の着地、15日前で9割前後に達した1月9日泊との対比、宿の打ち手を整理する。",
+      "summary": "スキー場を抱える10市町村の2026年12月19日泊は、7市町村が前日時点で稼働率（推定）85%以上、湯沢町は58.0%で着地した。28日前から8日前に残室が増えた地域と積み上がった地域の違い、12月26日泊の着地、15日前で9割前後に達した1月9日泊との対比、宿の打ち手を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "季節・イベント",
+        "成人の日連休",
+        "野沢温泉村",
+        "スキー場",
+        "湯沢町",
+        "白馬村"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-201267-b87f1b40ae5c.jpg"
+    },
+    {
+      "id": "73cf4157afb8381d",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "富山のビジネスホテル、推定成約ADRは10月+11.4%から11月−1.0%へ — 秋の上昇が一服した確定値を2年重ねで読む",
+      "url": "https://hotelbank.jp/revenue-management/toyama-settled-adr-2026-11-business-city",
+      "published_at": "2027-01-02T10:09:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "富山県の推定成約ADRを確定月同士で比較。ビジネスホテルは2026年10月¥7,398（前年同月比+11.4%）から11月¥6,858（同−1.0%）へ、シティホテルは11月も+2.6%。2年前比と1月のブッキングカーブから、冬の価格設計の物差しを整理する。",
+      "summary": "富山県の推定成約ADRを確定月同士で比較。ビジネスホテルは2026年10月¥7,398（前年同月比+11.4%）から11月¥6,858（同−1.0%）へ、シティホテルは11月も+2.6%。2年前比と1月のブッキングカーブから、冬の価格設計の物差しを整理する。",
+      "summary_type": "excerpt",
+      "topics": [
+        "dx"
+      ],
+      "matched_keywords": [
+        "レベニューマネジメント",
+        "レベニュー",
+        "ブッキングカーブ",
+        "revenue-management"
+      ],
+      "tags": [
+        "エリア・施設分析",
+        "レベニューマネジメント",
+        "富山県",
+        "推定成約ADR",
+        "前年同月比",
+        "シティホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-202091-auto.png"
+    },
+    {
+      "id": "15ea5f0a91cf9755",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ホテル改修の資金調達に公的メザニン｜上限は総事業費50%か公共施設等整備費、認定12件と小谷村ADR【2026】",
+      "url": "https://hotelbank.jp/investment/hotel-renovation-public-mezzanine-minto-limit-12-certified-plans-otari-adr-2026",
+      "published_at": "2027-01-02T10:08:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "ホテル名称の国交大臣認定12件のうち11件がMINTO機構のまち再生出資を受け、長野県小谷村の改修計画には5億円が入った。支援限度額の決まり方、冬13,400円・6〜11月8,700円の村のADR、159室改修の必要ADRを3シナリオで試算する。",
+      "summary": "ホテル名称の国交大臣認定12件のうち11件がMINTO機構のまち再生出資を受け、長野県小谷村の改修計画には5億円が入った。支援限度額の決まり方、冬13,400円・6〜11月8,700円の村のADR、159室改修の必要ADRを3シナリオで試算する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "まち再生出資",
+        "改修投資",
+        "小谷村",
+        "資金調達",
+        "メザニンファイナンス"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-200785-c31f0330644a.jpg"
+    },
+    {
+      "id": "585b5cf56ce562b8",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "近鉄八尾駅のホテル投資｜3km圏は稼働3軒127室で9年横ばい、居住8万人の駅で新築必要ADR9,200円〜【2026】",
+      "url": "https://hotelbank.jp/investment/kintetsu-yao-station-hotel-investment-3km-127-rooms-required-adr-2026",
+      "published_at": "2027-01-02T10:08:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "近鉄八尾駅のホテル投資を3km圏のデータで検証。稼働は3軒127室で2017年から横ばい、1.5km圏の居住は8.0万人、1km圏の従業者は1.7万人。八尾市の推定成約ADRは直近12か月で約6,800〜8,200円。駅前の公示地価35万円／㎡を前提に、新築100室の必要ADRを約9,200〜13,300円と試算した。",
+      "summary": "近鉄八尾駅のホテル投資を3km圏のデータで検証。稼働は3軒127室で2017年から横ばい、1.5km圏の居住は8.0万人、1km圏の従業者は1.7万人。八尾市の推定成約ADRは直近12か月で約6,800〜8,200円。駅前の公示地価35万円／㎡を前提に、新築100室の必要ADRを約9,200〜13,300円と試算した。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "投資・開発",
+        "八尾市",
+        "近鉄八尾駅",
+        "必要ADR",
+        "客室ストック",
+        "宿泊特化型ホテル"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201413-auto.png"
+    },
+    {
+      "id": "eeea17887cec42dd",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "ベストツーリズムビレッジ2026日本の7地域｜野沢温泉は3km圏112軒1,251室、冬の単価は初夏の1.8倍",
+      "url": "https://hotelbank.jp/area-analysis/best-tourism-villages-2026-japan-7-villages-room-stock-nozawa-onsen-yoron-adr-seasonality",
+      "published_at": "2027-01-02T10:00:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "ベストツーリズムビレッジ2026に日本から選ばれた上士幌町・野沢温泉村・与論町など7地域の宿を集計。掲載客室は野沢温泉村役場3km圏が1,251室、与論町役場5km圏が256室。野沢温泉の1月の単価は6月の1.78倍で、認定を谷の季節の需要につなげる余地を整理する。",
+      "summary": "ベストツーリズムビレッジ2026に日本から選ばれた上士幌町・野沢温泉村・与論町など7地域の宿を集計。掲載客室は野沢温泉村役場3km圏が1,251室、与論町役場5km圏が256室。野沢温泉の1月の単価は6月の1.78倍で、認定を谷の季節の需要につなげる余地を整理する。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "エリア・施設分析",
+        "UN Tourism",
+        "ベストツーリズムビレッジ",
+        "上士幌町",
+        "与論町",
+        "小値賀町"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-201713-auto.png"
+    },
+    {
+      "id": "f93a7c62e05ba0ba",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "飛騨高山の宿は1月1室24,600円｜旅館・ホテル別とエリアの選び方",
+      "url": "https://hotelbank.jp/lifestyle/hida-takayama-hotel-price-winter-2027",
+      "published_at": "2027-01-02T05:59:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "飛騨高山（岐阜県高山市）の宿泊料金は、2027年1月の2名1室・1泊で24,600円が目安（税込の掲載価格の中央値、182軒）。旅館は29,300円、ビジネスホテルは15,000円。安い日と曜日別の料金、駅周辺・古い町並・奥飛騨温泉郷の選び方を紹介します。",
+      "summary": "飛騨高山（岐阜県高山市）の宿泊料金は、2027年1月の2名1室・1泊で24,600円が目安（税込の掲載価格の中央値、182軒）。旅館は29,300円、ビジネスホテルは15,000円。安い日と曜日別の料金、駅周辺・古い町並・奥飛騨温泉郷の選び方を紹介します。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "古い町並",
+        "奥飛騨温泉郷",
+        "平湯温泉",
+        "白川郷ライトアップ",
+        "宿泊費の相場"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-202209-be014f19d502.jpg"
+    },
+    {
+      "id": "5bac45d9f0420772",
+      "source_id": "hotelbank",
+      "source_name": "HotelBank",
+      "title": "タカクラホテル福岡は2021年1月に営業終了｜近くで今泊まれる宿と料金",
+      "url": "https://hotelbank.jp/lifestyle/takakura-hotel-fukuoka-nearby-hotels-price",
+      "published_at": "2027-01-02T04:00:00+09:00",
+      "collected_at": "2027-01-02T11:58:24.086517+09:00",
+      "excerpt": "タカクラホテル福岡は2021年1月31日付で営業を終え、跡地は2025年6月完成の分譲マンションになった。跡地から500m圏の25軒から5軒を選び、中央区の1月の中央値18,000円、土曜泊38,000円など料金の目安と安い日の選び方をまとめる。",
+      "summary": "タカクラホテル福岡は2021年1月31日付で営業を終え、跡地は2025年6月完成の分譲マンションになった。跡地から500m圏の25軒から5軒を選び、中央区の1月の中央値18,000円、土曜泊38,000円など料金の目安と安い日の選び方をまとめる。",
+      "summary_type": "excerpt",
+      "topics": [],
+      "matched_keywords": [],
+      "tags": [
+        "ライフスタイル",
+        "タカクラホテル福岡",
+        "渡辺通",
+        "福岡ホテル料金",
+        "薬院",
+        "福岡市中央区"
+      ],
+      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-202166-7730187d5fb1.jpg"
+    },
     {
       "id": "c678d67ee7f23222",
       "source_id": "hotelbank",
@@ -6638,215 +6882,6 @@
       "matched_keywords": [],
       "tags": [],
       "image_url": ""
-    },
-    {
-      "id": "66b5942d804eb306",
-      "source_id": "travelvoice",
-      "source_name": "トラベルボイス",
-      "title": "ANA、2027年1月から燃油サーチャージを引き上げ、欧米路線は片道6万5000円、ハワイは4万400円",
-      "url": "https://www.travelvoice.jp/20261215-161021",
-      "published_at": "2026-12-15T09:00:00+09:00",
-      "collected_at": "2026-12-16T01:18:04.468197+09:00",
-      "excerpt": "ANAは、2027年1月1日から2月28日に発券される国際線航空券に適用する「燃油特別付加運賃（燃油サーチャージ）」を引き上げ。",
-      "summary": "ANAは、2027年1月1日から2月28日に発券される国際線航空券に適用する「燃油特別付加運賃（燃油サーチャージ）」を引き上げ。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "全日空（ANA）",
-        "燃油サーチャージ"
-      ],
-      "image_url": ""
-    },
-    {
-      "id": "8869e0a1f7b20d14",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "【今週の注目記事5選】旅客税財源は1,800億円に観光庁、27年度予算の使途案と中長期の観光課題を明示ほか",
-      "url": "https://honichi.com/news/2026/12/15/weekmatome_20261215",
-      "published_at": "2026-12-15T08:00:00+09:00",
-      "collected_at": "2026-12-16T01:18:04.468197+09:00",
-      "excerpt": "訪日ラボ編集部です。本シリーズでは、この1週間に公開した記事の中から、インバウンド担当者が読んでおきたい注目の記事を厳選してお届けします。最新トレンドの把握や、マーケティング活動にぜひともご活用ください。",
-      "summary": "訪日ラボ編集部です。本シリーズでは、この1週間に公開した記事の中から、インバウンド担当者が読んでおきたい注目の記事を厳選してお届けします。最新トレンドの把握や、マーケティング活動にぜひともご活用ください。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "a3885b9a9d32e81b",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "HIS、日本相撲協会とオフィシャルパートナー契約を締結訪日客向け相撲ツーリズムを推進へ",
-      "url": "https://honichi.com/news/2026/12/15/his-sumo-partner",
-      "published_at": "2026-12-15T07:00:00+09:00",
-      "collected_at": "2026-12-16T01:18:04.468197+09:00",
-      "excerpt": "株式会社エイチ・アイ・エス（以下、HIS）は11月30日、公益財団法人日本相撲協会とオフィシャルパートナー契約を締結したと発表しました。2027年一月場所を皮切りに、国内および訪日外国人向けの観戦ツアーを順次展開する方針です。",
-      "summary": "株式会社エイチ・アイ・エス（以下、HIS）は11月30日、公益財団法人日本相撲協会とオフィシャルパートナー契約を締結したと発表しました。2027年一月場所を皮切りに、国内および訪日外国人向けの観戦ツアーを順次展開する方針です。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "331597a90cadff45",
-      "source_id": "honichi",
-      "source_name": "訪日ラボ",
-      "title": "TOURISE、2030年に向けた旅行者の変化に関する報告書を発表AI活用やアジア需要の拡大などに言及",
-      "url": "https://honichi.com/news/2026/12/15/tourise-future-traveller",
-      "published_at": "2026-12-15T06:00:00+09:00",
-      "collected_at": "2026-12-16T01:18:04.468197+09:00",
-      "excerpt": "観光業界の国際プラットフォームである「TOURISE」は11月18日、世界の旅行者の意識変化と2030年に向けた観光産業の展望をまとめたレポート「The Future Traveller」を発表しました。同レポートは調査会社のユーロモニター・インターナショナルと共同で作成したもので、消費者調査や業界リーダーの見解をもとに、変化する旅行者の価値観や、観光地や事業者が取るべき行動を分析しています。",
-      "summary": "観光業界の国際プラットフォームである「TOURISE」は11月18日、世界の旅行者の意識変化と2030年に向けた観光産業の展望をまとめたレポート「The Future Traveller」を発表しました。同レポートは調査会社のユーロモニター・インターナショナルと共同で作成したもので、消費者調査や業界リーダーの見解をもとに、変化する旅行者の価値観や、観光地や事業者が取るべき行動を分析しています。",
-      "summary_type": "excerpt",
-      "topics": [
-        "dx"
-      ],
-      "matched_keywords": [
-        "AI"
-      ],
-      "tags": [],
-      "image_url": ""
-    },
-    {
-      "id": "f2b8d68447500466",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "新富士駅ホテル客室数は1km圏178→862室｜開業波6年後の富士市ADR7,062円と新築100室の必要単価",
-      "url": "https://hotelbank.jp/investment/shin-fuji-station-1km-hotel-rooms-178-to-862-fuji-city-adr-7062-required-adr-2026",
-      "published_at": "2026-12-14T18:00:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "新富士駅から半径1km圏のホテル客室数は、2017年末の178室から2020年末に862室へ4.8倍に増えた。2018年の454室・2020年の230室という開業波の中身と、富士市の推定成約ADR（2026年10月7,062円・前年同月比+5.1%）から吸収を検証し、新築100室の必要ADRを3シナリオで試算する。",
-      "summary": "新富士駅から半径1km圏のホテル客室数は、2017年末の178室から2020年末に862室へ4.8倍に増えた。2018年の454室・2020年の230室という開業波の中身と、富士市の推定成約ADR（2026年10月7,062円・前年同月比+5.1%）から吸収を検証し、新築100室の必要ADRを3シナリオで試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "富士市",
-        "新富士駅",
-        "必要ADR",
-        "客室ストック",
-        "供給パイプライン"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197648-auto.png"
-    },
-    {
-      "id": "9e98cefde52aa2e1",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "尼崎駅のホテル投資｜阪神尼崎1km圏7軒1,046室は8年横ばい・JR尼崎190室、新築の必要ADR8,300円〜",
-      "url": "https://hotelbank.jp/investment/amagasaki-station-hotel-investment-hanshin-1km-1046-rooms-jr-190-rooms-required-adr-2026",
-      "published_at": "2026-12-14T16:23:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "尼崎駅のホテル投資を2駅で比べた。阪神尼崎駅1km圏の客室は7軒1,046室で2018年から横ばい、JR尼崎駅は1軒190室。尼崎市10月の推定成約ADRは8,476円で大阪市北区の約7割。地価・浸水想定を確かめ、100室新築の必要ADRを約8,300〜11,900円と試算する。",
-      "summary": "尼崎駅のホテル投資を2駅で比べた。阪神尼崎駅1km圏の客室は7軒1,046室で2018年から横ばい、JR尼崎駅は1軒190室。尼崎市10月の推定成約ADRは8,476円で大阪市北区の約7割。地価・浸水想定を確かめ、100室新築の必要ADRを約8,300〜11,900円と試算する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "JR尼崎駅",
-        "尼崎市",
-        "阪神尼崎駅",
-        "必要ADR",
-        "地価公示"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197669-auto.png"
-    },
-    {
-      "id": "a26d8aa8f2fea530",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "八代駅のホテル投資｜1km圏8軒862室は全て球磨川の浸水想定0.5〜3m未満、新築の必要ADR約9,800円",
-      "url": "https://hotelbank.jp/investment/yatsushiro-station-hotel-investment-flood-bcp-2026",
-      "published_at": "2026-12-14T15:09:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "八代駅のホテル投資を立地から検証。駅1km圏は8軒862室で2020年以降横ばい、8軒すべてが球磨川の洪水浸水想定0.5〜3m未満の区分に立つ。2026年7月の熊本地震後の単価、2040年−21.9%の居住人口、浸水への備え1室16万〜78万円、新築80〜100室の必要ADR約9,800円を5×5で試算した。",
-      "summary": "八代駅のホテル投資を立地から検証。駅1km圏は8軒862室で2020年以降横ばい、8軒すべてが球磨川の洪水浸水想定0.5〜3m未満の区分に立つ。2026年7月の熊本地震後の単価、2040年−21.9%の居住人口、浸水への備え1室16万〜78万円、新築80〜100室の必要ADR約9,800円を5×5で試算した。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "八代駅",
-        "浸水想定区域",
-        "必要ADR",
-        "災害リスク",
-        "令和8年熊本地震"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197645-auto.png"
-    },
-    {
-      "id": "e4ecb2e9088f0f59",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "新越谷駅のホテル投資｜1km圏の稼働は1軒62室、越谷市ADR7,102円と新築100室の必要単価",
-      "url": "https://hotelbank.jp/investment/shin-koshigaya-station-1km-hotel-investment-62-rooms-adr-7102-required-adr-2026",
-      "published_at": "2026-12-14T13:19:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "新越谷・南越谷駅1km圏で稼働が確認できるホテルは1軒62室（2026年12月）。居住3.9万人・従業者2.6万人に対し客室は限られる。越谷市の推定成約ADRは10月7,102円（前年同月比+7.8%）。駅前の商業地で100室を新築する場合の必要ADRは約0.90万〜1.36万円と試算した。",
-      "summary": "新越谷・南越谷駅1km圏で稼働が確認できるホテルは1軒62室（2026年12月）。居住3.9万人・従業者2.6万人に対し客室は限られる。越谷市の推定成約ADRは10月7,102円（前年同月比+7.8%）。駅前の商業地で100室を新築する場合の必要ADRは約0.90万〜1.36万円と試算した。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "南越谷",
-        "新越谷",
-        "越谷市",
-        "洪水浸水想定",
-        "必要ADR"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/eyecatch-197666-auto.png"
-    },
-    {
-      "id": "c06cd8d20262c6ea",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "奈良県のホテル新規開業2026は21軒217室｜看板替え除く純増18軒164室、17軒が10室以下",
-      "url": "https://hotelbank.jp/investment/nara-hotel-new-openings-2026-21-properties-217-rooms-net-new-164-rebrand-53",
-      "published_at": "2026-12-14T12:28:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "奈良県で2026年に新規開業したホテル・宿は21軒217室。看板替え3軒53室を除く純増は18軒164室で、17軒が10室以下だった。近鉄奈良駅3km圏に8軒125室が入り、奈良市の10月推定成約ADRは15,818円。2027年以降の公表計画3件・約159室と、51〜100室で空いている価格帯を整理する。",
-      "summary": "奈良県で2026年に新規開業したホテル・宿は21軒217室。看板替え3軒53室を除く純増は18軒164室で、17軒が10室以下だった。近鉄奈良駅3km圏に8軒125室が入り、奈良市の10月推定成約ADRは15,818円。2027年以降の公表計画3件・約159室と、51〜100室で空いている価格帯を整理する。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "奈良県",
-        "推定成約ADR",
-        "供給パイプライン",
-        "一棟貸し",
-        "奈良市"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-197652-3b9674709a96.jpg"
-    },
-    {
-      "id": "99f0aca77579a5bb",
-      "source_id": "hotelbank",
-      "source_name": "HotelBank",
-      "title": "岩手の旅館完売2026｜11月3連休は77軒中61軒・お盆は72軒中46軒、花巻・雫石の単価と重ねる",
-      "url": "https://hotelbank.jp/investment/iwate-ryokan-sellout-2026-november-3day-weekend-obon-hanamaki-shizukuishi-adr",
-      "published_at": "2026-12-14T11:11:00+09:00",
-      "collected_at": "2026-12-14T19:19:29.637349+09:00",
-      "excerpt": "岩手県の旅館は2026年11月21日泊で対象77軒中61軒が完売し、お盆8月13日泊の72軒中46軒を上回った。45日以上前からの完売は11月17軒・お盆10軒。花巻市の旅館ADRは10月17,738円、雫石町は6軒すべて完売で9,778円。市町村別の完売率と推定成約ADR、2026年の開業13軒929室を重ねて読む。",
-      "summary": "岩手県の旅館は2026年11月21日泊で対象77軒中61軒が完売し、お盆8月13日泊の72軒中46軒を上回った。45日以上前からの完売は11月17軒・お盆10軒。花巻市の旅館ADRは10月17,738円、雫石町は6軒すべて完売で9,778円。市町村別の完売率と推定成約ADR、2026年の開業13軒929室を重ねて読む。",
-      "summary_type": "excerpt",
-      "topics": [],
-      "matched_keywords": [],
-      "tags": [
-        "投資・開発",
-        "鶯宿温泉",
-        "雫石町",
-        "完売",
-        "花巻市",
-        "岩手県"
-      ],
-      "image_url": "https://hotelbank.jp/wp-content/uploads/hb-photo-hero-197659-84578cffb0a3.jpg"
     }
   ]
 }
